@@ -1,0 +1,64 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PublicationExplorer from '../../../components/PublicationExplorer.astro';
+import thesesData from '../../../../data/theses.json';
+import { useTranslations, type Lang } from '../../../i18n/ui';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'el' } }, { params: { lang: 'en' } }];
+}
+
+const lang = Astro.params.lang as Lang;
+const t = useTranslations(lang);
+
+const [publications, members] = await Promise.all([
+  getCollection('publications'),
+  getCollection('members'),
+]);
+
+const sortedPubs = publications.map((p) => p.data).sort((a, b) => b.year - a.year);
+const memberOptions = members
+  .sort((a, b) => a.data.order - b.data.order)
+  .map((m) => ({
+    slug: m.data.slug,
+    name: lang === 'el' ? m.data.nameEl : m.data.nameEn,
+  }));
+
+// Structured data for top recent ScholarlyArticles
+const scholarlyJsonLd = sortedPubs.slice(0, 10).map((p) => ({
+  '@context': 'https://schema.org',
+  '@type': 'ScholarlyArticle',
+  headline: p.title,
+  author: p.authors.map((a) => ({ '@type': 'Person', name: a })),
+  datePublished: String(p.year),
+  isPartOf: p.venue ? { '@type': 'Periodical', name: p.venue } : undefined,
+  sameAs: p.doi ? `https://doi.org/${p.doi}` : p.url || undefined,
+}));
+---
+
+<BaseLayout
+  lang={lang}
+  title={t.publications.title}
+  description={t.publications.subtitle}
+  jsonLd={scholarlyJsonLd}
+>
+  <section class="topo-bg border-b border-slate-200 bg-slate-50/60 py-14 dark:border-hydro-800 dark:bg-hydro-900/30">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h1 class="text-3xl font-extrabold text-hydro-900 sm:text-4xl dark:text-white">{t.publications.title}</h1>
+      <p class="mt-3 max-w-3xl text-base text-slate-600 dark:text-slate-300">{t.publications.subtitle}</p>
+    </div>
+  </section>
+
+  <section class="py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <PublicationExplorer
+        lang={lang}
+        publications={sortedPubs}
+        members={memberOptions}
+        theses={thesesData}
+        showThesesTab={true}
+      />
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "phd-lyra-2023",
+    "authorEl": "Αικατερίνη Λύρα",
+    "authorEn": "Aikaterini Lyra",
+    "year": 2023,
+    "titleEl": "Προσομοίωση και Διαχείριση Υποβαθμισμένων Υδατικών Πόρων Παράκτιων Λεκανών Απορροής",
+    "titleEn": "Simulation and Management of Degraded Water Resources in Coastal Agricultural Watersheds",
+    "supervisorEl": "Καθηγητής Αθανάσιος Λουκάς",
+    "supervisorEn": "Prof. Athanasios Loukas",
+    "memberSlug": "aikaterini-lyra"
+  },
+  {
+    "id": "phd-alamanos-2019",
+    "authorEl": "Άγγελος Αλαμάνος",
+    "authorEn": "Angelos Alamanos",
+    "year": 2019,
+    "titleEl": "Ολοκληρωμένο σύστημα υποστήριξης αποφάσεων, μέσω υδρο-οικονομικής προσομοίωσης και πολυκριτηριακής ανάλυσης, για τη βιώσιμη διαχείριση υδατικών πόρων",
+    "titleEn": "Integrated decision support system, through hydro-economic modeling and multicriteria analysis, for sustainable water resources management",
+    "supervisorEl": "Καθηγητής Νικήτας Μυλόπουλος",
+    "supervisorEn": "Prof. Nikitas Mylopoulos"
+  },
+  {
+    "id": "phd-papaioannou-2017",
+    "authorEl": "Γεώργιος Παπαϊωάννου",
+    "authorEn": "George Papaioannou",
+    "year": 2017,
+    "titleEl": "Πλαίσιο προσομοίωσης πλημμυρικής επικινδυνότητας και κινδύνου σε μη μετρούμενα ρέματα και λεκάνες απορροής",
+    "titleEn": "Flood hazard and risk modelling framework for ungauged streams and watersheds",
+    "supervisorEl": "Καθηγητής Αθανάσιος Λουκάς",
+    "supervisorEn": "Prof. Athanasios Loukas"
+  },
+  {
+    "id": "phd-spiliotopoulos-2014",
+    "authorEl": "Μάριος-Ευστάθιος Σπηλιωτόπουλος",
+    "authorEn": "Marios-Efstathios Spiliotopoulos",
+    "year": 2014,
+    "titleEl": "Διαχείριση Υδατικών Πόρων Αγροτικών Λεκανών Απορροής με τη Χρήση Τηλεπισκόπησης",
+    "titleEn": "Water resources management in agricultural watersheds using remote sensing",
+    "supervisorEl": "Καθηγητής Αθανάσιος Λουκάς",
+    "supervisorEn": "Prof. Athanasios Loukas",
+    "memberSlug": "marios-spiliotopoulos"
+  },
+  {
+    "id": "phd-sidiropoulos-2014",
+    "authorEl": "Παντελής Σιδηρόπουλος",
+    "authorEn": "Pantelis Sidiropoulos",
+    "year": 2014,
+    "titleEl": "Διαχείριση υπόγειων υδατικών πόρων σε συνθήκες αβεβαιότητας: Η αξία της πληροφορίας σε περιβαλλοντικά υποβαθμισμένους υδροφορείς",
+    "titleEn": "Groundwater resources management under conditions of uncertainty: The value of information in environmentally degraded aquifers",
+    "supervisorEl": "Καθηγητής Νικήτας Μυλόπουλος",
+    "supervisorEn": "Prof. Nikitas Mylopoulos"
+  },
+  {
+    "id": "phd-vasiliades-2010",
+    "authorEl": "Λάμπρος Βασιλειάδης",
+    "authorEn": "Lampros Vasiliades",
+    "year": 2010,
+    "titleEl": "Χωροχρονική ανάλυση, προσομοίωση και πρόγνωση ξηρασίας στην υδρολογική λεκάνη του Πηνειού ποταμού Θεσσαλίας",
+    "titleEn": "Spatiotemporal drought analysis, modelling and forecasting for Pinios river basin, Greece",
+    "supervisorEl": "Καθηγητής Αθανάσιος Λουκάς",
+    "supervisorEn": "Prof. Athanasios Loukas",
+    "memberSlug": "lampros-vasiliades"
+  },
+  {
+    "id": "phd-fafoutis-2008",
+    "authorEl": "Χρυσόστομος Φαφούτης",
+    "authorEn": "Chrysostomos Fafoutis",
+    "year": 2008,
+    "titleEl": "Ολοκληρωμένη προσέγγιση διαχείρισης ζήτησης νερού στον οικιακό τομέα. Ανάκτηση πλήρους κόστους βάσει της Οδηγίας Πλαίσιο για τα Ύδατα",
+    "titleEn": "Integrated approach of water demand management in the residential sector. Full cost recovery according to Water Framework Directive",
+    "supervisorEl": "Καθηγητής Νικήτας Μυλόπουλος",
+    "supervisorEn": "Prof. Nikitas Mylopoulos"
+  }
+]

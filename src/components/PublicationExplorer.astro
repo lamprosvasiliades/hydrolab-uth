@@ -1,0 +1,501 @@
+---
+import { useTranslations, withBase, type Lang } from '../i18n/ui';
+import { Search, Download, RotateCcw, GraduationCap, BookOpen } from '@lucide/astro';
+
+export interface PubItem {
+  id: string;
+  title: string;
+  authors: string[];
+  memberSlugs: string[];
+  year: number;
+  venue: string;
+  type: 'journal' | 'conference' | 'book' | 'report' | 'thesis';
+  doi?: string;
+  url?: string;
+  pdfUrl?: string;
+  openAccess: boolean;
+  topics: string[];
+  projectIds: string[];
+  featured?: boolean;
+  volume?: string;
+  issue?: string;
+  pages?: string;
+}
+
+export interface ThesisItem {
+  id: string;
+  authorEl: string;
+  authorEn: string;
+  year: number;
+  titleEl: string;
+  titleEn: string;
+  supervisorEl: string;
+  supervisorEn: string;
+  memberSlug?: string;
+}
+
+interface MemberOption {
+  slug: string;
+  name: string;
+}
+
+interface Props {
+  lang: Lang;
+  publications: PubItem[];
+  members: MemberOption[];
+  theses?: ThesisItem[];
+  showThesesTab?: boolean;
+  initialMemberSlug?: string;
+}
+
+const {
+  lang,
+  publications,
+  members,
+  theses = [],
+  showThesesTab = true,
+  initialMemberSlug = '',
+} = Astro.props;
+const t = useTranslations(lang);
+
+const years = Array.from(new Set(publications.map((p) => p.year))).sort((a, b) => b - a);
+const topics = Array.from(new Set(publications.flatMap((p) => p.topics))).sort();
+
+const explorerId = `pub-explorer-${Math.random().toString(36).slice(2, 8)}`;
+const payload = {
+  lang,
+  basePeopleUrl: withBase(`/${lang}/people/`),
+  initialMemberSlug,
+  publications,
+  memberMap: Object.fromEntries(members.map((m) => [m.slug, m.name])),
+  labels: {
+    types: t.publications.types,
+    copyBibtex: t.publications.copyBibtex,
+    copyApa: t.publications.copyApa,
+    copied: t.publications.copied,
+    openAccess: t.publications.openAccess,
+    showing: t.publications.showing,
+    of: t.publications.of,
+    entries: t.publications.entries,
+    noResults: t.publications.noResults,
+  },
+};
+---
+
+<div id={explorerId} class="pub-explorer space-y-6">
+  {
+    showThesesTab && theses.length > 0 && (
+      <div class="flex flex-wrap gap-2 border-b border-slate-200 pb-3 dark:border-hydro-800" role="tablist">
+        <button
+          type="button"
+          role="tab"
+          aria-selected="true"
+          data-tab="pubs"
+          class="tab-btn inline-flex items-center gap-2 rounded-xl bg-hydro-900 px-4 py-2 text-sm font-semibold text-white transition-colors dark:bg-cyan-500 dark:text-hydro-950"
+        >
+          <BookOpen class="h-4 w-4" aria-hidden="true" />
+          <span>{t.publications.tabAll}</span>
+          <span class="rounded-full bg-white/20 px-2 py-0.5 font-mono text-xs tabular-nums">{publications.length}</span>
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected="false"
+          data-tab="theses"
+          class="tab-btn inline-flex items-center gap-2 rounded-xl bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-200 dark:bg-hydro-900 dark:text-slate-300 dark:hover:bg-hydro-800"
+        >
+          <GraduationCap class="h-4 w-4" aria-hidden="true" />
+          <span>{t.publications.tabTheses}</span>
+          <span class="rounded-full bg-slate-200 px-2 py-0.5 font-mono text-xs tabular-nums dark:bg-hydro-800">{theses.length}</span>
+        </button>
+      </div>
+    )
+  }
+
+  <!-- Publications Panel -->
+  <div data-panel="pubs" class="space-y-6">
+    <!-- Filter Controls -->
+    <div class="rounded-2xl border border-slate-200 bg-slate-50/80 p-4 sm:p-5 dark:border-hydro-800 dark:bg-hydro-900/50">
+      <div class="grid gap-3 md:grid-cols-12">
+        <div class="relative md:col-span-5">
+          <Search class="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" aria-hidden="true" />
+          <input
+            type="search"
+            data-filter="search"
+            placeholder={t.publications.searchPlaceholder}
+            aria-label={t.publications.searchPlaceholder}
+            class="w-full rounded-xl border border-slate-300 bg-white py-2.5 pr-4 pl-10 text-sm text-slate-900 placeholder:text-slate-400 focus:border-hydro-600 focus:ring-2 focus:ring-hydro-600/20 focus:outline-none dark:border-hydro-700 dark:bg-hydro-950 dark:text-white dark:focus:border-cyan-400"
+          />
+        </div>
+
+        <select
+          data-filter="year"
+          aria-label={t.publications.allYears}
+          class="rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-800 focus:border-hydro-600 focus:outline-none md:col-span-2 dark:border-hydro-700 dark:bg-hydro-950 dark:text-slate-100"
+        >
+          <option value="">{t.publications.allYears}</option>
+          {years.map((y) => <option value={y}>{y}</option>)}
+        </select>
+
+        <select
+          data-filter="type"
+          aria-label={t.publications.allTypes}
+          class="rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-800 focus:border-hydro-600 focus:outline-none md:col-span-2 dark:border-hydro-700 dark:bg-hydro-950 dark:text-slate-100"
+        >
+          <option value="">{t.publications.allTypes}</option>
+          <option value="journal">{t.publications.types.journal}</option>
+          <option value="conference">{t.publications.types.conference}</option>
+          <option value="book">{t.publications.types.book}</option>
+          <option value="report">{t.publications.types.report}</option>
+        </select>
+
+        {
+          !initialMemberSlug && (
+            <select
+              data-filter="member"
+              aria-label={t.publications.allMembers}
+              class="rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-800 focus:border-hydro-600 focus:outline-none md:col-span-3 dark:border-hydro-700 dark:bg-hydro-950 dark:text-slate-100"
+            >
+              <option value="">{t.publications.allMembers}</option>
+              {members.map((m) => (
+                <option value={m.slug}>{m.name}</option>
+              ))}
+            </select>
+          )
+        }
+      </div>
+
+      <div class="mt-3 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <select
+            data-filter="topic"
+            aria-label={t.publications.allTopics}
+            class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 focus:border-hydro-600 focus:outline-none dark:border-hydro-700 dark:bg-hydro-950 dark:text-slate-200"
+          >
+            <option value="">{t.publications.allTopics}</option>
+            {topics.map((tp) => <option value={tp}>{tp}</option>)}
+          </select>
+
+          <button
+            type="button"
+            data-action="clear"
+            class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-600 transition-colors hover:bg-slate-100 dark:border-hydro-700 dark:bg-hydro-950 dark:text-slate-300 dark:hover:bg-hydro-800"
+          >
+            <RotateCcw class="h-3.5 w-3.5" aria-hidden="true" />
+            {t.publications.clearFilters}
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <span data-status class="text-xs font-medium text-slate-500 tabular-nums dark:text-slate-400"></span>
+          <button
+            type="button"
+            data-export="bib"
+            class="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-hydro-900 transition-colors hover:bg-hydro-50 dark:border-hydro-700 dark:bg-hydro-950 dark:text-cyan-300 dark:hover:bg-hydro-800"
+          >
+            <Download class="h-3.5 w-3.5" aria-hidden="true" />
+            {t.publications.exportBibtex}
+          </button>
+          <button
+            type="button"
+            data-export="csv"
+            class="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-hydro-900 transition-colors hover:bg-hydro-50 dark:border-hydro-700 dark:bg-hydro-950 dark:text-cyan-300 dark:hover:bg-hydro-800"
+          >
+            <Download class="h-3.5 w-3.5" aria-hidden="true" />
+            {t.publications.exportCsv}
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dynamic Year-Grouped List -->
+    <div data-list class="space-y-8" aria-live="polite"></div>
+  </div>
+
+  <!-- PhD Theses Panel -->
+  {
+    showThesesTab && theses.length > 0 && (
+      <div data-panel="theses" class="hidden space-y-6">
+        <p class="text-sm text-slate-600 dark:text-slate-300">{t.publications.thesesIntro}</p>
+        <div class="grid gap-4">
+          {theses.map((th) => (
+            <article class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-hydro-800 dark:bg-hydro-900/50">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="rounded-full bg-hydro-50 px-3 py-0.5 font-mono text-xs font-semibold text-hydro-600 dark:bg-cyan-500/15 dark:text-cyan-300">
+                  Ph.D. · {th.year}
+                </span>
+                <span class="text-xs text-slate-500 dark:text-slate-400">
+                  {t.people.supervisor}: {lang === 'el' ? th.supervisorEl : th.supervisorEn}
+                </span>
+              </div>
+              <h3 class="mt-2.5 text-base font-bold text-hydro-900 dark:text-white">
+                {lang === 'el' ? th.titleEl : th.titleEn}
+              </h3>
+              <p class="mt-1.5 text-sm font-medium text-slate-700 dark:text-slate-300">
+                {th.memberSlug ? (
+                  <a
+                    href={withBase(`/${lang}/people/${th.memberSlug}/`)}
+                    class="text-hydro-600 underline decoration-hydro-600/30 underline-offset-4 hover:decoration-hydro-600 dark:text-cyan-400"
+                  >
+                    {lang === 'el' ? th.authorEl : th.authorEn}
+                  </a>
+                ) : (
+                  <span>{lang === 'el' ? th.authorEl : th.authorEn}</span>
+                )}
+                <span class="text-slate-500 dark:text-slate-400">
+                  {' '}— {t.department}, {t.university}
+                </span>
+              </p>
+            </article>
+          ))}
+        </div>
+      </div>
+    )
+  }
+
+  <script type="application/json" data-payload set:html={JSON.stringify(payload)} />
+</div>
+
+<script is:inline>
+  document.querySelectorAll('.pub-explorer').forEach((root) => {
+    if (root.dataset.initialized) return;
+    root.dataset.initialized = 'true';
+
+    const payloadEl = root.querySelector('script[data-payload]');
+    if (!payloadEl) return;
+    const data = JSON.parse(payloadEl.textContent || '{}');
+    const allPubs = data.publications || [];
+    const labels = data.labels;
+
+    const searchInput = root.querySelector('[data-filter="search"]');
+    const yearSelect = root.querySelector('[data-filter="year"]');
+    const typeSelect = root.querySelector('[data-filter="type"]');
+    const memberSelect = root.querySelector('[data-filter="member"]');
+    const topicSelect = root.querySelector('[data-filter="topic"]');
+    const clearBtn = root.querySelector('[data-action="clear"]');
+    const statusEl = root.querySelector('[data-status]');
+    const listEl = root.querySelector('[data-list]');
+
+    // Tabs
+    root.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        root.querySelectorAll('.tab-btn').forEach((b) => {
+          const active = b.dataset.tab === target;
+          b.setAttribute('aria-selected', String(active));
+          b.className = active
+            ? 'tab-btn inline-flex items-center gap-2 rounded-xl bg-hydro-900 px-4 py-2 text-sm font-semibold text-white transition-colors dark:bg-cyan-500 dark:text-hydro-950'
+            : 'tab-btn inline-flex items-center gap-2 rounded-xl bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-200 dark:bg-hydro-900 dark:text-slate-300 dark:hover:bg-hydro-800';
+        });
+        root.querySelectorAll('[data-panel]').forEach((panel) => {
+          panel.classList.toggle('hidden', panel.dataset.panel !== target);
+        });
+      });
+    });
+
+    function esc(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function toBibtex(p) {
+      const entryType = p.type === 'conference' ? 'inproceedings' : p.type === 'book' ? 'incollection' : 'article';
+      const firstAuthor = (p.authors[0] || 'hydrolab').split(' ').slice(-1)[0].toLowerCase().replace(/[^a-z]/g, '');
+      const key = `${firstAuthor || 'hydrolab'}${p.year}_${p.id.slice(-4).replace(/[^a-z0-9]/gi, '')}`;
+      const lines = [
+        `@${entryType}{${key},`,
+        `  title = {${p.title}},`,
+        `  author = {${p.authors.join(' and ')}},`,
+        `  year = {${p.year}},`,
+      ];
+      if (p.venue) lines.push(`  ${entryType === 'inproceedings' ? 'booktitle' : 'journal'} = {${p.venue}},`);
+      if (p.volume) lines.push(`  volume = {${p.volume}},`);
+      if (p.issue) lines.push(`  number = {${p.issue}},`);
+      if (p.pages) lines.push(`  pages = {${p.pages}},`);
+      if (p.doi) lines.push(`  doi = {${p.doi}},`);
+      if (p.url) lines.push(`  url = {${p.url}},`);
+      lines.push('}');
+      return lines.join('\n');
+    }
+
+    function toApa(p) {
+      const auth = p.authors.join(', ');
+      const vol = p.volume ? `, ${p.volume}${p.issue ? `(${p.issue})` : ''}` : '';
+      const pgs = p.pages ? `, ${p.pages}` : '';
+      const doi = p.doi ? ` https://doi.org/${p.doi}` : '';
+      return `${auth} (${p.year}). ${p.title}. ${p.venue}${vol}${pgs}.${doi}`.replace(/\s+/g, ' ').trim();
+    }
+
+    let currentFiltered = allPubs;
+
+    function getFiltered() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      const yr = yearSelect?.value || '';
+      const tp = typeSelect?.value || '';
+      const mem = data.initialMemberSlug || memberSelect?.value || '';
+      const top = topicSelect?.value || '';
+
+      return allPubs.filter((p) => {
+        if (yr && String(p.year) !== yr) return false;
+        if (tp && p.type !== tp) return false;
+        if (mem && !(p.memberSlugs || []).includes(mem)) return false;
+        if (top && !(p.topics || []).includes(top)) return false;
+        if (q) {
+          const hay = `${p.title} ${p.authors.join(' ')} ${p.venue} ${p.doi || ''} ${(p.topics || []).join(' ')}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function render() {
+      currentFiltered = getFiltered();
+      if (statusEl) {
+        statusEl.textContent = `${labels.showing} ${currentFiltered.length} ${labels.of} ${allPubs.length} ${labels.entries}`;
+      }
+      if (!listEl) return;
+
+      if (currentFiltered.length === 0) {
+        listEl.innerHTML = `<div class="rounded-2xl border border-dashed border-slate-300 p-10 text-center text-sm text-slate-500 dark:border-hydro-700 dark:text-slate-400">${esc(labels.noResults)}</div>`;
+        return;
+      }
+
+      const byYear = new Map();
+      for (const p of currentFiltered) {
+        if (!byYear.has(p.year)) byYear.set(p.year, []);
+        byYear.get(p.year).push(p);
+      }
+
+      const yearsSorted = Array.from(byYear.keys()).sort((a, b) => b - a);
+      listEl.innerHTML = yearsSorted
+        .map((yr) => {
+          const items = byYear.get(yr);
+          const cards = items
+            .map((p) => {
+              const typeLabel = labels.types[p.type] || p.type;
+              const metaParts = [p.venue, p.volume ? `Vol. ${p.volume}${p.issue ? `(${p.issue})` : ''}` : '', p.pages ? `pp. ${p.pages}` : ''].filter(Boolean);
+              const memberBadges = (p.memberSlugs || [])
+                .map((slug) => {
+                  const name = data.memberMap[slug];
+                  if (!name) return '';
+                  return `<a href="${esc(data.basePeopleUrl + slug + '/')}" class="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-hydro-800 hover:bg-hydro-100 dark:bg-hydro-800 dark:text-cyan-200 dark:hover:bg-hydro-700">${esc(name)}</a>`;
+                })
+                .filter(Boolean)
+                .join('');
+
+              return `
+                <article class="rounded-2xl border border-slate-200 bg-white p-5 transition-colors hover:border-hydro-600/35 dark:border-hydro-800 dark:bg-hydro-900/45 dark:hover:border-cyan-400/35">
+                  <div class="flex flex-wrap items-center gap-2 text-xs">
+                    <span class="rounded-full bg-hydro-50 px-2.5 py-0.5 font-semibold text-hydro-700 dark:bg-hydro-800 dark:text-cyan-300">${esc(typeLabel)}</span>
+                    ${p.openAccess ? `<span class="rounded-full bg-emerald-50 px-2.5 py-0.5 font-semibold text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">${esc(labels.openAccess)}</span>` : ''}
+                    ${(p.topics || []).slice(0, 2).map((t) => `<span class="rounded-full border border-slate-200 px-2 py-0.5 text-[11px] text-slate-600 dark:border-hydro-700 dark:text-slate-300">${esc(t)}</span>`).join('')}
+                  </div>
+
+                  <h3 class="mt-2.5 text-base font-bold leading-snug text-hydro-900 dark:text-white">
+                    ${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer" class="hover:text-hydro-600 dark:hover:text-cyan-300">${esc(p.title)}</a>` : esc(p.title)}
+                  </h3>
+
+                  <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300">${esc(p.authors.join(', '))}</p>
+
+                  ${metaParts.length ? `<p class="mt-1 text-xs font-medium italic text-slate-500 dark:text-slate-400">${esc(metaParts.join(' · '))}</p>` : ''}
+
+                  <div class="mt-3.5 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-3 dark:border-hydro-800/80">
+                    <div class="flex flex-wrap items-center gap-1.5">${memberBadges}</div>
+
+                    <div class="flex flex-wrap items-center gap-2">
+                      ${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-slate-200 px-2.5 py-1 font-mono text-[11px] font-medium text-hydro-600 hover:bg-hydro-50 dark:border-hydro-700 dark:text-cyan-400 dark:hover:bg-hydro-800">DOI</a>` : ''}
+                      ${p.pdfUrl ? `<a href="${esc(p.pdfUrl)}" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-slate-200 px-2.5 py-1 font-mono text-[11px] font-medium text-slate-700 hover:bg-slate-100 dark:border-hydro-700 dark:text-slate-200">PDF</a>` : ''}
+                      <button type="button" data-copy-bib="${esc(p.id)}" class="rounded-lg border border-slate-200 px-2.5 py-1 text-xs font-medium text-slate-700 transition-colors hover:bg-slate-100 dark:border-hydro-700 dark:text-slate-200 dark:hover:bg-hydro-800">${esc(labels.copyBibtex)}</button>
+                      <button type="button" data-copy-apa="${esc(p.id)}" class="rounded-lg border border-slate-200 px-2.5 py-1 text-xs font-medium text-slate-700 transition-colors hover:bg-slate-100 dark:border-hydro-700 dark:text-slate-200 dark:hover:bg-hydro-800">${esc(labels.copyApa)}</button>
+                    </div>
+                  </div>
+                </article>
+              `;
+            })
+            .join('');
+
+          return `
+            <section class="space-y-3">
+              <div class="sticky top-18 z-10 flex items-center gap-3 bg-white/95 py-2 backdrop-blur-xs dark:bg-hydro-950/95">
+                <h2 class="font-mono text-xl font-bold text-hydro-900 tabular-nums dark:text-cyan-300">${yr}</h2>
+                <span class="rounded-full bg-slate-100 px-2.5 py-0.5 font-mono text-xs font-semibold text-slate-600 tabular-nums dark:bg-hydro-800 dark:text-slate-300">${items.length}</span>
+                <div class="h-px flex-1 bg-slate-200 dark:bg-hydro-800"></div>
+              </div>
+              <div class="space-y-3">${cards}</div>
+            </section>
+          `;
+        })
+        .join('');
+
+      // Attach copy handlers
+      const byId = new Map(currentFiltered.map((p) => [p.id, p]));
+      listEl.querySelectorAll('[data-copy-bib]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const p = byId.get(btn.dataset.copyBib);
+          if (!p) return;
+          await navigator.clipboard.writeText(toBibtex(p));
+          const prev = btn.textContent;
+          btn.textContent = labels.copied;
+          setTimeout(() => (btn.textContent = prev), 1600);
+        });
+      });
+      listEl.querySelectorAll('[data-copy-apa]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const p = byId.get(btn.dataset.copyApa);
+          if (!p) return;
+          await navigator.clipboard.writeText(toApa(p));
+          const prev = btn.textContent;
+          btn.textContent = labels.copied;
+          setTimeout(() => (btn.textContent = prev), 1600);
+        });
+      });
+    }
+
+    function downloadFile(filename, content, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    root.querySelector('[data-export="bib"]')?.addEventListener('click', () => {
+      const bib = currentFiltered.map(toBibtex).join('\n\n');
+      downloadFile('hydrolab-publications.bib', bib, 'application/x-bibtex;charset=utf-8');
+    });
+
+    root.querySelector('[data-export="csv"]')?.addEventListener('click', () => {
+      const header = ['Year', 'Type', 'Title', 'Authors', 'Venue', 'DOI', 'URL'];
+      const rows = currentFiltered.map((p) =>
+        [p.year, p.type, p.title, p.authors.join('; '), p.venue, p.doi || '', p.url || '']
+          .map((v) => `"${String(v).replace(/"/g, '""')}"`)
+          .join(',')
+      );
+      downloadFile('hydrolab-publications.csv', '\uFEFF' + [header.join(','), ...rows].join('\n'), 'text/csv;charset=utf-8');
+    });
+
+    [searchInput, yearSelect, typeSelect, memberSelect, topicSelect].forEach((el) => {
+      if (!el) return;
+      el.addEventListener('input', render);
+      el.addEventListener('change', render);
+    });
+
+    clearBtn?.addEventListener('click', () => {
+      if (searchInput) searchInput.value = '';
+      if (yearSelect) yearSelect.value = '';
+      if (typeSelect) typeSelect.value = '';
+      if (memberSelect) memberSelect.value = '';
+      if (topicSelect) topicSelect.value = '';
+      render();
+    });
+
+    render();
+  });
+</script>

@@ -1,0 +1,116 @@
+{
+  "themes": [
+    {
+      "id": "hydrology-modelling",
+      "icon": "waves",
+      "titleEl": "Τεχνική Υδρολογία & Υδρολογική Προσομοίωση",
+      "titleEn": "Engineering Hydrology & Hydrological Modelling",
+      "descEl": "Ντετερμινιστική και στοχαστική προσομοίωση λεκανών απορροής, υδατικό ισοζύγιο επιφανειακών υδάτων, ορεινή υδρολογία και σύζευξη μοντέλων (UTHBAL, UTHRL).",
+      "descEn": "Deterministic and stochastic catchment modelling, surface water balance, mountain hydrology, and coupled watershed models (UTHBAL, UTHRL)."
+    },
+    {
+      "id": "extremes-floods",
+      "icon": "cloud-rain",
+      "titleEl": "Ακραία Υδρομετεωρολογικά Φαινόμενα (Πλημμύρες & Ξηρασίες)",
+      "titleEn": "Hydrometeorological Extremes (Floods & Droughts)",
+      "descEl": "Ανάλυση συχνότητας ακραίων βροχοπτώσεων, 2D αστική και ποτάμια υδροδυναμική προσομοίωση πλημμυρών, συστήματα έγκαιρης προειδοποίησης (FEWS) και παρακολούθηση ξηρασίας.",
+      "descEn": "Extreme rainfall frequency analysis, 2D urban and fluvial hydrodynamic flood modelling, machine-learning flood early warning systems, and drought forecasting."
+    },
+    {
+      "id": "groundwater-quality",
+      "icon": "layers",
+      "titleEl": "Υπόγεια Ύδατα, Υδρογεωλογία & Ποιότητα Νερού",
+      "titleEn": "Groundwater Systems, Hydrogeology & Water Quality",
+      "descEl": "Προσομοίωση υπεραντλημένων και παράκτιων υδροφορέων (MODFLOW, MT3DMS, SEAWAT), νιτρορύπανση, υφαλμύρωση, τρωτότητα DRASTIC και αποκατάσταση υποβαθμισμένων υδροφορέων.",
+      "descEn": "Over-exploited and coastal aquifer simulation (MODFLOW, MT3DMS, SEAWAT), nitrate contamination, seawater intrusion, DRASTIC vulnerability, and aquifer remediation."
+    },
+    {
+      "id": "climate-change",
+      "icon": "thermometer",
+      "titleEl": "Κλιματική Αλλαγή & Μεταβλητότητα",
+      "titleEn": "Climate Change & Hydroclimatic Variability",
+      "descEl": "Στατιστικός καταβιβασμός κλίμακας (Med-CORDEX), εκτίμηση επιπτώσεων κλιματικής αλλαγής σε επιφανειακά και υπόγεια ύδατα και αξιολόγηση κινδύνου δασικών πυρκαγιών (FWI).",
+      "descEn": "Bias-corrected Med-CORDEX climate projections, statistical downscaling, climate impact assessment on surface/groundwater resources, and Fire Weather Index (FWI) analytics."
+    },
+    {
+      "id": "gis-remote-sensing",
+      "icon": "satellite",
+      "titleEl": "GIS, Τηλεπισκόπηση & Υδροπληροφορική",
+      "titleEn": "GIS, Remote Sensing & Hydroinformatics",
+      "descEl": "Δορυφορική εκτίμηση εξατμισοδιαπνοής και αρδευτικών αναγκών (Sentinel, Landsat, MODIS), χωροχρονική ανάλυση υδρομετεωρολογικών δεδομένων και γεωχωρικές βάσεις δεδομένων.",
+      "descEn": "Satellite-derived evapotranspiration and crop irrigation monitoring, spatiotemporal hydrometeorological analytics, and standardized hydrological geodatabases."
+    },
+    {
+      "id": "iwrm-policy",
+      "icon": "compass",
+      "titleEl": "Ολοκληρωμένη Διαχείριση Υδατικών Πόρων & Πολιτική Νερού",
+      "titleEn": "Integrated Water Resources Management & Water Policy",
+      "descEl": "Υδρο-οικονομική μοντελοποίηση, πολυκριτηριακή ανάλυση, διαχείριση ταμιευτήρων και αγροτικού νερού, λήψη αποφάσεων υπό αβεβαιότητα και εφαρμογή Οδηγιών Ε.Ε.",
+      "descEn": "Hydro-economic modelling, multicriteria decision analysis, reservoir and agricultural water optimization, uncertainty-aware planning, and EU Water Directive support."
+    }
+  ],
+  "infrastructure": [
+    {
+      "titleEl": "Δίκτυο Αυτόματων Τηλεμετρικών Σταθμών",
+      "titleEn": "Automatic Telemetric Hydrometeorological Station Network",
+      "descEl": "Δίκτυο αυτόματων σταθμών καταγραφής και τηλεμετρικής μετάδοσης μετεωρολογικών και υδρολογικών παραμέτρων σε λεκάνες απορροής της Θεσσαλίας.",
+      "descEn": "Network of automatic telemetric stations continuously recording and transmitting meteorological and hydrological parameters across Thessaly river basins."
+    },
+    {
+      "titleEl": "Υπολογιστικό Εργαστήριο (12 Θέσεις Εργασίας & 2 Servers)",
+      "titleEn": "Computational Laboratory (12 Workstations & 2 Dedicated Servers)",
+      "descEl": "Ειδικά εξοπλισμένος χώρος διδασκαλίας και έρευνας με 12 υπολογιστές υψηλών επιδόσεων και δίκτυο δύο εξυπηρετητών για απαιτητικές υδροδυναμικές και κλιματικές προσομοιώσεις.",
+      "descEn": "Dedicated teaching and research computing facility featuring 12 workstations and a dual-server cluster supporting computationally intensive hydrodynamic and climate simulations."
+    },
+    {
+      "titleEl": "Εργαστήριο Περιβαλλοντικών Αναλύσεων",
+      "titleEn": "Environmental & Water Quality Analysis Laboratory",
+      "descEl": "Εργαστηριακές υποδομές φυσικοχημικών αναλύσεων ποιότητας επιφανειακών και υπόγειων υδάτων.",
+      "descEn": "Laboratory instrumentation for physicochemical quality analysis of surface water and groundwater samples."
+    },
+    {
+      "titleEl": "Κινητή Περιβαλλοντική Μονάδα Μετρήσεων Πεδίου",
+      "titleEn": "Co-Managed Mobile Environmental Field Unit",
+      "descEl": "Συν-διαχείριση κινητής μονάδας εξοπλισμένης για επιτόπιες μετρήσεις περιβαλλοντικών και υδρολογικών παραμέτρων πεδίου.",
+      "descEn": "Co-managed mobile field unit equipped for in-situ environmental, hydrometric, and water quality measurements."
+    },
+    {
+      "titleEl": "Χώρος Έρευνας Υποψηφίων Διδακτόρων & Μεταπτυχιακών",
+      "titleEn": "Dedicated PhD & Postgraduate Research Workspace",
+      "descEl": "Εξειδικευμένος χώρος συνεργασίας και εκπόνησης διδακτορικών διατριβών, μεταπτυχιακών εργασιών και ερευνητικών προγραμμάτων στο Πεδίον Άρεως, Βόλος.",
+      "descEn": "Dedicated collaborative workspace for doctoral candidates, MSc researchers, and research project teams at the Pedion Areos campus in Volos."
+    },
+    {
+      "titleEl": "Βιβλιοθήκη Εξειδικευμένου Υδρολογικού Λογισμικού",
+      "titleEn": "Specialized Hydrological & Hydraulic Software Library",
+      "descEl": "Εμπορικές και ανοιχτού κώδικα πλατφόρμες (MODFLOW, MT3DMS, SEAWAT, HEC-RAS, HEC-HMS, MIKE, EPANET, QGIS/ArcGIS, Python/R scientific stacks).",
+      "descEn": "Comprehensive suite of commercial and open-source simulation tools (MODFLOW, MT3DMS, SEAWAT, HEC-RAS, HEC-HMS, MIKE, EPANET, QGIS/ArcGIS, Python/R hydro-analytics)."
+    }
+  ],
+  "software": [
+    {
+      "name": "UTHBAL",
+      "tag": "Surface Hydrology",
+      "descEl": "Εννοιολογικό μοντέλο μηνιαίου υδατικού ισοζυγίου λεκάνης απορροής αναπτυγμένο στο HydroLab, ευρέως εφαρμοσμένο σε ελληνικές και μεσογειακές λεκάνες για προσομοίωση απορροής και επαναφόρτισης.",
+      "descEn": "Conceptual monthly watershed water-balance model developed at HydroLab, widely applied across Greek and Mediterranean basins for runoff and groundwater recharge simulation."
+    },
+    {
+      "name": "UTHRL",
+      "tag": "Reservoir & Lake Operations",
+      "descEl": "Μοντέλο προσομοίωσης λειτουργίας και διαχείρισης λιμνών και ταμιευτήρων (αναπτυγμένο στο HydroLab), συζευγμένο με υδρολογικά και υδρογεωλογικά μοντέλα.",
+      "descEn": "Lake and reservoir operation and management model developed at HydroLab, designed for seamless coupling with catchment hydrology and groundwater systems."
+    },
+    {
+      "name": "Integrated Coupled Modelling System",
+      "tag": "Surface–Groundwater–Agronomy",
+      "descEl": "Ολοκληρωμένο πλαίσιο σύζευξης επιφανειακής υδρολογίας (UTHBAL), υπόγειας ροής (MODFLOW), νιτρορύπανσης/καλλιεργειών (REPIC / MT3DMS) και υφαλμύρωσης (SEAWAT) υπό Med-CORDEX σενάρια.",
+      "descEn": "Holistic coupled modelling framework linking surface hydrology (UTHBAL), groundwater flow (MODFLOW), crop nitrate leaching (REPIC/MT3DMS), and seawater intrusion (SEAWAT) under Med-CORDEX climate scenarios."
+    },
+    {
+      "name": "Downscaling & Extremes Toolkits",
+      "tag": "Climate & Extremes",
+      "descEl": "Εργαλεία στατιστικού καταβιβασμού κλίμακας, μη-στάσιμης ανάλυσης ακραίων βροχοπτώσεων και υπολογισμού δεικτών ξηρασίας & πυρκαγιάς (SPI, SPEI, SDVI, FWI).",
+      "descEn": "Statistical climate downscaling workflows, non-stationary extreme rainfall frequency tools, and drought/fire-weather index pipelines (SPI, SPEI, SDVI, FWI)."
+    }
+  ]
+}

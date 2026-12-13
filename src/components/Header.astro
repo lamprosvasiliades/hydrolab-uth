@@ -1,0 +1,181 @@
+---
+import { useTranslations, getAlternateUrl, withBase, type Lang } from '../i18n/ui';
+import HydroLogo from './HydroLogo.astro';
+import { Sun, Moon, Menu, X } from '@lucide/astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const currentPath = Astro.url.pathname;
+
+const navItems = [
+  { href: withBase(`/${lang}/people/`), label: t.nav.people, key: 'people' },
+  { href: withBase(`/${lang}/research/`), label: t.nav.research, key: 'research' },
+  { href: withBase(`/${lang}/projects/`), label: t.nav.projects, key: 'projects' },
+  { href: withBase(`/${lang}/publications/`), label: t.nav.publications, key: 'publications' },
+  { href: withBase(`/${lang}/teaching/`), label: t.nav.teaching, key: 'teaching' },
+  { href: withBase(`/${lang}/news/`), label: t.nav.news, key: 'news' },
+  { href: withBase(`/${lang}/contact/`), label: t.nav.contact, key: 'contact' },
+];
+
+const altLang: Lang = lang === 'el' ? 'en' : 'el';
+const altUrl = getAlternateUrl(currentPath, altLang);
+const isActive = (href: string) => currentPath.startsWith(href);
+---
+
+<header
+  class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md transition-colors dark:border-hydro-800/80 dark:bg-hydro-950/90"
+>
+  <div class="mx-auto flex h-18 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+    <a
+      href={withBase(`/${lang}/`)}
+      class="group flex shrink-0 items-center gap-2.5 focus-visible:rounded-lg"
+      aria-label={`${t.siteName} — ${t.siteFullName}`}
+    >
+      <HydroLogo size="md" />
+      <div class="flex flex-col">
+        <span class="font-display text-lg font-extrabold tracking-tight text-hydro-900 dark:text-white">
+          HydroLab
+        </span>
+        <span class="hidden whitespace-nowrap text-[11px] font-medium tracking-tight text-slate-500 xl:block dark:text-slate-400">
+          {t.university} · {t.department}
+        </span>
+        <span class="hidden whitespace-nowrap text-[11px] font-medium tracking-tight text-slate-500 sm:block xl:hidden dark:text-slate-400">
+          {lang === 'el' ? 'Π.Θ. · Πολιτικών Μηχανικών' : 'UTH · Civil Engineering'}
+        </span>
+      </div>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav class="hidden items-center gap-0.5 lg:flex xl:gap-1" aria-label="Main navigation">
+      {
+        navItems.map((item) => (
+          <a
+            href={item.href}
+            aria-current={isActive(item.href) ? 'page' : undefined}
+            class:list={[
+              'whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-medium transition-colors xl:px-3 xl:text-sm',
+              isActive(item.href)
+                ? 'bg-hydro-50 text-hydro-600 dark:bg-hydro-800/70 dark:text-cyan-300'
+                : 'text-slate-700 hover:bg-slate-100 hover:text-hydro-900 dark:text-slate-300 dark:hover:bg-hydro-900 dark:hover:text-white',
+            ]}
+          >
+            {item.label}
+          </a>
+        ))
+      }
+    </nav>
+
+    <!-- Actions: Language Switcher + Dark Mode + Mobile Menu -->
+    <div class="flex items-center gap-2">
+      <div
+        class="flex items-center rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs font-semibold dark:border-hydro-800 dark:bg-hydro-900"
+        role="group"
+        aria-label="Language switcher"
+      >
+        <a
+          href={lang === 'el' ? currentPath : altUrl}
+          hreflang="el"
+          class:list={[
+            'rounded-md px-2 py-1 transition-colors',
+            lang === 'el'
+              ? 'bg-hydro-900 text-white dark:bg-cyan-500 dark:text-hydro-950'
+              : 'text-slate-600 hover:text-hydro-900 dark:text-slate-300 dark:hover:text-white',
+          ]}
+        >
+          EL
+        </a>
+        <a
+          href={lang === 'en' ? currentPath : altUrl}
+          hreflang="en"
+          class:list={[
+            'rounded-md px-2 py-1 transition-colors',
+            lang === 'en'
+              ? 'bg-hydro-900 text-white dark:bg-cyan-500 dark:text-hydro-950'
+              : 'text-slate-600 hover:text-hydro-900 dark:text-slate-300 dark:hover:text-white',
+          ]}
+        >
+          EN
+        </a>
+      </div>
+
+      <button
+        id="theme-toggle"
+        type="button"
+        aria-label={t.theme.toggle}
+        class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-700 transition-colors hover:bg-slate-100 hover:text-hydro-900 dark:border-hydro-800 dark:bg-hydro-900 dark:text-slate-200 dark:hover:bg-hydro-800"
+      >
+        <Sun class="hidden h-4 w-4 dark:block" aria-hidden="true" />
+        <Moon class="block h-4 w-4 dark:hidden" aria-hidden="true" />
+      </button>
+
+      <button
+        id="mobile-menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Toggle navigation menu"
+        class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-700 transition-colors hover:bg-slate-100 lg:hidden dark:border-hydro-800 dark:bg-hydro-900 dark:text-slate-200"
+      >
+        <Menu id="menu-icon-open" class="h-5 w-5" aria-hidden="true" />
+        <X id="menu-icon-close" class="hidden h-5 w-5" aria-hidden="true" />
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav
+    id="mobile-menu"
+    aria-label="Mobile navigation"
+    class="hidden border-t border-slate-200 bg-white px-4 py-3 lg:hidden dark:border-hydro-800 dark:bg-hydro-950"
+  >
+    <div class="flex flex-col gap-1">
+      {
+        navItems.map((item) => (
+          <a
+            href={item.href}
+            aria-current={isActive(item.href) ? 'page' : undefined}
+            class:list={[
+              'rounded-lg px-3 py-2.5 text-sm font-medium transition-colors',
+              isActive(item.href)
+                ? 'bg-hydro-50 text-hydro-600 dark:bg-hydro-800/70 dark:text-cyan-300'
+                : 'text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-hydro-900',
+            ]}
+          >
+            {item.label}
+          </a>
+        ))
+      }
+    </div>
+  </nav>
+</header>
+
+<script is:inline>
+  (function () {
+    const themeBtn = document.getElementById('theme-toggle');
+    if (themeBtn) {
+      themeBtn.addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        try {
+          localStorage.setItem('hydrolab-theme', isDark ? 'dark' : 'light');
+        } catch {}
+      });
+    }
+    const mobileBtn = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+    if (mobileBtn && mobileMenu) {
+      mobileBtn.addEventListener('click', () => {
+        const expanded = mobileBtn.getAttribute('aria-expanded') === 'true';
+        mobileBtn.setAttribute('aria-expanded', String(!expanded));
+        mobileMenu.classList.toggle('hidden');
+        iconOpen?.classList.toggle('hidden');
+        iconClose?.classList.toggle('hidden');
+      });
+    }
+  })();
+</script>

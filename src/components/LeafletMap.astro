@@ -1,0 +1,56 @@
+---
+import type { Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const popupTitle =
+  lang === 'el'
+    ? '<strong>HydroLab — Πανεπιστήμιο Θεσσαλίας</strong><br/>Τμήμα Πολιτικών Μηχανικών<br/>Πεδίον Άρεως, 383 34 Βόλος'
+    : '<strong>HydroLab — University of Thessaly</strong><br/>Department of Civil Engineering<br/>Pedion Areos, GR-38334 Volos';
+---
+
+<div class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 dark:border-hydro-800 dark:bg-hydro-900">
+  <div
+    id="hydrolab-leaflet-map"
+    class="h-[380px] w-full z-10"
+    data-popup={popupTitle}
+    aria-label={lang === 'el' ? 'Χάρτης τοποθεσίας HydroLab, Πεδίον Άρεως Βόλος' : 'HydroLab location map, Pedion Areos Volos'}
+  >
+  </div>
+</div>
+
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+  crossorigin=""
+/>
+<script
+  is:inline
+  src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+  integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+  crossorigin=""
+></script>
+
+<script is:inline>
+  (function initMap() {
+    const el = document.getElementById('hydrolab-leaflet-map');
+    if (!el) return;
+    if (typeof window.L === 'undefined') {
+      setTimeout(initMap, 120);
+      return;
+    }
+    const coords = [39.3612, 22.9317]; // Pedion Areos, Dept. of Civil Engineering, University of Thessaly, Volos
+    const map = window.L.map(el, { scrollWheelZoom: false }).setView(coords, 16);
+    window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    }).addTo(map);
+
+    const marker = window.L.marker(coords).addTo(map);
+    marker.bindPopup(el.dataset.popup || 'HydroLab — University of Thessaly').openPopup();
+  })();
+</script>

@@ -1,1 +1,71 @@
 @import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Manrope", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-hydro-950: #061321;
+  --color-hydro-900: #0b2545;
+  --color-hydro-800: #133c55;
+  --color-hydro-700: #1b5272;
+  --color-hydro-600: #0e7490;
+  --color-hydro-500: #0891b2;
+  --color-hydro-400: #22d3ee;
+  --color-hydro-300: #67e8f9;
+  --color-hydro-100: #e0f2fe;
+  --color-hydro-50: #f0f9ff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    @apply bg-white text-slate-900 antialiased selection:bg-cyan-100 selection:text-hydro-900 dark:bg-hydro-950 dark:text-slate-100 dark:selection:bg-cyan-900/60 dark:selection:text-cyan-100;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-cyan-600 dark:outline-cyan-400;
+  }
+}
+
+/* Subtle hydrological topographic contour background pattern */
+.topo-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%230e7490' stroke-width='1' stroke-opacity='0.09'%3E%3Cpath d='M-50 120 C 90 60, 180 180, 320 130 C 440 90, 510 170, 650 110'/%3E%3Cpath d='M-50 175 C 110 115, 200 230, 340 180 C 460 135, 530 220, 650 165'/%3E%3Cpath d='M-50 230 C 120 175, 215 280, 355 235 C 475 190, 540 270, 650 220'/%3E%3Cpath d='M-50 320 C 80 280, 190 365, 310 330 C 430 295, 520 360, 650 315'/%3E%3Cpath d='M-50 390 C 100 345, 210 435, 340 395 C 455 360, 535 425, 650 385'/%3E%3Cpath d='M-50 470 C 115 430, 230 510, 360 465 C 480 425, 550 490, 650 455'/%3E%3Cpath d='M120 -30 C 150 90, 260 110, 290 220 C 320 330, 230 440, 270 630'/%3E%3Cpath d='M420 -30 C 390 100, 480 190, 450 310 C 420 420, 510 500, 470 630'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 600px 600px;
+}
+
+.dark .topo-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%2322d3ee' stroke-width='1' stroke-opacity='0.08'%3E%3Cpath d='M-50 120 C 90 60, 180 180, 320 130 C 440 90, 510 170, 650 110'/%3E%3Cpath d='M-50 175 C 110 115, 200 230, 340 180 C 460 135, 530 220, 650 165'/%3E%3Cpath d='M-50 230 C 120 175, 215 280, 355 235 C 475 190, 540 270, 650 220'/%3E%3Cpath d='M-50 320 C 80 280, 190 365, 310 330 C 430 295, 520 360, 650 315'/%3E%3Cpath d='M-50 390 C 100 345, 210 435, 340 395 C 455 360, 535 425, 650 385'/%3E%3Cpath d='M-50 470 C 115 430, 230 510, 360 465 C 480 425, 550 490, 650 455'/%3E%3Cpath d='M120 -30 C 150 90, 260 110, 290 220 C 320 330, 230 440, 270 630'/%3E%3Cpath d='M420 -30 C 390 100, 480 190, 450 310 C 420 420, 510 500, 470 630'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth prose styling for Markdown content */
+.hydro-prose p {
+  @apply mb-4 leading-relaxed text-slate-700 dark:text-slate-300;
+}
+.hydro-prose h2 {
+  @apply mt-8 mb-3 text-xl font-bold text-hydro-900 dark:text-white;
+}
+.hydro-prose h3 {
+  @apply mt-6 mb-2 text-lg font-semibold text-hydro-900 dark:text-slate-100;
+}
+.hydro-prose ul {
+  @apply mb-4 list-disc space-y-1.5 pl-5 text-slate-700 dark:text-slate-300;
+}
+.hydro-prose a {
+  @apply font-medium text-hydro-600 underline decoration-hydro-600/30 underline-offset-4 hover:decoration-hydro-600 dark:text-cyan-400;
+}

@@ -1,0 +1,66 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { useTranslations, withBase, type Lang } from '../../../i18n/ui';
+import { ArrowLeft, Calendar } from '@lucide/astro';
+
+export async function getStaticPaths() {
+  const items = await getCollection('news');
+  const langs: Lang[] = ['el', 'en'];
+  return langs.flatMap((lang) =>
+    items.map((entry) => ({
+      params: { lang, slug: entry.data.slug },
+      props: { item: entry.data },
+    }))
+  );
+}
+
+const lang = Astro.params.lang as Lang;
+const { item } = Astro.props;
+const t = useTranslations(lang);
+
+const title = lang === 'el' ? item.titleEl : item.titleEn;
+const excerpt = lang === 'el' ? item.excerptEl : item.excerptEn;
+const body = lang === 'el' ? item.bodyEl : item.bodyEn;
+const dateFormatted = item.date.toLocaleDateString(lang === 'el' ? 'el-GR' : 'en-GB', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+});
+---
+
+<BaseLayout lang={lang} title={title} description={excerpt}>
+  <article class="py-14">
+    <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+      <a
+        href={withBase(`/${lang}/news/`)}
+        class="inline-flex items-center gap-1.5 text-sm font-semibold text-hydro-600 hover:text-hydro-900 dark:text-cyan-400"
+      >
+        <ArrowLeft class="h-4 w-4" aria-hidden="true" />
+        <span>{t.news.backToNews}</span>
+      </a>
+
+      <div class="mt-6 flex flex-wrap items-center gap-3 text-xs">
+        <span class="rounded-full bg-hydro-50 px-3 py-0.5 font-semibold text-hydro-700 dark:bg-hydro-800 dark:text-cyan-300">
+          {t.news.categories[item.category]}
+        </span>
+        <span class="inline-flex items-center gap-1.5 font-mono text-slate-500 dark:text-slate-400">
+          <Calendar class="h-3.5 w-3.5" aria-hidden="true" />
+          {dateFormatted}
+        </span>
+      </div>
+
+      <h1 class="mt-4 text-3xl font-extrabold leading-tight text-hydro-900 sm:text-4xl dark:text-white">
+        {title}
+      </h1>
+
+      <p class="mt-4 text-lg font-medium leading-relaxed text-slate-600 dark:text-slate-300">
+        {excerpt}
+      </p>
+
+      <div class="hydro-prose mt-8 border-t border-slate-200 pt-8 dark:border-hydro-800">
+        {body.split('\n\n').map((para) => <p>{para}</p>)}
+      </div>
+    </div>
+  </article>
+</BaseLayout>

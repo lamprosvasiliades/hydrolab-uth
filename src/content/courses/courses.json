@@ -1,0 +1,233 @@
+[
+  {
+    "id": "ug-hydrology",
+    "code": "GK2800",
+    "level": "undergraduate",
+    "titleEl": "Υδρολογία",
+    "titleEn": "Hydrology",
+    "descriptionEl": "Υδρολογικός κύκλος, υδατικό ισοζύγιο, ανάλυση βροχόπτωσης, εξάτμιση/εξατμισοδιαπνοή, διήθηση, υδρογραφήματα απορροής και στατιστική υδρολογία.",
+    "descriptionEn": "Hydrological cycle, catchment water balance, precipitation analysis, evaporation/evapotranspiration, infiltration, runoff hydrographs, and statistical hydrology.",
+    "semester": "5ο / 5th",
+    "ects": 5,
+    "instructors": [
+      "lampros-vasiliades"
+    ],
+    "eclassUrl": "https://civ.uth.gr/course/gk2800/"
+  },
+  {
+    "id": "ug-water-resources-management",
+    "code": "YP0100",
+    "level": "undergraduate",
+    "titleEl": "Διαχείριση Υδατικών Πόρων",
+    "titleEn": "Water Resources Management",
+    "descriptionEl": "Ολοκληρωμένη διαχείριση υδατικών πόρων σε επίπεδο λεκάνης απορροής, Οδηγία Πλαίσιο 2000/60/ΕΚ, υδρο-οικονομική ανάλυση, βελτιστοποίηση και λήψη αποφάσεων υπό αβεβαιότητα.",
+    "descriptionEn": "Integrated river basin water resources management, EU Water Framework Directive 2000/60/EC, hydro-economic valuation, optimization, and decision-making under uncertainty.",
+    "semester": "7ο / 7th",
+    "ects": 5,
+    "instructors": [
+      "nikitas-mylopoulos"
+    ],
+    "eclassUrl": "https://civ.uth.gr/person/nikitas/"
+  },
+  {
+    "id": "ug-water-supply-sewerage",
+    "code": "YP0200",
+    "level": "undergraduate",
+    "titleEl": "Ύδρευση και Αποχέτευση Οικισμών",
+    "titleEn": "Water Supply and Sewerage Systems",
+    "descriptionEl": "Σχεδιασμός και υδραυλική επίλυση δικτύων ύδρευσης, εξωτερικών υδραγωγείων, δεξαμενών και δικτύων αποχέτευσης ακαθάρτων και ομβρίων υδάτων.",
+    "descriptionEn": "Hydraulic design and analysis of urban water distribution networks, transmission mains, storage tanks, and sanitary/stormwater sewerage systems.",
+    "semester": "6ο / 6th",
+    "ects": 5,
+    "instructors": [
+      "nikitas-mylopoulos"
+    ],
+    "eclassUrl": "https://civ.uth.gr/person/nikitas/"
+  },
+  {
+    "id": "ug-land-reclamation",
+    "code": "YP0300",
+    "level": "undergraduate",
+    "titleEl": "Εγγειοβελτιωτικά Έργα",
+    "titleEn": "Land Reclamation Projects",
+    "descriptionEl": "Αρδευτικές ανάγκες καλλιεργειών, σχεδιασμός αρδευτικών και στραγγιστικών δικτύων, διαχείριση αγροτικού νερού και προστασία γεωργικών εδαφών.",
+    "descriptionEn": "Crop water requirements, design of irrigation and drainage networks, agricultural water allocation, and soil salinity control.",
+    "semester": "8ο / 8th",
+    "ects": 5,
+    "instructors": [
+      "nikitas-mylopoulos"
+    ],
+    "eclassUrl": "https://civ.uth.gr/person/nikitas/"
+  },
+  {
+    "id": "ug-gis",
+    "code": "YP0400",
+    "level": "undergraduate",
+    "titleEl": "Γεωγραφικά Συστήματα Πληροφοριών (GIS)",
+    "titleEn": "Geographic Information Systems (GIS)",
+    "descriptionEl": "Χωρικά δεδομένα, ψηφιακά μοντέλα εδάφους (DEM), υδρογραφική ανάλυση λεκανών απορροής και εφαρμογές GIS σε έργα πολιτικού μηχανικού.",
+    "descriptionEn": "Spatial data models, digital elevation models (DEM), watershed delineation, and GIS workflows in civil and environmental engineering.",
+    "semester": "7ο / 7th",
+    "ects": 5,
+    "instructors": [
+      "lampros-vasiliades"
+    ],
+    "eclassUrl": "https://civ.uth.gr/person/lvassil/"
+  },
+  {
+    "id": "ug-extreme-hydrology",
+    "code": "YP0500",
+    "level": "undergraduate",
+    "titleEl": "Διαχείριση Ακραίων Υδρολογικών Φαινομένων",
+    "titleEn": "Management of Extreme Hydrological Phenomena",
+    "descriptionEl": "Στατιστική ανάλυση συχνότητας πλημμυρών και ξηρασιών, δείκτες ξηρασίας, εκτίμηση πλημμυρικού κινδύνου και μέτρα προστασίας και έγκαιρης προειδοποίησης.",
+    "descriptionEn": "Frequency analysis of floods and droughts, drought indices, flood risk assessment, non-stationary extremes, and early warning strategies.",
+    "semester": "8ο / 8th",
+    "ects": 5,
+    "instructors": [
+      "lampros-vasiliades",
+      "marios-spiliotopoulos"
+    ],
+    "eclassUrl": "https://civ.uth.gr/person/lvassil/"
+  },
+  {
+    "id": "ug-hydrologic-modeling",
+    "code": "YP0600",
+    "level": "undergraduate",
+    "titleEl": "Υδρολογική Προσομοίωση και Πρόγνωση",
+    "titleEn": "Hydrologic Modeling and Forecasting",
+    "descriptionEl": "Συγκεντρωτικά και κατανεμημένα υδρολογικά μοντέλα βροχής–απορροής, βαθμονόμηση, ανάλυση αβεβαιότητας και επιχειρησιακή υδρολογική πρόγνωση.",
+    "descriptionEn": "Lumped and distributed rainfall–runoff models, calibration, uncertainty quantification, and operational hydrological forecasting.",
+    "semester": "8ο / 8th",
+    "ects": 5,
+    "instructors": [
+      "lampros-vasiliades"
+    ],
+    "eclassUrl": "https://civ.uth.gr/person/lvassil/"
+  },
+  {
+    "id": "ug-spatial-remote-sensing",
+    "code": "YP0700",
+    "level": "undergraduate",
+    "titleEl": "Ειδικές Χωρικές Αναλύσεις και Εφαρμογές Τηλεπισκόπησης σε Έργα Πολιτικού Μηχανικού",
+    "titleEn": "Spatial Analysis Techniques and Remote Sensing Applications in Civil Engineering",
+    "descriptionEl": "Επεξεργασία δορυφορικών εικόνων (Sentinel, Landsat, MODIS), γεωστατιστική παρεμβολή και παρακολούθηση υδάτινων και χερσαίων πόρων.",
+    "descriptionEn": "Satellite imagery processing (Sentinel, Landsat, MODIS), geostatistical interpolation, and remote sensing monitoring for civil engineering.",
+    "semester": "9ο / 9th",
+    "ects": 5,
+    "instructors": [
+      "lampros-vasiliades",
+      "marios-spiliotopoulos"
+    ],
+    "eclassUrl": "https://civ.uth.gr/person/spilioto/"
+  },
+  {
+    "id": "ug-groundwater-hydraulics",
+    "code": "YP0800",
+    "level": "undergraduate",
+    "titleEl": "Υπόγεια Υδραυλική",
+    "titleEn": "Groundwater Hydraulics",
+    "descriptionEl": "Νόμος Darcy, ροή σε περιορισμένους και φρεατικούς υδροφορείς, υδραυλική γεωτρήσεων, αριθμητική προσομοίωση υπόγειας ροής (MODFLOW) και μεταφορά ρύπων.",
+    "descriptionEn": "Darcy's law, confined and unconfined aquifer flow, well hydraulics, numerical groundwater modelling (MODFLOW), and contaminant transport.",
+    "semester": "7ο / 7th",
+    "ects": 5,
+    "instructors": [
+      "aikaterini-lyra"
+    ],
+    "eclassUrl": "https://civ.uth.gr/person/klyra/"
+  },
+  {
+    "id": "ug-prob-stats",
+    "code": "GK1400",
+    "level": "undergraduate",
+    "titleEl": "Πιθανότητες και Στατιστική",
+    "titleEn": "Probability and Statistics",
+    "descriptionEl": "Θεωρία πιθανοτήτων, κατανομές ακραίων τιμών, έλεγχοι υποθέσεων και παλινδρόμηση με εφαρμογές στον σχεδιασμό έργων πολιτικού μηχανικού.",
+    "descriptionEn": "Probability theory, extreme-value distributions, hypothesis testing, and regression applied to civil engineering problems.",
+    "semester": "3ο / 3rd",
+    "ects": 5,
+    "instructors": [
+      "marios-spiliotopoulos"
+    ],
+    "eclassUrl": "https://civ.uth.gr/person/spilioto/"
+  },
+  {
+    "id": "pg-flood-simulation",
+    "code": "MSc-01",
+    "level": "postgraduate",
+    "titleEl": "Προσομοίωση Πλημμυρών και Αντιπλημμυρικά Έργα",
+    "titleEn": "Flood Simulation and Flood Protection Works",
+    "descriptionEl": "Προηγμένη υδρολογική και 1D/2D υδροδυναμική προσομοίωση πλημμυρών, χαρτογράφηση πλημμυρικού κινδύνου και σχεδιασμός αντιπλημμυρικών έργων και πράσινων υποδομών.",
+    "descriptionEn": "Advanced hydrological and 1D/2D hydrodynamic flood modelling, hazard mapping, and design of structural and nature-based flood protection works.",
+    "semester": "ΠΜΣ / MSc",
+    "ects": 6,
+    "instructors": [
+      "nikitas-mylopoulos",
+      "lampros-vasiliades"
+    ],
+    "eclassUrl": "https://civ.uth.gr/"
+  },
+  {
+    "id": "pg-hydromet-hazards",
+    "code": "MSc-02",
+    "level": "postgraduate",
+    "titleEl": "Διαχείριση και Πρόγνωση Υδρομετεωρολογικών Κινδύνων",
+    "titleEn": "Management and Forecasting of Hydrometeorological Hazards",
+    "descriptionEl": "Συστήματα έγκαιρης προειδοποίησης, προγνωστική αβεβαιότητα, ακραίες καταιγίδες (π.χ. Medicanes), ξηρασίες και κλιματική προσαρμογή.",
+    "descriptionEn": "Early warning systems, ensemble forecasting uncertainty, severe convective storms and Medicanes, droughts, and climate adaptation.",
+    "semester": "ΠΜΣ / MSc",
+    "ects": 6,
+    "instructors": [
+      "lampros-vasiliades",
+      "marios-spiliotopoulos"
+    ],
+    "eclassUrl": "https://civ.uth.gr/"
+  },
+  {
+    "id": "pg-natural-disasters-water",
+    "code": "MSc-03",
+    "level": "postgraduate",
+    "titleEl": "Φυσικές Καταστροφές και Διαχείριση Υδάτων και Υδατικών Πόρων",
+    "titleEn": "Natural Disasters and Water Resources Management",
+    "descriptionEl": "Αποτίμηση επιπτώσεων φυσικών καταστροφών στα υδροσυστήματα, διαχείριση κρίσεων και θεσμικό/κοινωνικοοικονομικό πλαίσιο ανθεκτικότητας.",
+    "descriptionEn": "Impact assessment of natural hazards on water systems, crisis preparedness, and institutional/socio-economic resilience frameworks.",
+    "semester": "ΠΜΣ / MSc",
+    "ects": 6,
+    "instructors": [
+      "nikitas-mylopoulos",
+      "lampros-vasiliades"
+    ],
+    "eclassUrl": "https://civ.uth.gr/"
+  },
+  {
+    "id": "pg-meteorology-climate",
+    "code": "MSc-04",
+    "level": "postgraduate",
+    "titleEl": "Μετεωρολογία – Υδρομετεωρολογία, Μετεωρολογικοί Κίνδυνοι και Περιβαλλοντικές Αλλαγές",
+    "titleEn": "Meteorology–Hydrometeorology, Meteorological Hazards and Environmental Change",
+    "descriptionEl": "Ατμοσφαιρικές διεργασίες, περιφερειακά κλιματικά μοντέλα (Med-CORDEX), καταβιβασμός κλίμακας και εκτίμηση υδροκλιματικών κινδύνων.",
+    "descriptionEn": "Atmospheric dynamics, regional climate models (Med-CORDEX), statistical downscaling, and hydroclimatic risk projection.",
+    "semester": "ΠΜΣ / MSc",
+    "ects": 6,
+    "instructors": [
+      "lampros-vasiliades",
+      "marios-spiliotopoulos"
+    ],
+    "eclassUrl": "https://civ.uth.gr/"
+  },
+  {
+    "id": "pg-geospatial-env",
+    "code": "MSc-05",
+    "level": "postgraduate",
+    "titleEl": "Γεωχωρικές Τεχνολογίες στη Διαχείριση του Περιβάλλοντος",
+    "titleEn": "Geospatial Technologies in Environmental Management",
+    "descriptionEl": "Εφαρμογές τηλεπισκόπησης, δορυφορικών δεικτών και χωρικής μοντελοποίησης στη διαχείριση οικοσυστημάτων και υδατικών πόρων.",
+    "descriptionEn": "Remote sensing indices, earth observation pipelines, and spatial modelling for ecosystem and watershed management.",
+    "semester": "ΠΜΣ / MSc",
+    "ects": 6,
+    "instructors": [
+      "marios-spiliotopoulos"
+    ],
+    "eclassUrl": "https://civ.uth.gr/"
+  }
+]

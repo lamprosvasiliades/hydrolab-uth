@@ -1,0 +1,160 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { useTranslations, withBase, type Lang } from '../../../i18n/ui';
+import { BookOpen, GraduationCap, ExternalLink } from '@lucide/astro';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'el' } }, { params: { lang: 'en' } }];
+}
+
+const lang = Astro.params.lang as Lang;
+const t = useTranslations(lang);
+
+const [courses, members] = await Promise.all([
+  getCollection('courses'),
+  getCollection('members'),
+]);
+
+const memberBySlug = new Map(members.map((m) => [m.data.slug, m.data]));
+const undergrad = courses.filter((c) => c.data.level === 'undergraduate');
+const postgrad = courses.filter((c) => c.data.level === 'postgraduate');
+---
+
+<BaseLayout lang={lang} title={t.teaching.title} description={t.teaching.subtitle}>
+  <section class="topo-bg border-b border-slate-200 bg-slate-50/60 py-14 dark:border-hydro-800 dark:bg-hydro-900/30">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h1 class="text-3xl font-extrabold text-hydro-900 sm:text-4xl dark:text-white">{t.teaching.title}</h1>
+      <p class="mt-3 max-w-2xl text-base text-slate-600 dark:text-slate-300">{t.teaching.subtitle}</p>
+    </div>
+  </section>
+
+  <section class="py-14">
+    <div class="mx-auto max-w-7xl space-y-16 px-4 sm:px-6 lg:px-8">
+      <!-- Undergraduate -->
+      <div>
+        <div class="flex items-center gap-2.5">
+          <BookOpen class="h-5 w-5 text-hydro-600 dark:text-cyan-400" aria-hidden="true" />
+          <h2 class="text-2xl font-extrabold text-hydro-900 dark:text-white">
+            {t.teaching.undergraduate}
+          </h2>
+          <span class="rounded-full bg-slate-100 px-2.5 py-0.5 font-mono text-xs font-semibold text-slate-600 dark:bg-hydro-800 dark:text-slate-300">
+            {undergrad.length}
+          </span>
+        </div>
+
+        <div class="mt-6 grid gap-5 md:grid-cols-2">
+          {
+            undergrad.map(({ data: c }) => (
+              <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 dark:border-hydro-800 dark:bg-hydro-900/50">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                    <span class="font-mono font-bold text-hydro-600 dark:text-cyan-400">{c.code}</span>
+                    <div class="flex items-center gap-2 font-mono text-slate-500 dark:text-slate-400">
+                      {c.semester && <span>{t.teaching.semester}: {c.semester}</span>}
+                      {c.ects && <span>· {c.ects} {t.teaching.ects}</span>}
+                    </div>
+                  </div>
+                  <h3 class="mt-2 text-lg font-bold text-hydro-900 dark:text-white">
+                    {lang === 'el' ? c.titleEl : c.titleEn}
+                  </h3>
+                  <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                    {lang === 'el' ? c.descriptionEl : c.descriptionEn}
+                  </p>
+                </div>
+
+                <div class="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4 text-xs dark:border-hydro-800/80">
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="text-slate-500 dark:text-slate-400">{t.teaching.instructors}:</span>
+                    {c.instructors.map((slug) => {
+                      const m = memberBySlug.get(slug);
+                      if (!m) return null;
+                      return (
+                        <a
+                          href={withBase(`/${lang}/people/${slug}/`)}
+                          class="rounded-md bg-slate-100 px-2 py-0.5 font-semibold text-hydro-800 hover:bg-hydro-100 dark:bg-hydro-800 dark:text-cyan-200"
+                        >
+                          {lang === 'el' ? m.nameEl : m.nameEn}
+                        </a>
+                      );
+                    })}
+                  </div>
+                  {c.eclassUrl && (
+                    <a
+                      href={c.eclassUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 font-semibold text-hydro-600 hover:text-hydro-900 dark:text-cyan-400"
+                    >
+                      <span>{t.teaching.eclass}</span>
+                      <ExternalLink class="h-3 w-3" aria-hidden="true" />
+                    </a>
+                  )}
+                </div>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+
+      <!-- Postgraduate -->
+      <div>
+        <div class="flex items-center gap-2.5">
+          <GraduationCap class="h-5 w-5 text-hydro-600 dark:text-cyan-400" aria-hidden="true" />
+          <h2 class="text-2xl font-extrabold text-hydro-900 dark:text-white">
+            {t.teaching.postgraduate}
+          </h2>
+          <span class="rounded-full bg-slate-100 px-2.5 py-0.5 font-mono text-xs font-semibold text-slate-600 dark:bg-hydro-800 dark:text-slate-300">
+            {postgrad.length}
+          </span>
+        </div>
+
+        <div class="mt-4 rounded-2xl border border-hydro-600/20 bg-hydro-50/70 p-6 dark:border-cyan-400/20 dark:bg-hydro-900/60">
+          <h3 class="text-base font-bold text-hydro-900 dark:text-cyan-200">{t.teaching.hydrohasardsTitle}</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+            {t.teaching.hydrohasardsDesc}
+          </p>
+        </div>
+
+        <div class="mt-6 grid gap-5 md:grid-cols-2">
+          {
+            postgrad.map(({ data: c }) => (
+              <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 dark:border-hydro-800 dark:bg-hydro-900/50">
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs">
+                    <span class="rounded-full bg-hydro-50 px-2.5 py-0.5 font-mono font-semibold text-hydro-700 dark:bg-hydro-800 dark:text-cyan-300">
+                      {c.semester}
+                    </span>
+                    {c.ects && <span class="font-mono text-slate-500 dark:text-slate-400">{c.ects} {t.teaching.ects}</span>}
+                  </div>
+                  <h3 class="mt-2.5 text-lg font-bold text-hydro-900 dark:text-white">
+                    {lang === 'el' ? c.titleEl : c.titleEn}
+                  </h3>
+                  <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                    {lang === 'el' ? c.descriptionEl : c.descriptionEn}
+                  </p>
+                </div>
+
+                <div class="mt-5 flex flex-wrap items-center gap-1.5 border-t border-slate-100 pt-4 text-xs dark:border-hydro-800/80">
+                  <span class="text-slate-500 dark:text-slate-400">{t.teaching.instructors}:</span>
+                  {c.instructors.map((slug) => {
+                    const m = memberBySlug.get(slug);
+                    if (!m) return null;
+                    return (
+                      <a
+                        href={withBase(`/${lang}/people/${slug}/`)}
+                        class="rounded-md bg-slate-100 px-2 py-0.5 font-semibold text-hydro-800 hover:bg-hydro-100 dark:bg-hydro-800 dark:text-cyan-200"
+                      >
+                        {lang === 'el' ? m.nameEl : m.nameEn}
+                      </a>
+                    );
+                  })}
+                </div>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

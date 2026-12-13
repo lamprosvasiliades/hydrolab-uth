@@ -1,16 +1,23 @@
 ---
+import { withBase } from '../i18n/ui';
+const target = withBase('/el/');
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+<!doctype html>
+<html lang="el">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+    <link rel="canonical" href={target} />
+    <title>HydroLab — Πανεπιστήμιο Θεσσαλίας</title>
+    <script is:inline define:vars={{ elUrl: withBase('/el/'), enUrl: withBase('/en/') }}>
+      (function () {
+        const lang = (navigator.language || '').toLowerCase();
+        window.location.replace(lang.startsWith('el') ? elUrl : elUrl);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to <a href={target}>HydroLab</a>…</p>
+  </body>
 </html>

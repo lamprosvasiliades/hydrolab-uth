@@ -1,0 +1,330 @@
+# Pages CMS configuration for HydroLab (University of Thessaly)
+# Connect this GitHub repository at https://app.pagescms.org for zero-code visual editing.
+
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: news
+    label: Νέα & Εκδηλώσεις (News & Events)
+    type: collection
+    path: src/content/news
+    format: yaml-frontmatter
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view:
+      fields: [titleEl, category, date, featured]
+      primary: titleEl
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: slug
+        label: URL Slug (λατινικοί χαρακτήρες & παύλες)
+        type: string
+        required: true
+      - name: date
+        label: Ημερομηνία
+        type: date
+        required: true
+      - name: category
+        label: Κατηγορία
+        type: select
+        required: true
+        options:
+          values:
+            - { value: announcement, label: Ανακοίνωση / Announcement }
+            - { value: conference, label: Συνέδριο / Conference }
+            - { value: award, label: Διάκριση / Award }
+            - { value: position, label: Θέση / Open Position }
+      - name: featured
+        label: Εμφάνιση στην Αρχική
+        type: boolean
+        default: true
+      - name: titleEl
+        label: Τίτλος (Ελληνικά)
+        type: string
+        required: true
+      - name: titleEn
+        label: Title (English)
+        type: string
+        required: true
+      - name: excerptEl
+        label: Σύντομη Περίληψη (Ελληνικά)
+        type: text
+        required: true
+      - name: excerptEn
+        label: Short Excerpt (English)
+        type: text
+        required: true
+      - name: bodyEl
+        label: Κείμενο Ανακοίνωσης (Ελληνικά)
+        type: text
+        required: true
+      - name: bodyEn
+        label: Announcement Body (English)
+        type: text
+        required: true
+      - name: image
+        label: Εικόνα (προαιρετικά)
+        type: image
+      - name: externalUrl
+        label: Εξωτερικός Σύνδεσμος (προαιρετικά)
+        type: string
+
+  - name: members
+    label: Μέλη Εργαστηρίου (People)
+    type: collection
+    path: src/content/members
+    format: yaml-frontmatter
+    filename: '{fields.slug}.md'
+    view:
+      fields: [nameEl, roleEl, category, order]
+      primary: nameEl
+      sort: [order, nameEl]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: slug
+        label: URL Slug (ίδιο με το data/members.json)
+        type: string
+        required: true
+      - name: order
+        label: Σειρά εμφάνισης (μικρότερος αριθμός πρώτος)
+        type: number
+        default: 50
+      - name: category
+        label: Κατηγορία
+        type: select
+        required: true
+        options:
+          values:
+            - { value: faculty, label: Μέλη ΔΕΠ & ΕΔΙΠ / Faculty & Staff }
+            - { value: postdoc, label: Μεταδιδακτορικοί Ερευνητές / Postdocs }
+            - { value: phd, label: Υποψήφιοι Διδάκτορες / PhD Candidates }
+            - { value: collaborator, label: Συνεργάτες / Collaborators }
+            - { value: alumni, label: Απόφοιτοι / Alumni }
+      - name: isDirector
+        label: Διευθυντής Εργαστηρίου
+        type: boolean
+        default: false
+      - name: nameEl
+        label: Ονοματεπώνυμο (Ελληνικά)
+        type: string
+        required: true
+      - name: nameEn
+        label: Full Name (English)
+        type: string
+        required: true
+      - name: roleEl
+        label: Ιδιότητα / Βαθμίδα (Ελληνικά)
+        type: string
+        required: true
+      - name: roleEn
+        label: Role / Title (English)
+        type: string
+        required: true
+      - name: email
+        label: Email
+        type: string
+      - name: phone
+        label: Τηλέφωνο
+        type: string
+      - name: officeHoursEl
+        label: Ώρες Γραφείου (Ελληνικά)
+        type: string
+      - name: officeHoursEn
+        label: Office Hours (English)
+        type: string
+      - name: photo
+        label: Φωτογραφία Προφίλ (ανέβασμα στο /images/members/)
+        type: image
+        options:
+          input: public/images/members
+          output: /images/members
+      - name: photoFallbackUrl
+        label: Εξωτερικό URL Φωτογραφίας (π.χ. civ.uth.gr)
+        type: string
+      - name: bioEl
+        label: Βιογραφικό (Ελληνικά)
+        type: text
+        required: true
+      - name: bioEn
+        label: Biography (English)
+        type: text
+        required: true
+      - name: interestsEl
+        label: Ερευνητικά Ενδιαφέροντα (Ελληνικά)
+        type: string
+        list: true
+      - name: interestsEn
+        label: Research Interests (English)
+        type: string
+        list: true
+      - name: educationEl
+        label: Εκπαίδευση (Ελληνικά)
+        type: string
+        list: true
+      - name: educationEn
+        label: Education (English)
+        type: string
+        list: true
+      - name: phdTopicEl
+        label: Θέμα Διδακτορικής Διατριβής (Ελληνικά)
+        type: string
+      - name: phdTopicEn
+        label: Doctoral Dissertation Topic (English)
+        type: string
+      - name: supervisorEl
+        label: Επιβλέπων Καθηγητής (Ελληνικά)
+        type: string
+      - name: supervisorEn
+        label: Supervisor (English)
+        type: string
+      - name: links
+        label: Ακαδημαϊκά Προφίλ & Σύνδεσμοι
+        type: object
+        fields:
+          - { name: orcid, label: 'ORCID ID (π.χ. 0000-0002-1427-0007)', type: string }
+          - { name: googleScholar, label: 'Google Scholar URL', type: string }
+          - { name: scopus, label: 'Scopus URL', type: string }
+          - { name: uthProfile, label: 'civ.uth.gr Profile URL', type: string }
+          - { name: researchgate, label: 'ResearchGate URL', type: string }
+          - { name: linkedin, label: 'LinkedIn URL', type: string }
+          - { name: personalWebsite, label: 'Personal Website URL', type: string }
+
+  - name: projects
+    label: Ερευνητικά Προγράμματα (Projects)
+    type: collection
+    path: src/content/projects
+    format: yaml-frontmatter
+    filename: '{fields.slug}.md'
+    view:
+      fields: [acronym, titleEl, status, startYear, featured]
+      primary: titleEl
+      sort: [startYear, titleEl]
+      default:
+        sort: startYear
+        order: desc
+    fields:
+      - name: slug
+        label: URL Slug
+        type: string
+        required: true
+      - name: acronym
+        label: Ακρωνύμιο Έργου
+        type: string
+      - name: titleEl
+        label: Τίτλος Έργου (Ελληνικά)
+        type: string
+        required: true
+      - name: titleEn
+        label: Project Title (English)
+        type: string
+        required: true
+      - name: status
+        label: Κατάσταση
+        type: select
+        required: true
+        options:
+          values:
+            - { value: active, label: Ενεργό / Πρόσφατο (Active) }
+            - { value: completed, label: Ολοκληρωμένο (Completed) }
+      - name: featured
+        label: Επιλεγμένο στην Αρχική (Featured)
+        type: boolean
+        default: false
+      - name: startYear
+        label: Έτος Έναρξης
+        type: number
+        required: true
+      - name: endYear
+        label: Έτος Λήξης
+        type: number
+      - name: durationLabel
+        label: Διάρκεια (π.χ. 05/2024 – 04/2025)
+        type: string
+        required: true
+      - name: funderEl
+        label: Φορέας Χρηματοδότησης (Ελληνικά)
+        type: string
+        required: true
+      - name: funderEn
+        label: Funding Agency (English)
+        type: string
+        required: true
+      - name: funderCategory
+        label: Κατηγορία Φορέα
+        type: select
+        options:
+          values:
+            - { value: eu, label: Ευρωπαϊκή Ένωση (EU) }
+            - { value: cost, label: COST Action }
+            - { value: national, label: Εθνικοί Φορείς (National) }
+            - { value: foundation, label: Ιδρύματα (Foundation) }
+            - { value: regional, label: Περιφέρεια / Δήμοι (Regional) }
+            - { value: self, label: Αυτοχρηματοδοτούμενο (Self-Funded) }
+      - name: budget
+        label: Προϋπολογισμός (προαιρετικά)
+        type: string
+      - name: roleEl
+        label: Ρόλος / Επιστημονικά Υπεύθυνος (Ελληνικά)
+        type: string
+        required: true
+      - name: roleEn
+        label: Role / Principal Investigator (English)
+        type: string
+        required: true
+      - name: members
+        label: Slugs Εμπλεκόμενων Μελών HydroLab
+        type: string
+        list: true
+      - name: partners
+        label: Εταίροι & Συνεργαζόμενοι Φορείς
+        type: string
+        list: true
+      - name: summaryEl
+        label: Σύνοψη Έργου (Ελληνικά)
+        type: text
+        required: true
+      - name: summaryEn
+        label: Project Summary (English)
+        type: text
+        required: true
+      - name: website
+        label: Εξωτερικός Σύνδεσμος Έργου
+        type: string
+      - name: topics
+        label: Θεματικές (Tags)
+        type: string
+        list: true
+
+  - name: sync_members
+    label: Ρυθμίσεις Εβδομαδιαίου Sync (data/members.json)
+    type: file
+    path: data/members.json
+    format: json
+    fields:
+      - name: lab_name
+        label: Όνομα Εργαστηρίου
+        type: string
+      - name: institution
+        label: Ίδρυμα
+        type: string
+      - name: members
+        label: Μέλη για Αυτόματο Sync Δημοσιεύσεων
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: Slug Μέλους, type: string, required: true }
+          - { name: name, label: Name (EN), type: string, required: true }
+          - { name: name_el, label: Όνομα (EL), type: string }
+          - { name: name_variants, label: Παραλλαγές Ονόματος Συγγραφέα, type: string, list: true }
+          - { name: active, label: Ενεργό στο Sync, type: boolean, default: true }
+          - { name: orcid_id, label: ORCID ID, type: string }
+          - { name: scopus_author_id, label: Scopus Author ID, type: string }
+          - { name: google_scholar_id, label: Google Scholar ID, type: string }
+          - { name: openalex_author_id, label: OpenAlex Author ID, type: string }
+          - { name: personal_website_url, label: Personal / Dept Website URL, type: string }

@@ -1,0 +1,59 @@
+---
+interface Props {
+  size?: 'sm' | 'md' | 'lg';
+}
+const { size = 'md' } = Astro.props;
+const dims = size === 'sm' ? 'h-8 w-8' : size === 'lg' ? 'h-12 w-12' : 'h-10 w-10';
+---
+
+<svg
+  class={`${dims} shrink-0`}
+  viewBox="0 0 48 48"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+>
+  <rect
+    x="2"
+    y="2"
+    width="44"
+    height="44"
+    rx="11"
+    class="fill-hydro-900 dark:fill-hydro-800"
+  />
+  <rect
+    x="2.75"
+    y="2.75"
+    width="42.5"
+    height="42.5"
+    rx="10.25"
+    class="stroke-cyan-400/35"
+    stroke-width="1.5"
+  />
+  <!-- Topographic contour arcs -->
+  <path
+    d="M8 34C14 30 20 38 26 34C32 30 36 35 40 32"
+    class="stroke-cyan-400/50"
+    stroke-width="1.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M8 39C15 35.5 21 42 28 38.5C33.5 35.5 37 39 40 37"
+    class="stroke-cyan-300/35"
+    stroke-width="1.25"
+    stroke-linecap="round"
+  />
+  <!-- Stylized hydrological droplet / watershed confluence -->
+  <path
+    d="M24 9.5C24 9.5 15 19.2 15 25.2C15 30.17 19.03 34.2 24 34.2C28.97 34.2 33 30.17 33 25.2C33 19.2 24 9.5 24 9.5Z"
+    class="fill-cyan-500/20 stroke-cyan-300"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M24 14.5V29.5M24 22.5L19.5 19.2M24 26L28.5 22.7"
+    class="stroke-white"
+    stroke-width="1.8"
+    stroke-linecap="round"
+  />
+</svg>

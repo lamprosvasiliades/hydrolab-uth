@@ -1,0 +1,45 @@
+---
+import { withBase } from '../i18n/ui';
+
+interface Props {
+  name: string;
+  photo?: string;
+  photoFallbackUrl?: string;
+  size?: 'sm' | 'md' | 'lg';
+}
+
+const { name, photo = '', photoFallbackUrl = '', size = 'md' } = Astro.props;
+
+const cleanName = name.replace(/^(Δρ\.|Dr\.|Prof\.|Καθ\.)\s*/i, '').trim();
+const parts = cleanName.split(/[\s–-]+/).filter(Boolean);
+const initials = parts.length >= 2 ? `${parts[0][0]}${parts[parts.length - 1][0]}`.toUpperCase() : cleanName.slice(0, 2).toUpperCase();
+
+const src = photo ? withBase(photo) : photoFallbackUrl;
+const sizeClass =
+  size === 'sm'
+    ? 'h-12 w-12 text-sm rounded-xl'
+    : size === 'lg'
+      ? 'h-32 w-32 sm:h-40 sm:w-40 text-3xl rounded-2xl'
+      : 'h-20 w-20 text-lg rounded-2xl';
+---
+
+<div
+  class={`relative shrink-0 overflow-hidden border border-slate-200 bg-gradient-to-br from-hydro-900 via-hydro-800 to-hydro-700 font-display font-bold text-white shadow-xs dark:border-hydro-700 ${sizeClass}`}
+>
+  <!-- Subtle contour emblem visible as fallback -->
+  <div class="flex h-full w-full items-center justify-center bg-[radial-gradient(circle_at_30%_20%,rgba(34,211,238,0.22),transparent_65%)] tracking-tight">
+    <span>{initials}</span>
+  </div>
+  {
+    src && (
+      <img
+        src={src}
+        alt={name}
+        loading="lazy"
+        decoding="async"
+        class="absolute inset-0 h-full w-full object-cover object-top"
+        onerror="this.style.display='none'"
+      />
+    )
+  }
+</div>

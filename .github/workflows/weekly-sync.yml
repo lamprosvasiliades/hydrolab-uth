@@ -1,0 +1,97 @@
+name: Weekly Publications Sync
+
+on:
+  schedule:
+    # Every Sunday at 03:00 UTC
+    - cron: '0 3 * * 0'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run only (do not open a Pull Request)'
+        type: boolean
+        default: false
+      include_scholar:
+        description: 'Attempt optional Google Scholar fallback'
+        type: boolean
+        default: false
+      auto_merge:
+        description: 'Enable auto-merge on the created PR if checks pass'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-publications:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Run multi-source publication sync unit tests
+        run: python3 -m unittest discover -s scripts -p "test_*.py" -v
+
+      - name: Harvest & deduplicate publications
+        env:
+          ELSEVIER_API_KEY: ${{ secrets.ELSEVIER_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          HYDROLAB_CONTACT_EMAIL: ${{ vars.HYDROLAB_CONTACT_EMAIL || 'hydrolab@uth.gr' }}
+          ENABLE_GOOGLE_SCHOLAR: ${{ inputs.include_scholar || vars.ENABLE_GOOGLE_SCHOLAR || 'false' }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 scripts/sync_publications.py --dry-run --summary-file /tmp/sync_summary.md
+          else
+            python3 scripts/sync_publications.py --write --summary-file /tmp/sync_summary.md
+          fi
+          cat /tmp/sync_summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Check for data changes
+        id: diff
+        run: |
+          if git diff --quiet data/publications.json data/discovered_updates.json 2>/dev/null; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Validate Astro build & Zod content schemas
+        if: steps.diff.outputs.changed == 'true' || inputs.dry_run == true
+        run: |
+          npm ci
+          npm run build
+
+      - name: Create or update Pull Request
+        if: steps.diff.outputs.changed == 'true' && inputs.dry_run != true
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: 'chore(publications): weekly automated publication sync'
+          branch: bot/weekly-publications-sync
+          delete-branch: true
+          title: 'Weekly Publications Sync — HydroLab'
+          body-path: /tmp/sync_summary.md
+          labels: |
+            automated
+            publications
+
+      - name: Optional auto-merge Pull Request
+        if: >-
+          steps.cpr.outputs.pull-request-number != '' &&
+          (inputs.auto_merge == true || vars.AUTO_MERGE_SYNC == 'true')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh pr merge "${{ steps.cpr.outputs.pull-request-number }}" --auto --squash

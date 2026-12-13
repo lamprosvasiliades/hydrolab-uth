@@ -1,0 +1,25 @@
+{
+  "_comment": "Manual overrides preserved across weekly publication sync runs. Keys are normalized DOIs or publication IDs.",
+  "overrides": {
+    "10.3390/hydrology11040049": {
+      "featured": true,
+      "projectIds": ["snf-nitrate-groundwater"],
+      "topics": ["Groundwater & Water Quality", "Climate Change"]
+    },
+    "10.3390/hydrology10080172": {
+      "featured": true,
+      "projectIds": ["urban-flood-resilience-2024"],
+      "topics": ["Floods & Extremes", "Hydrodynamic Modelling"]
+    },
+    "10.3390/w11061201": {
+      "featured": true,
+      "projectIds": ["snf-nitrate-groundwater", "hydromentor"],
+      "topics": ["Groundwater & Water Quality", "Integrated Water Management"]
+    },
+    "10.3390/w13030268": {
+      "featured": true,
+      "topics": ["Integrated Water Management", "Groundwater & Water Quality"]
+    }
+  },
+  "exclude_ids": []
+}

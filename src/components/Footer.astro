@@ -1,0 +1,113 @@
+---
+import { useTranslations, withBase, type Lang } from '../i18n/ui';
+import HydroLogo from './HydroLogo.astro';
+import { MapPin, Phone, Mail, ExternalLink } from '@lucide/astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const year = new Date().getFullYear();
+
+const academicLinks = [
+  { label: lang === 'el' ? 'Πανεπιστήμιο Θεσσαλίας' : 'University of Thessaly', url: 'https://www.uth.gr/' },
+  { label: lang === 'el' ? 'Τμήμα Πολιτικών Μηχανικών' : 'Dept. of Civil Engineering', url: 'https://civ.uth.gr/' },
+  { label: 'EGU — European Geosciences Union', url: 'https://www.egu.eu/' },
+  { label: 'EWRA — European Water Resources Assoc.', url: 'https://www.ewra.net/' },
+  { label: 'IAHS — Int. Assoc. of Hydrological Sciences', url: 'https://iahs.info/' },
+];
+---
+
+<footer class="border-t border-slate-200 bg-slate-50 text-slate-700 dark:border-hydro-800 dark:bg-hydro-950 dark:text-slate-300">
+  <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
+      <!-- Brand -->
+      <div class="lg:col-span-5">
+        <a href={withBase(`/${lang}/`)} class="inline-flex items-center gap-3">
+          <HydroLogo size="md" />
+          <div>
+            <div class="font-display text-lg font-extrabold text-hydro-900 dark:text-white">HydroLab</div>
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400">{t.university}</div>
+          </div>
+        </a>
+        <p class="mt-4 max-w-md text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+          {t.siteFullName} · {t.department}.
+        </p>
+        <p class="mt-2 font-mono text-xs text-slate-500 dark:text-slate-400">
+          {t.footer.fek}
+        </p>
+      </div>
+
+      <!-- Navigation -->
+      <div class="lg:col-span-2">
+        <h2 class="text-xs font-semibold tracking-wider text-hydro-900 uppercase dark:text-slate-200">
+          {t.footer.quickLinks}
+        </h2>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href={withBase(`/${lang}/people/`)} class="hover:text-hydro-600 dark:hover:text-cyan-400">{t.nav.people}</a></li>
+          <li><a href={withBase(`/${lang}/research/`)} class="hover:text-hydro-600 dark:hover:text-cyan-400">{t.nav.research}</a></li>
+          <li><a href={withBase(`/${lang}/projects/`)} class="hover:text-hydro-600 dark:hover:text-cyan-400">{t.nav.projects}</a></li>
+          <li><a href={withBase(`/${lang}/publications/`)} class="hover:text-hydro-600 dark:hover:text-cyan-400">{t.nav.publications}</a></li>
+          <li><a href={withBase(`/${lang}/teaching/`)} class="hover:text-hydro-600 dark:hover:text-cyan-400">{t.nav.teaching}</a></li>
+          <li><a href={withBase(`/${lang}/news/`)} class="hover:text-hydro-600 dark:hover:text-cyan-400">{t.nav.news}</a></li>
+        </ul>
+      </div>
+
+      <!-- Academic Links -->
+      <div class="lg:col-span-2">
+        <h2 class="text-xs font-semibold tracking-wider text-hydro-900 uppercase dark:text-slate-200">
+          {t.footer.resources}
+        </h2>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          {
+            academicLinks.map((l) => (
+              <li>
+                <a
+                  href={l.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1 hover:text-hydro-600 dark:hover:text-cyan-400"
+                >
+                  <span>{l.label}</span>
+                  <ExternalLink class="h-3 w-3 opacity-60" aria-hidden="true" />
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="lg:col-span-3">
+        <h2 class="text-xs font-semibold tracking-wider text-hydro-900 uppercase dark:text-slate-200">
+          {t.footer.contact}
+        </h2>
+        <ul class="mt-4 space-y-3 text-sm text-slate-600 dark:text-slate-400">
+          <li class="flex items-start gap-2.5">
+            <MapPin class="mt-0.5 h-4 w-4 shrink-0 text-hydro-600 dark:text-cyan-400" aria-hidden="true" />
+            <span>
+              {lang === 'el'
+                ? 'Πεδίον Άρεως, 383 34 Βόλος, Ελλάδα'
+                : 'Pedion Areos, GR-38334 Volos, Greece'}
+            </span>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <Phone class="h-4 w-4 shrink-0 text-hydro-600 dark:text-cyan-400" aria-hidden="true" />
+            <a href="tel:+302421074153" class="hover:text-hydro-600 dark:hover:text-cyan-400">+30 24210 74153</a>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <Mail class="h-4 w-4 shrink-0 text-hydro-600 dark:text-cyan-400" aria-hidden="true" />
+            <a href="mailto:hydrolab@uth.gr" class="hover:text-hydro-600 dark:hover:text-cyan-400">hydrolab@uth.gr</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-200 pt-6 text-xs text-slate-500 sm:flex-row dark:border-hydro-800 dark:text-slate-400">
+      <p>© {year} {t.footer.rights}</p>
+      <p class="font-mono">hydrolab.civ.uth.gr</p>
+    </div>
+  </div>
+</footer>

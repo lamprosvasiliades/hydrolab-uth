@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hydrolab.civ.uth.gr/sitemap-index.xml

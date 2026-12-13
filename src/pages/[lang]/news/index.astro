@@ -1,0 +1,66 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { useTranslations, withBase, type Lang } from '../../../i18n/ui';
+import { Calendar, ArrowRight } from '@lucide/astro';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'el' } }, { params: { lang: 'en' } }];
+}
+
+const lang = Astro.params.lang as Lang;
+const t = useTranslations(lang);
+
+const news = (await getCollection('news')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+---
+
+<BaseLayout lang={lang} title={t.news.title} description={t.news.subtitle}>
+  <section class="topo-bg border-b border-slate-200 bg-slate-50/60 py-14 dark:border-hydro-800 dark:bg-hydro-900/30">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h1 class="text-3xl font-extrabold text-hydro-900 sm:text-4xl dark:text-white">{t.news.title}</h1>
+      <p class="mt-3 max-w-2xl text-base text-slate-600 dark:text-slate-300">{t.news.subtitle}</p>
+    </div>
+  </section>
+
+  <section class="py-14">
+    <div class="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
+      {
+        news.map(({ data: item }) => {
+          const dateFormatted = item.date.toLocaleDateString(lang === 'el' ? 'el-GR' : 'en-GB', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric',
+          });
+          return (
+            <article class="group rounded-2xl border border-slate-200 bg-white p-6 transition-all hover:border-hydro-600/40 hover:shadow-sm dark:border-hydro-800 dark:bg-hydro-900/50">
+              <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span class="rounded-full bg-hydro-50 px-3 py-0.5 font-semibold text-hydro-700 dark:bg-hydro-800 dark:text-cyan-300">
+                  {t.news.categories[item.category]}
+                </span>
+                <span class="inline-flex items-center gap-1.5 font-mono text-slate-500 dark:text-slate-400">
+                  <Calendar class="h-3.5 w-3.5" aria-hidden="true" />
+                  {dateFormatted}
+                </span>
+              </div>
+              <h2 class="mt-3 text-xl font-bold text-hydro-900 group-hover:text-hydro-600 dark:text-white dark:group-hover:text-cyan-300">
+                <a href={withBase(`/${lang}/news/${item.slug}/`)}>
+                  {lang === 'el' ? item.titleEl : item.titleEn}
+                </a>
+              </h2>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                {lang === 'el' ? item.excerptEl : item.excerptEn}
+              </p>
+              <a
+                href={withBase(`/${lang}/news/${item.slug}/`)}
+                class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-hydro-600 hover:text-hydro-900 dark:text-cyan-400"
+              >
+                <span>{t.news.readMore}</span>
+                <ArrowRight class="h-4 w-4" aria-hidden="true" />
+              </a>
+            </article>
+          );
+        })
+      }
+    </div>
+  </section>
+</BaseLayout>

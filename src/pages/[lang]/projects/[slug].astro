@@ -1,0 +1,213 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import MemberAvatar from '../../../components/MemberAvatar.astro';
+import { useTranslations, withBase, type Lang } from '../../../i18n/ui';
+import { ArrowLeft, Calendar, Building2, Coins, UserCheck, ExternalLink } from '@lucide/astro';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  const langs: Lang[] = ['el', 'en'];
+  return langs.flatMap((lang) =>
+    projects.map((entry) => ({
+      params: { lang, slug: entry.data.slug },
+      props: { project: entry.data },
+    }))
+  );
+}
+
+const lang = Astro.params.lang as Lang;
+const { project } = Astro.props;
+const t = useTranslations(lang);
+
+const [allMembers, allPubs] = await Promise.all([
+  getCollection('members'),
+  getCollection('publications'),
+]);
+
+const teamMembers = allMembers
+  .filter((m) => project.members.includes(m.data.slug))
+  .sort((a, b) => a.data.order - b.data.order);
+
+const relatedPubs = allPubs
+  .filter((p) => p.data.projectIds.includes(project.slug))
+  .sort((a, b) => b.data.year - a.data.year);
+
+const title = lang === 'el' ? project.titleEl : project.titleEn;
+const funder = lang === 'el' ? project.funderEl : project.funderEn;
+const role = lang === 'el' ? project.roleEl : project.roleEn;
+const summary = lang === 'el' ? project.summaryEl : project.summaryEn;
+---
+
+<BaseLayout lang={lang} title={project.acronym || title} description={summary}>
+  <section class="topo-bg border-b border-slate-200 bg-slate-50/70 py-12 dark:border-hydro-800 dark:bg-hydro-900/35">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <a
+        href={withBase(`/${lang}/projects/`)}
+        class="inline-flex items-center gap-1.5 text-sm font-semibold text-hydro-600 hover:text-hydro-900 dark:text-cyan-400"
+      >
+        <ArrowLeft class="h-4 w-4" aria-hidden="true" />
+        <span>{t.projects.backToProjects}</span>
+      </a>
+
+      <div class="mt-5 flex flex-wrap items-center gap-2.5">
+        <span
+          class:list={[
+            'rounded-full px-3 py-0.5 text-xs font-semibold',
+            project.status === 'active'
+              ? 'bg-emerald-50 text-emerald-700 ring-1 ring-emerald-600/20 dark:bg-emerald-500/15 dark:text-emerald-300'
+              : 'bg-slate-200/80 text-slate-700 dark:bg-hydro-800 dark:text-slate-300',
+          ]}
+        >
+          {project.status === 'active' ? t.projects.active : t.projects.completed}
+        </span>
+        {project.acronym && (
+          <span class="font-mono text-sm font-bold text-hydro-600 dark:text-cyan-400">{project.acronym}</span>
+        )}
+      </div>
+
+      <h1 class="mt-3 text-2xl font-extrabold leading-tight text-hydro-900 sm:text-4xl dark:text-white">
+        {title}
+      </h1>
+
+      {project.website && (
+        <div class="mt-5">
+          <a
+            href={project.website}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 rounded-xl bg-hydro-900 px-4 py-2 text-xs font-semibold text-white hover:bg-hydro-800 dark:bg-cyan-500 dark:text-hydro-950"
+          >
+            <span>{t.projects.externalLink}</span>
+            <ExternalLink class="h-3.5 w-3.5" aria-hidden="true" />
+          </a>
+        </div>
+      )}
+    </div>
+  </section>
+
+  <section class="py-12">
+    <div class="mx-auto max-w-5xl space-y-10 px-4 sm:px-6 lg:px-8">
+      <!-- Metadata Grid -->
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-2xl border border-slate-200 bg-white p-4 dark:border-hydro-800 dark:bg-hydro-900/50">
+          <div class="flex items-center gap-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
+            <Calendar class="h-3.5 w-3.5 text-hydro-600 dark:text-cyan-400" aria-hidden="true" />
+            <span>{t.projects.duration}</span>
+          </div>
+          <p class="mt-1.5 font-mono text-sm font-bold text-hydro-900 dark:text-white">{project.durationLabel}</p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-4 sm:col-span-2 dark:border-hydro-800 dark:bg-hydro-900/50">
+          <div class="flex items-center gap-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
+            <Building2 class="h-3.5 w-3.5 text-hydro-600 dark:text-cyan-400" aria-hidden="true" />
+            <span>{t.projects.funder}</span>
+          </div>
+          <p class="mt-1.5 text-sm font-semibold text-hydro-900 dark:text-white">{funder}</p>
+        </div>
+
+        {project.budget && (
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 dark:border-hydro-800 dark:bg-hydro-900/50">
+            <div class="flex items-center gap-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
+              <Coins class="h-3.5 w-3.5 text-hydro-600 dark:text-cyan-400" aria-hidden="true" />
+              <span>{t.projects.budget}</span>
+            </div>
+            <p class="mt-1.5 font-mono text-sm font-bold text-hydro-900 dark:text-white">{project.budget}</p>
+          </div>
+        )}
+      </div>
+
+      <!-- Summary & Role -->
+      <div class="grid gap-8 lg:grid-cols-12">
+        <div class="space-y-6 lg:col-span-7">
+          <div>
+            <h2 class="text-lg font-extrabold text-hydro-900 dark:text-white">
+              {lang === 'el' ? 'Σύνοψη Έργου' : 'Project Summary'}
+            </h2>
+            <p class="mt-3 leading-relaxed text-slate-700 dark:text-slate-300">{summary}</p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/80 p-5 dark:border-hydro-800 dark:bg-hydro-900/40">
+            <div class="flex items-center gap-2 text-xs font-semibold tracking-wider text-hydro-700 uppercase dark:text-cyan-300">
+              <UserCheck class="h-4 w-4" aria-hidden="true" />
+              <span>{t.projects.role}</span>
+            </div>
+            <p class="mt-2 text-sm font-medium text-slate-800 dark:text-slate-200">{role}</p>
+          </div>
+
+          {project.partners.length > 0 && (
+            <div>
+              <h2 class="text-lg font-extrabold text-hydro-900 dark:text-white">{t.projects.partners}</h2>
+              <ul class="mt-3 flex flex-wrap gap-2">
+                {project.partners.map((partner) => (
+                  <li class="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 dark:border-hydro-800 dark:bg-hydro-900/50 dark:text-slate-300">
+                    {partner}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+
+        <!-- Team Members -->
+        <div class="lg:col-span-5">
+          {teamMembers.length > 0 && (
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-hydro-800 dark:bg-hydro-900/50">
+              <h2 class="text-lg font-extrabold text-hydro-900 dark:text-white">{t.projects.team}</h2>
+              <div class="mt-4 space-y-3">
+                {teamMembers.map(({ data: m }) => (
+                  <a
+                    href={withBase(`/${lang}/people/${m.slug}/`)}
+                    class="flex items-center gap-3 rounded-xl p-2 transition-colors hover:bg-slate-50 dark:hover:bg-hydro-800/70"
+                  >
+                    <MemberAvatar
+                      name={lang === 'el' ? m.nameEl : m.nameEn}
+                      photo={m.photo}
+                      photoFallbackUrl={m.photoFallbackUrl}
+                      size="sm"
+                    />
+                    <div class="min-w-0">
+                      <div class="truncate text-sm font-bold text-hydro-900 dark:text-white">
+                        {lang === 'el' ? m.nameEl : m.nameEn}
+                      </div>
+                      <div class="truncate text-xs text-slate-500 dark:text-slate-400">
+                        {lang === 'el' ? m.roleEl : m.roleEn}
+                      </div>
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+
+      <!-- Related Publications -->
+      {relatedPubs.length > 0 && (
+        <div class="border-t border-slate-200 pt-10 dark:border-hydro-800">
+          <h2 class="text-xl font-extrabold text-hydro-900 dark:text-white">{t.projects.relatedPublications}</h2>
+          <div class="mt-4 space-y-3">
+            {relatedPubs.map(({ data: pub }) => (
+              <article class="rounded-xl border border-slate-200 bg-white p-4 dark:border-hydro-800 dark:bg-hydro-900/45">
+                <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+                  <span class="font-mono font-bold text-hydro-600 dark:text-cyan-400">{pub.year}</span>
+                  {pub.venue && <span>· {pub.venue}</span>}
+                </div>
+                <h3 class="mt-1 text-sm font-bold text-hydro-900 dark:text-white">
+                  {pub.url ? (
+                    <a href={pub.url} target="_blank" rel="noopener noreferrer" class="hover:text-hydro-600 dark:hover:text-cyan-300">
+                      {pub.title}
+                    </a>
+                  ) : (
+                    pub.title
+                  )}
+                </h3>
+                <p class="mt-1 text-xs text-slate-600 dark:text-slate-400">{pub.authors.join(', ')}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,264 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import MemberAvatar from '../../../components/MemberAvatar.astro';
+import ProjectCard from '../../../components/ProjectCard.astro';
+import PublicationExplorer from '../../../components/PublicationExplorer.astro';
+import { useTranslations, withBase, type Lang } from '../../../i18n/ui';
+import { ArrowLeft, Mail, Phone, Clock, ExternalLink, GraduationCap, BookOpen } from '@lucide/astro';
+
+export async function getStaticPaths() {
+  const members = await getCollection('members');
+  const langs: Lang[] = ['el', 'en'];
+  return langs.flatMap((lang) =>
+    members.map((entry) => ({
+      params: { lang, slug: entry.data.slug },
+      props: { member: entry.data },
+    }))
+  );
+}
+
+const lang = Astro.params.lang as Lang;
+const { member } = Astro.props;
+const t = useTranslations(lang);
+
+const [allMembers, allProjects, allPublications, allCourses] = await Promise.all([
+  getCollection('members'),
+  getCollection('projects'),
+  getCollection('publications'),
+  getCollection('courses'),
+]);
+
+const memberProjects = allProjects
+  .filter((p) => p.data.members.includes(member.slug))
+  .sort((a, b) => b.data.startYear - a.data.startYear);
+
+const memberPublications = allPublications
+  .filter((p) => p.data.memberSlugs.includes(member.slug))
+  .map((p) => p.data)
+  .sort((a, b) => b.year - a.year);
+
+const memberCourses = allCourses.filter((c) => c.data.instructors.includes(member.slug));
+
+const name = lang === 'el' ? member.nameEl : member.nameEn;
+const role = lang === 'el' ? member.roleEl : member.roleEn;
+const bio = lang === 'el' ? member.bioEl : member.bioEn;
+const interests = lang === 'el' ? member.interestsEl : member.interestsEn;
+const education = lang === 'el' ? member.educationEl : member.educationEn;
+const officeHours = lang === 'el' ? member.officeHoursEl : member.officeHoursEn;
+const phdTopic = lang === 'el' ? member.phdTopicEl : member.phdTopicEn;
+const supervisor = lang === 'el' ? member.supervisorEl : member.supervisorEn;
+
+const memberOptions = allMembers.map((m) => ({
+  slug: m.data.slug,
+  name: lang === 'el' ? m.data.nameEl : m.data.nameEn,
+}));
+
+const externalLinks = [
+  member.links.orcid && { label: `ORCID (${member.links.orcid})`, url: `https://orcid.org/${member.links.orcid}` },
+  member.links.googleScholar && { label: 'Google Scholar', url: member.links.googleScholar },
+  member.links.scopus && { label: 'Scopus', url: member.links.scopus },
+  member.links.uthProfile && { label: lang === 'el' ? 'Προφίλ civ.uth.gr' : 'UTH Dept. Profile', url: member.links.uthProfile },
+  member.links.researchgate && { label: 'ResearchGate', url: member.links.researchgate },
+  member.links.linkedin && { label: 'LinkedIn', url: member.links.linkedin },
+  member.links.personalWebsite && { label: lang === 'el' ? 'Προσωπική Ιστοσελίδα' : 'Personal Website', url: member.links.personalWebsite },
+].filter(Boolean) as Array<{ label: string; url: string }>;
+
+const personJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: member.nameEn,
+  alternateName: member.nameEl,
+  jobTitle: member.roleEn,
+  email: member.email ? `mailto:${member.email}` : undefined,
+  telephone: member.phone || undefined,
+  affiliation: {
+    '@type': 'ResearchOrganization',
+    name: 'HydroLab — University of Thessaly',
+  },
+  sameAs: externalLinks.map((l) => l.url),
+};
+---
+
+<BaseLayout lang={lang} title={name} description={bio.slice(0, 160)} jsonLd={personJsonLd}>
+  <!-- Profile Header -->
+  <section class="topo-bg border-b border-slate-200 bg-slate-50/70 py-12 dark:border-hydro-800 dark:bg-hydro-900/35">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <a
+        href={withBase(`/${lang}/people/`)}
+        class="inline-flex items-center gap-1.5 text-sm font-semibold text-hydro-600 hover:text-hydro-900 dark:text-cyan-400"
+      >
+        <ArrowLeft class="h-4 w-4" aria-hidden="true" />
+        <span>{t.people.backToPeople}</span>
+      </a>
+
+      <div class="mt-6 flex flex-col gap-6 sm:flex-row sm:items-center">
+        <MemberAvatar
+          name={name}
+          photo={member.photo}
+          photoFallbackUrl={member.photoFallbackUrl}
+          size="lg"
+        />
+
+        <div class="flex-1">
+          {member.isDirector && (
+            <span class="mb-2 inline-block rounded-full bg-hydro-900 px-3 py-0.5 text-xs font-semibold text-cyan-300 dark:bg-cyan-500/20 dark:text-cyan-300">
+              {t.people.directorBadge}
+            </span>
+          )}
+          <h1 class="text-3xl font-extrabold text-hydro-900 sm:text-4xl dark:text-white">{name}</h1>
+          <p class="mt-1 text-base font-medium text-hydro-700 dark:text-cyan-300">{role}</p>
+
+          <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-600 dark:text-slate-300">
+            {member.email && (
+              <a href={`mailto:${member.email}`} class="inline-flex items-center gap-1.5 hover:text-hydro-600 dark:hover:text-cyan-400">
+                <Mail class="h-4 w-4 text-hydro-600 dark:text-cyan-400" aria-hidden="true" />
+                <span>{member.email}</span>
+              </a>
+            )}
+            {member.phone && (
+              <a href={`tel:${member.phone.replace(/\s+/g, '')}`} class="inline-flex items-center gap-1.5 hover:text-hydro-600 dark:hover:text-cyan-400">
+                <Phone class="h-4 w-4 text-hydro-600 dark:text-cyan-400" aria-hidden="true" />
+                <span>{member.phone}</span>
+              </a>
+            )}
+            {officeHours && (
+              <span class="inline-flex items-center gap-1.5">
+                <Clock class="h-4 w-4 text-hydro-600 dark:text-cyan-400" aria-hidden="true" />
+                <span>{t.people.officeHours}: {officeHours}</span>
+              </span>
+            )}
+          </div>
+
+          {externalLinks.length > 0 && (
+            <div class="mt-5 flex flex-wrap gap-2">
+              {externalLinks.map((lnk) => (
+                <a
+                  href={lnk.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-hydro-900 transition-colors hover:border-hydro-600/40 hover:bg-hydro-50 dark:border-hydro-700 dark:bg-hydro-900 dark:text-cyan-200 dark:hover:bg-hydro-800"
+                >
+                  <span>{lnk.label}</span>
+                  <ExternalLink class="h-3 w-3 opacity-60" aria-hidden="true" />
+                </a>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="py-12">
+    <div class="mx-auto max-w-7xl space-y-14 px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-10 lg:grid-cols-12">
+        <!-- Biography & Thesis -->
+        <div class="space-y-8 lg:col-span-7">
+          <div>
+            <h2 class="text-xl font-extrabold text-hydro-900 dark:text-white">{t.people.bio}</h2>
+            <p class="mt-3 leading-relaxed text-slate-700 dark:text-slate-300">{bio}</p>
+          </div>
+
+          {phdTopic && (
+            <div class="rounded-2xl border border-hydro-600/20 bg-hydro-50/60 p-5 dark:border-cyan-400/20 dark:bg-hydro-900/60">
+              <div class="flex items-center gap-2 text-xs font-semibold tracking-wider text-hydro-700 uppercase dark:text-cyan-300">
+                <GraduationCap class="h-4 w-4" aria-hidden="true" />
+                <span>{t.people.phdTopic}</span>
+              </div>
+              <p class="mt-2 font-medium text-hydro-900 dark:text-white">«{phdTopic}»</p>
+              {supervisor && (
+                <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-300">
+                  {t.people.supervisor}: <span class="font-semibold">{supervisor}</span>
+                </p>
+              )}
+            </div>
+          )}
+
+          {education.length > 0 && (
+            <div>
+              <h2 class="text-xl font-extrabold text-hydro-900 dark:text-white">{t.people.education}</h2>
+              <ul class="mt-3 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                {education.map((edu) => (
+                  <li class="flex items-start gap-2.5">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-hydro-600 dark:bg-cyan-400" />
+                    <span>{edu}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+
+        <!-- Research Interests & Teaching -->
+        <div class="space-y-8 lg:col-span-5">
+          {interests.length > 0 && (
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-hydro-800 dark:bg-hydro-900/50">
+              <h2 class="text-lg font-extrabold text-hydro-900 dark:text-white">{t.people.interests}</h2>
+              <ul class="mt-4 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                {interests.map((item) => (
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-600 dark:bg-cyan-400" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {memberCourses.length > 0 && (
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-hydro-800 dark:bg-hydro-900/50">
+              <div class="flex items-center gap-2">
+                <BookOpen class="h-4 w-4 text-hydro-600 dark:text-cyan-400" aria-hidden="true" />
+                <h2 class="text-lg font-extrabold text-hydro-900 dark:text-white">{t.people.memberCourses}</h2>
+              </div>
+              <ul class="mt-4 space-y-2.5 text-sm">
+                {memberCourses.map(({ data: c }) => (
+                  <li class="flex items-baseline justify-between gap-2 border-b border-slate-100 pb-2 last:border-0 last:pb-0 dark:border-hydro-800">
+                    <span class="font-medium text-slate-800 dark:text-slate-200">
+                      {lang === 'el' ? c.titleEl : c.titleEn}
+                    </span>
+                    <span class="shrink-0 font-mono text-[11px] text-slate-500 dark:text-slate-400">
+                      {c.level === 'postgraduate' ? 'MSc' : c.semester}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      </div>
+
+      <!-- Member's Projects -->
+      {memberProjects.length > 0 && (
+        <div class="border-t border-slate-200 pt-12 dark:border-hydro-800">
+          <h2 class="text-2xl font-extrabold text-hydro-900 dark:text-white">
+            {t.people.memberProjects} <span class="font-mono text-base font-medium text-slate-400">({memberProjects.length})</span>
+          </h2>
+          <div class="mt-6 grid gap-6 md:grid-cols-2">
+            {memberProjects.map((proj) => <ProjectCard lang={lang} project={proj.data} />)}
+          </div>
+        </div>
+      )}
+
+      <!-- Member's Publications (Dynamically Filtered Explorer) -->
+      <div class="border-t border-slate-200 pt-12 dark:border-hydro-800">
+        <h2 class="mb-6 text-2xl font-extrabold text-hydro-900 dark:text-white">
+          {t.people.memberPublications} <span class="font-mono text-base font-medium text-slate-400">({memberPublications.length})</span>
+        </h2>
+        {memberPublications.length > 0 ? (
+          <PublicationExplorer
+            lang={lang}
+            publications={memberPublications}
+            members={memberOptions}
+            showThesesTab={false}
+            initialMemberSlug={member.slug}
+          />
+        ) : (
+          <p class="text-sm text-slate-500 dark:text-slate-400">{t.people.noItems}</p>
+        )}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
