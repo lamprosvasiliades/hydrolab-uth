@@ -78,7 +78,18 @@ class PageAuditor(HTMLParser):
             self.jsonld_blocks.append("".join(self._jsonld_buf))
 
 
+import os
+
+BASE_PATH = "/" + os.environ.get("BASE_PATH", "/").strip("/")
+if BASE_PATH != "/":
+    BASE_PATH = BASE_PATH + "/"
+
+
 def resolve_dist_ref(ref: str) -> bool:
+    if BASE_PATH != "/" and ref.startswith(BASE_PATH):
+        ref = ref[len(BASE_PATH):]
+    elif BASE_PATH != "/" and ref == BASE_PATH.rstrip("/"):
+        ref = ""
     rel = ref.lstrip("/")
     if not rel:
         return (DIST / "index.html").exists()

@@ -39,6 +39,8 @@ jobs:
         run: npm run build
 
       - name: Run static SEO, Accessibility, JSON-LD & Link Audit
+        env:
+          BASE_PATH: ${{ vars.BASE_PATH || '/' }}
         run: python3 scripts/check_site.py
 
       - name: Upload static dist bundle artifact (for civ.uth.gr or mirror hosting)
