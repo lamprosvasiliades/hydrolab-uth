@@ -26,7 +26,7 @@ export const ui = {
       eyebrow: 'Τμήμα Πολιτικών Μηχανικών · Πανεπιστήμιο Θεσσαλίας',
       headline: 'Εργαστήριο Υδρολογίας και Ανάλυσης Υδατικών Συστημάτων',
       subheadline:
-        'Έρευνα αιχμής, υδρολογική προσομοίωση και ολοκληρωμένη διαχείριση υδατικών πόρων απέναντι στην κλιματική κρίση και τα ακραία υδρομετεωρολογικά φαινόμενα.',
+        'Εκπαίδευση και έρευνα στην υδρολογία, την ανάλυση υδατικών συστημάτων και την ολοκληρωμένη διαχείριση και πολιτική υδατικών πόρων.',
       ctaProjects: 'Ερευνητικά Έργα',
       ctaPublications: 'Δημοσιεύσεις',
       ctaContact: 'Επικοινωνία',
@@ -212,7 +212,7 @@ export const ui = {
       eyebrow: 'Department of Civil Engineering · University of Thessaly',
       headline: 'Laboratory of Hydrology and Aquatic Systems Analysis',
       subheadline:
-        'Advancing hydrological modelling, climate resilience, and integrated water resources management to address hydrometeorological extremes across Mediterranean basins.',
+        'Education and research in hydrology, water systems analysis, and integrated water resources management and policy.',
       ctaProjects: 'Research Projects',
       ctaPublications: 'Publications',
       ctaContact: 'Contact Us',
