@@ -13,7 +13,6 @@ const lang = Astro.params.lang as Lang;
 const t = useTranslations(lang);
 
 const allMembers = (await getCollection('members')).sort((a, b) => a.data.order - b.data.order);
-const allPubs = await getCollection('publications');
 
 const groups: Array<'faculty' | 'postdoc' | 'phd' | 'collaborator' | 'alumni'> = [
   'faculty',
@@ -22,13 +21,6 @@ const groups: Array<'faculty' | 'postdoc' | 'phd' | 'collaborator' | 'alumni'> =
   'collaborator',
   'alumni',
 ];
-
-const pubCountBySlug = new Map<string, number>();
-for (const p of allPubs) {
-  for (const s of p.data.memberSlugs) {
-    pubCountBySlug.set(s, (pubCountBySlug.get(s) || 0) + 1);
-  }
-}
 const getSurname = (fullName: string) => {
   const parts = fullName.trim().split(/\s+/);
   return parts[parts.length - 1] ?? fullName;
@@ -75,7 +67,6 @@ const sortBySurname = (a: (typeof allMembers)[number], b: (typeof allMembers)[nu
                   const name = lang === 'el' ? m.nameEl : m.nameEn;
                   const role = lang === 'el' ? m.roleEl : m.roleEn;
                   const interests = (lang === 'el' ? m.interestsEl : m.interestsEn).slice(0, 2);
-                  const pubsCount = pubCountBySlug.get(m.slug) || 0;
                   return (
                     <article class="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-hydro-600/40 hover:shadow-md dark:border-hydro-800 dark:bg-hydro-900/50 dark:hover:border-cyan-400/40">
                       <div>
@@ -119,11 +110,6 @@ const sortBySurname = (a: (typeof allMembers)[number], b: (typeof allMembers)[nu
                               <Mail class="h-3.5 w-3.5" aria-hidden="true" />
                               <span class="hidden sm:inline">{m.email}</span>
                             </a>
-                          )}
-                          {pubsCount > 0 && (
-                            <span class="font-mono text-[11px] text-slate-400">
-                              {pubsCount} {lang === 'el' ? 'δημ.' : 'pubs'}
-                            </span>
                           )}
                         </div>
 
