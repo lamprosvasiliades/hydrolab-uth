@@ -18,6 +18,7 @@ members:
   - "marios-spiliotopoulos"
   - "marios-billios"
   - "stamatela-troumpoutza"
+  - "georgios-maragkos"
 partners:
   - "Πανεπιστήμιο Θεσσαλίας (HydroLab)"
   - "Ευρωπαϊκά Κέντρα Επαγγελματικής Αριστείας (CoVE)"

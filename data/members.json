@@ -177,6 +177,24 @@
       "google_scholar_id": "",
       "openalex_author_id": "",
       "personal_website_url": "https://civ.uth.gr/person/georgios-tziatzios/"
+    },
+    {
+      "slug": "georgios-maragkos",
+      "name": "Georgios Maragkos",
+      "name_el": "Γεώργιος Μαραγκός",
+      "name_variants": [
+        "G. Maragkos",
+        "Georgios Maragkos",
+        "George Maragkos",
+        "Maragkos, G."
+      ],
+      "category": "phd",
+      "active": true,
+      "orcid_id": "",
+      "scopus_author_id": "",
+      "google_scholar_id": "",
+      "openalex_author_id": "",
+      "personal_website_url": ""
     }
   ]
 }
