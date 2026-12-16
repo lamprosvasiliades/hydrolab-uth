@@ -15,6 +15,7 @@ roleEl: "Επιστημονικά Υπεύθυνος Π.Θ.: Επίκ. Καθ. �
 roleEn: "Principal Investigator (UTH): Asst. Prof. Lampros Vasiliades (UTH Code: 8518)"
 members:
   - "lampros-vasiliades"
+  - "nikitas-mylopoulos"
   - "marios-spiliotopoulos"
   - "marios-billios"
   - "stamatela-troumpoutza"
@@ -24,6 +25,7 @@ partners:
   - "Ευρωπαϊκά Κέντρα Επαγγελματικής Αριστείας (CoVE)"
 summaryEl: "Ευρωπαϊκό πρόγραμμα Κέντρων Επαγγελματικής Αριστείας (Erasmus+ CoVE) για την αναβάθμιση δεξιοτήτων, την καινοτομία και την επιχειρησιακή ετοιμότητα στη διαχείριση κινδύνων καταστροφών και την κλιματική ανθεκτικότητα."
 summaryEn: "European Centres of Vocational Excellence (Erasmus+ CoVE) initiative advancing disaster resilience upskilling, innovative civil protection training, and climate adaptation capacity across Europe."
+website: "https://www.eu-drive.eu/home"
 topics:
   - "Floods & Extremes"
   - "Climate Change"

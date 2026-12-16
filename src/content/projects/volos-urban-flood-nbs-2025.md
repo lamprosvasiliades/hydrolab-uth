@@ -1,6 +1,6 @@
 ---
 slug: "volos-urban-flood-nbs-2025"
-acronym: "Volos Urban Flood NbS"
+acronym: "FloodReVol"
 titleEl: "Ενίσχυση της ανθεκτικότητας του Βόλου σε αστικές πλημμύρες: Προηγμένο σύστημα προσομοίωσης συνδυαστικών γεγονότων πλημμύρας για την ενσωμάτωση λύσεων βασισμένων στη φύση"
 titleEn: "Enhancing Urban Flood Resilience of Volos: An Advanced Compound Flood Simulation System for Integrating Nature-Based Solutions"
 status: "active"
