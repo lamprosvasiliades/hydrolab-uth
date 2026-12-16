@@ -29,6 +29,17 @@ for (const p of allPubs) {
     pubCountBySlug.set(s, (pubCountBySlug.get(s) || 0) + 1);
   }
 }
+const getSurname = (fullName: string) => {
+  const parts = fullName.trim().split(/\s+/);
+  return parts[parts.length - 1] ?? fullName;
+};
+
+const sortBySurname = (a: (typeof allMembers)[number], b: (typeof allMembers)[number]) => {
+  const nameA = lang === 'el' ? a.data.nameEl : a.data.nameEn;
+  const nameB = lang === 'el' ? b.data.nameEl : b.data.nameEn;
+  const cmp = getSurname(nameA).localeCompare(getSurname(nameB), lang, { sensitivity: 'base' });
+  return cmp !== 0 ? cmp : nameA.localeCompare(nameB, lang, { sensitivity: 'base' });
+};
 ---
 
 <BaseLayout lang={lang} title={t.people.title} description={t.people.subtitle}>
@@ -44,6 +55,9 @@ for (const p of allPubs) {
       {
         groups.map((groupKey) => {
           const items = allMembers.filter((m) => m.data.category === groupKey);
+          if (groupKey === 'phd') {
+            items.sort(sortBySurname);
+          }
           if (items.length === 0) return null;
           return (
             <div>
