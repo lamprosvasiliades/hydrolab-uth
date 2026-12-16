@@ -87,4 +87,5 @@ links:
   googleScholar: https://scholar.google.com/citations?hl=el&user=4LdoQZAAAAAJ
   scopus: https://www.scopus.com/authid/detail.uri?authorId=6603646841
   uthProfile: https://civ.uth.gr/person/lvassil/
+  personalWebsite: https://lamprosvasiliades.github.io/lvassil/
 ---
