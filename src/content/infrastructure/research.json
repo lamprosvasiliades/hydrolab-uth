@@ -111,6 +111,18 @@
       "tag": "Climate & Extremes",
       "descEl": "Εργαλεία στατιστικού καταβιβασμού κλίμακας, μη-στάσιμης ανάλυσης ακραίων βροχοπτώσεων και υπολογισμού δεικτών ξηρασίας & πυρκαγιάς (SPI, SPEI, SDVI, FWI).",
       "descEn": "Statistical climate downscaling workflows, non-stationary extreme rainfall frequency tools, and drought/fire-weather index pipelines (SPI, SPEI, SDVI, FWI)."
+    },
+    {
+      "name": "WaterHy — DRASTIC",
+      "tag": "Groundwater Vulnerability",
+      "descEl": "Εξειδικευμένο επιστημονικό λογισμικό (v2.18, waterhy.org) αναπτυγμένο από τη Δρ. Α. Λύρα για τη μοντελοποίηση υδρογεωλογικής τρωτότητας (DRASTIC / GALDIT) και την ανάλυση κλιματικής μεταβλητότητας υπόγειων υδάτων.",
+      "descEn": "Specialized scientific software (v2.18, waterhy.org) developed by Dr. A. Lyra for hydrogeological vulnerability modelling (DRASTIC / GALDIT) and climate-variability groundwater assessment."
+    },
+    {
+      "name": "CORDEX NetCDF Toolkit",
+      "tag": "Climate Data (Zenodo)",
+      "descEl": "Ανοιχτού κώδικα εργαλείο ανάλυσης κλιματικών χρονοσειρών Med-CORDEX NetCDF (DOI: 10.5281/zenodo.18684890) για διόρθωση σφάλματος και υδρολογικές εφαρμογές κλιματικής αλλαγής.",
+      "descEn": "Open-source Med-CORDEX NetCDF time-series extraction and analysis toolkit (DOI: 10.5281/zenodo.18684890) supporting bias-corrected climate impact studies."
     }
   ]
 }

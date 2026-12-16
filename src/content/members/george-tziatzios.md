@@ -21,6 +21,8 @@ interestsEn:
   - "Groundwater Modelling & Pilot Points Calibration"
   - "Nitrate Contamination & Degraded Aquifers (Lake Karla)"
   - "Satellite-Based Drought & Irrigation Water Requirements"
+phdTopicEl: "Αποτίμηση και πρόβλεψη των επιπτώσεων της κλιματικής αλλαγής στους υπόγειους υδατικούς πόρους"
+phdTopicEn: "Assessment and projection of climate change impacts on groundwater resources"
 supervisorEl: "Καθηγητής Νικήτας Μυλόπουλος"
 supervisorEn: "Prof. Nikitas Mylopoulos"
 links:

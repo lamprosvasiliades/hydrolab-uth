@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { useTranslations, withBase, type Lang } from '../../../i18n/ui';
-import { ArrowLeft, Calendar } from '@lucide/astro';
+import { ArrowLeft, Calendar, ExternalLink } from '@lucide/astro';
 
 export async function getStaticPaths() {
   const items = await getCollection('news');
@@ -61,6 +61,20 @@ const dateFormatted = item.date.toLocaleDateString(lang === 'el' ? 'el-GR' : 'en
       <div class="hydro-prose mt-8 border-t border-slate-200 pt-8 dark:border-hydro-800">
         {body.split('\n\n').map((para) => <p>{para}</p>)}
       </div>
+
+      {item.externalUrl && (
+        <div class="mt-8">
+          <a
+            href={item.externalUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-xl bg-hydro-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-hydro-800 dark:bg-cyan-500 dark:text-hydro-950 dark:hover:bg-cyan-400"
+          >
+            <span>{t.news.externalLink}</span>
+            <ExternalLink class="h-4 w-4" aria-hidden="true" />
+          </a>
+        </div>
+      )}
     </div>
   </article>
 </BaseLayout>

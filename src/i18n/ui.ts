@@ -86,7 +86,7 @@ export const ui = {
     projects: {
       title: 'Ερευνητικά Προγράμματα',
       subtitle:
-        'Ευρωπαϊκά και εθνικά χρηματοδοτούμενα έργα, δράσεις COST και εφαρμοσμένες υδρολογικές μελέτες από το 2006 έως σήμερα.',
+        'Ευρωπαϊκά και εθνικά χρηματοδοτούμενα έργα, δράσεις COST και εφαρμοσμένες υδρολογικές μελέτες από το 2005 έως σήμερα.',
       allStatuses: 'Όλες οι καταστάσεις',
       active: 'Ενεργό / Πρόσφατο',
       completed: 'Ολοκληρωμένο',
@@ -148,13 +148,14 @@ export const ui = {
       eclass: 'Σελίδα eClass / Οδηγός',
       hydrohasardsTitle: 'Διεθνής Μεταπτυχιακή Δράση & ΠΜΣ',
       hydrohasardsDesc:
-        'Τα μέλη του εργαστηρίου διδάσκουν στο ΠΜΣ «Πρόληψη, Διαχείριση και Αποκατάσταση των Επιπτώσεων των Φυσικών Καταστροφών και της Κλιματικής Αλλαγής στο Δομημένο Περιβάλλον» και συνδιοργάνωσαν το Ελληνογαλλικό ΠΜΣ «Hydrohasards» με το Université Grenoble Alpes.',
+        'Τα μέλη του εργαστηρίου διδάσκουν στο ΠΜΣ «Πρόληψη, Διαχείριση και Αποκατάσταση των Επιπτώσεων των Φυσικών Καταστροφών και της Κλιματικής Αλλαγής στο Δομημένο Περιβάλλον», στο ΔΠΜΣ «Βιώσιμη Διαχείριση Περιβαλλοντικών Αλλαγών και Κυκλική Οικονομία [ΒιΔιΠΑΚΟ]» και στο ΠΜΣ Πολιτικών Μηχανικών, ενώ συνδιοργάνωσαν το Ελληνογαλλικό ΠΜΣ «Hydrohasards» με το Université Grenoble Alpes.',
     },
     news: {
       title: 'Νέα & Εκδηλώσεις',
       subtitle: 'Ανακοινώσεις, συμμετοχές σε διεθνή συνέδρια, διακρίσεις και προκηρύξεις θέσεων του εργαστηρίου.',
       backToNews: 'Όλα τα Νέα',
       readMore: 'Περισσότερα',
+      externalLink: 'Επίσημη Ανακοίνωση / Σύνδεσμος',
       categories: {
         announcement: 'Ανακοίνωση',
         conference: 'Συνέδριο / Ημερίδα',
@@ -271,7 +272,7 @@ export const ui = {
     projects: {
       title: 'Research Projects',
       subtitle:
-        'European and national competitive research grants, COST Actions, and applied hydrological studies from 2006 to present.',
+        'European and national competitive research grants, COST Actions, and applied hydrological studies from 2005 to present.',
       allStatuses: 'All statuses',
       active: 'Active / Recent',
       completed: 'Completed',
@@ -333,13 +334,14 @@ export const ui = {
       eclass: 'Course Syllabus / eClass',
       hydrohasardsTitle: 'Postgraduate Programs & International Collaboration',
       hydrohasardsDesc:
-        'HydroLab faculty teach in the MSc "Prevention, Management and Restoration of Natural Disaster and Climate Change Impacts on the Built Environment" and co-directed the Greek-French MSc "Hydrohasards" with Université Grenoble Alpes.',
+        'HydroLab faculty teach in the MSc "Prevention, Management and Restoration of Natural Disaster and Climate Change Impacts on the Built Environment", the Interdepartmental MSc "Sustainable Management of Environmental Changes and Circular Economy [ViDiPAKO]", and the Civil Engineering MSc, and co-directed the Greek-French MSc "Hydrohasards" with Université Grenoble Alpes.',
     },
     news: {
       title: 'News & Events',
       subtitle: 'Laboratory announcements, international conferences, awards, and open research calls.',
       backToNews: 'All News',
       readMore: 'Read more',
+      externalLink: 'Official Announcement / Link',
       categories: {
         announcement: 'Announcement',
         conference: 'Conference / Event',

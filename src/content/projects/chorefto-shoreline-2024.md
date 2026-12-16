@@ -6,16 +6,17 @@ titleEn: "Numerical Simulation of Shoreline Evolution at Chorefto Beach, Zagora,
 status: "completed"
 featured: false
 startYear: 2024
-endYear: 2024
-durationLabel: "02/2024 – 08/2024"
-funderEl: "Αγροτικός Συνεταιρισμός Ζαγοράς Πηλίου"
-funderEn: "Agricultural Cooperative of Zagora Pelion"
+endYear: 2025
+durationLabel: "02/2024 – 07/2025"
+funderEl: "Αγροτικός Συνεταιρισμός Ζαγοράς Πηλίου (ΕΛΚΕ Π.Θ., Κωδ. 7659)"
+funderEn: "Agricultural Cooperative of Zagora Pelion (UTH Code: 7659)"
 funderCategory: "regional"
 budget: "44.020 €"
-roleEl: "Συμμετέχων: Επίκ. Καθ. Λάμπρος Βασιλειάδης (Ε.Υ.: Επίκ. Καθ. Β. Κατσαρδή)"
-roleEn: "Participating Investigator: Asst. Prof. Lampros Vasiliades (PI: Asst. Prof. V. Katsardi)"
+roleEl: "Αναπλ. Ε.Υ.: Επίκ. Καθ. Λ. Βασιλειάδης · Ομάδα: Δρ. Α. Λύρα, Μ. Μπίλλιος (Ε.Υ.: Επίκ. Καθ. Β. Κατσαρδή)"
+roleEn: "Deputy PI: Asst. Prof. L. Vasiliades · Team: Dr. A. Lyra, M. Billios (PI: Asst. Prof. V. Katsardi)"
 members:
   - "lampros-vasiliades"
+  - "aikaterini-lyra"
   - "marios-billios"
 partners:
   - "Πανεπιστήμιο Θεσσαλίας"

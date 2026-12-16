@@ -4,7 +4,7 @@ acronym: "FRMP Thessaly & Epirus"
 titleEl: "Σχέδια Διαχείρισης Κινδύνων Πλημμύρας των Λεκανών Απορροής Υδατικών Διαμερισμάτων Θεσσαλίας και Ηπείρου"
 titleEn: "Management Plans of Flood Risks for River Basins in Thessaly and Epirus Regions, Greece"
 status: "completed"
-featured: true
+featured: false
 startYear: 2015
 endYear: 2018
 durationLabel: "2015 – 2018"

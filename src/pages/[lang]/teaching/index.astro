@@ -118,15 +118,29 @@ const postgrad = courses.filter((c) => c.data.level === 'postgraduate');
 
         <div class="mt-6 grid gap-5 md:grid-cols-2">
           {
-            postgrad.map(({ data: c }) => (
-              <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 dark:border-hydro-800 dark:bg-hydro-900/50">
-                <div>
-                  <div class="flex items-center justify-between gap-2 text-xs">
-                    <span class="rounded-full bg-hydro-50 px-2.5 py-0.5 font-mono font-semibold text-hydro-700 dark:bg-hydro-800 dark:text-cyan-300">
-                      {c.semester}
-                    </span>
-                    {c.ects && <span class="font-mono text-slate-500 dark:text-slate-400">{c.ects} {t.teaching.ects}</span>}
-                  </div>
+            postgrad.map(({ data: c }) => {
+              const pgProgramEn: Record<string, string> = {
+                'ΠΜΣ Φυσ. Καταστροφών': 'MSc Natural Disasters',
+                'ΔΠΜΣ ΒιΔιΠΑΚΟ': 'Interdept. MSc ViDiPAKO',
+                'ΠΜΣ Πολ. Μηχ.': 'MSc Civil Engineering',
+              };
+              const programLabel = c.code ? (lang === 'en' ? pgProgramEn[c.code] || c.code : c.code) : '';
+              return (
+                <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 dark:border-hydro-800 dark:bg-hydro-900/50">
+                  <div>
+                    <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                      <div class="flex flex-wrap items-center gap-1.5">
+                        {programLabel && (
+                          <span class="rounded-full bg-hydro-600/10 px-2.5 py-0.5 font-mono font-bold text-hydro-700 dark:bg-cyan-400/15 dark:text-cyan-300">
+                            {programLabel}
+                          </span>
+                        )}
+                        <span class="rounded-full bg-slate-100 px-2.5 py-0.5 font-mono font-medium text-slate-600 dark:bg-hydro-800 dark:text-slate-300">
+                          {c.semester}
+                        </span>
+                      </div>
+                      {c.ects && <span class="font-mono text-slate-500 dark:text-slate-400">{c.ects} {t.teaching.ects}</span>}
+                    </div>
                   <h3 class="mt-2.5 text-lg font-bold text-hydro-900 dark:text-white">
                     {lang === 'el' ? c.titleEl : c.titleEn}
                   </h3>
@@ -151,7 +165,8 @@ const postgrad = courses.filter((c) => c.data.level === 'postgraduate');
                   })}
                 </div>
               </article>
-            ))
+              );
+            })
           }
         </div>
       </div>

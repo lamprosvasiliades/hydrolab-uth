@@ -6,7 +6,12 @@
       "slug": "nikitas-mylopoulos",
       "name": "Nikitas Mylopoulos",
       "name_el": "Νικήτας Μυλόπουλος",
-      "name_variants": ["N. Mylopoulos", "Nikitas Mylopoulos", "Mylopoulos, N.", "N. A. Mylopoulos"],
+      "name_variants": [
+        "N. Mylopoulos",
+        "Nikitas Mylopoulos",
+        "Mylopoulos, N.",
+        "N. A. Mylopoulos"
+      ],
       "category": "faculty",
       "active": true,
       "orcid_id": "0009-0006-1164-9915",
@@ -19,11 +24,16 @@
       "slug": "lampros-vasiliades",
       "name": "Lampros Vasiliades",
       "name_el": "Λάμπρος Βασιλειάδης",
-      "name_variants": ["L. Vasiliades", "Lampros Vasiliades", "Vasiliades, L.", "Lampros Vassiliades"],
+      "name_variants": [
+        "L. Vasiliades",
+        "Lampros Vasiliades",
+        "Vasiliades, L.",
+        "Lampros Vassiliades"
+      ],
       "category": "faculty",
       "active": true,
       "orcid_id": "0000-0002-1427-0007",
-      "scopus_author_id": "",
+      "scopus_author_id": "6603646841",
       "google_scholar_id": "",
       "openalex_author_id": "",
       "personal_website_url": "https://civ.uth.gr/person/lvassil/"
@@ -32,7 +42,12 @@
       "slug": "marios-spiliotopoulos",
       "name": "Marios-Efstathios Spiliotopoulos",
       "name_el": "Μάριος – Ευστάθιος Σπηλιωτόπουλος",
-      "name_variants": ["M. Spiliotopoulos", "Marios Spiliotopoulos", "Spiliotopoulos, M.", "Marios-Efstathios Spiliotopoulos"],
+      "name_variants": [
+        "M. Spiliotopoulos",
+        "Marios Spiliotopoulos",
+        "Spiliotopoulos, M.",
+        "Marios-Efstathios Spiliotopoulos"
+      ],
       "category": "faculty",
       "active": true,
       "orcid_id": "0000-0001-6992-8657",
@@ -45,7 +60,11 @@
       "slug": "christos-iliadis",
       "name": "Christos Iliadis",
       "name_el": "Χρήστος Ηλιάδης",
-      "name_variants": ["C. Iliadis", "Christos Iliadis", "Iliadis, C."],
+      "name_variants": [
+        "C. Iliadis",
+        "Christos Iliadis",
+        "Iliadis, C."
+      ],
       "category": "postdoc",
       "active": true,
       "orcid_id": "0000-0002-1181-3686",
@@ -58,20 +77,29 @@
       "slug": "aikaterini-lyra",
       "name": "Aikaterini Lyra",
       "name_el": "Αικατερίνη Λύρα",
-      "name_variants": ["A. Lyra", "Aikaterini Lyra", "Lyra, A.", "K. Lyra"],
+      "name_variants": [
+        "A. Lyra",
+        "Aikaterini Lyra",
+        "Lyra, A.",
+        "K. Lyra"
+      ],
       "category": "postdoc",
       "active": true,
       "orcid_id": "0000-0002-1549-3069",
       "scopus_author_id": "",
       "google_scholar_id": "OPBdb8YAAAAJ",
       "openalex_author_id": "",
-      "personal_website_url": "https://civ.uth.gr/person/klyra/"
+      "personal_website_url": "https://waterhy.org"
     },
     {
       "slug": "marios-billios",
       "name": "Marios Billios",
       "name_el": "Μάριος Μπίλλιος",
-      "name_variants": ["M. Billios", "Marios Billios", "Billios, M."],
+      "name_variants": [
+        "M. Billios",
+        "Marios Billios",
+        "Billios, M."
+      ],
       "category": "phd",
       "active": true,
       "orcid_id": "0009-0007-1800-3823",
@@ -84,7 +112,11 @@
       "slug": "stamatela-troumpoutza",
       "name": "Stamatela Troumpoutza",
       "name_el": "Σταματέλα Τρουμπουτζά",
-      "name_variants": ["S. Troumpoutza", "Stamatela Troumpoutza", "Troumpoutza, S."],
+      "name_variants": [
+        "S. Troumpoutza",
+        "Stamatela Troumpoutza",
+        "Troumpoutza, S."
+      ],
       "category": "phd",
       "active": true,
       "orcid_id": "",
@@ -97,7 +129,11 @@
       "slug": "alexandra-tzika",
       "name": "Alexandra Tzika",
       "name_el": "Αλεξάνδρα Τζίκα",
-      "name_variants": ["A. Tzika", "Alexandra Tzika", "Tzika, A."],
+      "name_variants": [
+        "A. Tzika",
+        "Alexandra Tzika",
+        "Tzika, A."
+      ],
       "category": "phd",
       "active": true,
       "orcid_id": "",
@@ -110,7 +146,11 @@
       "slug": "ermioni-tzini",
       "name": "Ermioni Tzini",
       "name_el": "Ερμιόνη Τζίνη",
-      "name_variants": ["E. Tzini", "Ermioni Tzini", "Tzini, E."],
+      "name_variants": [
+        "E. Tzini",
+        "Ermioni Tzini",
+        "Tzini, E."
+      ],
       "category": "phd",
       "active": true,
       "orcid_id": "0009-0005-8239-0683",
@@ -123,7 +163,13 @@
       "slug": "george-tziatzios",
       "name": "Georgios Tziatzios",
       "name_el": "Γεώργιος Τζιάτζιος",
-      "name_variants": ["G. Tziatzios", "Georgios Tziatzios", "Georgios A. Tziatzios", "George Tziatzios", "Tziatzios, G."],
+      "name_variants": [
+        "G. Tziatzios",
+        "Georgios Tziatzios",
+        "Georgios A. Tziatzios",
+        "George Tziatzios",
+        "Tziatzios, G."
+      ],
       "category": "phd",
       "active": true,
       "orcid_id": "0000-0002-6660-1285",

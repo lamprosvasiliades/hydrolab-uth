@@ -4,7 +4,7 @@ acronym: "SNF Nitrate"
 titleEl: "Προσομοίωση νιτρορύπανσης υπόγειων υδάτων και διαχείριση υποβαθμισμένων υδροφορέων υπό συνθήκες αβεβαιότητας"
 titleEn: "Modelling of nitrate-polluted groundwaters and management of degraded aquifers under uncertainty conditions"
 status: "completed"
-featured: true
+featured: false
 startYear: 2017
 endYear: 2020
 durationLabel: "2017 – 2020"

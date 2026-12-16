@@ -118,6 +118,33 @@
     "source": "orcid"
   },
   {
+    "id": "2026-cordex-netcdf-time-series-analysis-zenodo",
+    "title": "CORDEX NetCDF Time-Series Analysis (Version 1.0.0) [Software]",
+    "authors": [
+      "Aikaterini Lyra"
+    ],
+    "memberSlugs": [
+      "aikaterini-lyra"
+    ],
+    "year": 2026,
+    "venue": "Zenodo",
+    "type": "report",
+    "doi": "10.5281/zenodo.18684890",
+    "url": "https://doi.org/10.5281/zenodo.18684890",
+    "pdfUrl": "",
+    "openAccess": true,
+    "topics": [
+      "Climate Change",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "cv"
+  },
+  {
     "id": "2026-development-of-synthetic-storm-drain-netwo-5",
     "title": "Development of Synthetic Storm Drain Networks for Urban Flood Risk Modelling in Data‐Limited Areas",
     "authors": [
@@ -725,6 +752,40 @@
     "citations": 0
   },
   {
+    "id": "2025-floods-in-thessaly-causes-impacts-protection",
+    "title": "Floods in Thessaly, Greece: Causes, Impacts, and Protection Measures",
+    "authors": [
+      "Aikaterini Lyra",
+      "Nikitas Mylopoulos",
+      "Lampros Vasiliades"
+    ],
+    "memberSlugs": [
+      "aikaterini-lyra",
+      "nikitas-mylopoulos",
+      "lampros-vasiliades"
+    ],
+    "year": 2025,
+    "venue": "Designing for a Symbiotic Future: Lessons from the 2023 Thessalian Floods (Dept. of Architecture, UTH)",
+    "type": "book",
+    "doi": "",
+    "url": "",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Floods & Extremes",
+      "Climate Change"
+    ],
+    "projectIds": [
+      "volos-streams-flood-2025",
+      "urban-flood-resilience-2024"
+    ],
+    "featured": true,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "cv"
+  },
+  {
     "id": "2025-improving-satellite-estimation-of-actual-e-23",
     "title": "Improving satellite estimation of actual evapotranspiration using field monitoring and crop simulation",
     "authors": [
@@ -1049,33 +1110,32 @@
     "citations": 10
   },
   {
-    "id": "2024-a-network-based-clustering-method-to-ensur-33",
-    "title": "A Network-Based Clustering Method to Ensure Homogeneity in Regional Frequency Analysis of Extreme Rainfall",
+    "id": "2025-modern-engineering-hydrology-ch20-tsakiris",
+    "title": "Κεφάλαιο 20: Σύγχρονες Πρακτικές Τεχνικής Υδρολογίας (Chapter 20: Modern Practices in Engineering Hydrology)",
     "authors": [
-      "Marios Billios",
-      "Lampros Vasiliades"
+      "Lampros Vasiliades",
+      "George Tsakiris"
     ],
     "memberSlugs": [
-      "lampros-vasiliades",
-      "marios-billios"
+      "lampros-vasiliades"
     ],
-    "year": 2024,
-    "venue": "Water",
-    "type": "journal",
-    "doi": "10.3390/w17010038",
-    "url": "https://doi.org/10.3390/w17010038",
+    "year": 2025,
+    "venue": "Σύγχρονη Τεχνική Υδρολογία (Modern Engineering Hydrology), Grigori Publications",
+    "type": "book",
+    "doi": "",
+    "url": "",
     "pdfUrl": "",
-    "openAccess": true,
+    "openAccess": false,
     "topics": [
+      "Hydrological Modelling",
       "Floods & Extremes"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "17",
-    "issue": "1",
-    "pages": "38",
-    "source": "orcid",
-    "citations": 7
+    "volume": "",
+    "issue": "",
+    "pages": "697-737",
+    "source": "cv"
   },
   {
     "id": "2024-a-cost-benefit-source-receptor-framework-f-34",
@@ -1106,6 +1166,35 @@
     "pages": "131113",
     "source": "orcid",
     "citations": 27
+  },
+  {
+    "id": "2024-a-network-based-clustering-method-to-ensur-33",
+    "title": "A Network-Based Clustering Method to Ensure Homogeneity in Regional Frequency Analysis of Extreme Rainfall",
+    "authors": [
+      "Marios Billios",
+      "Lampros Vasiliades"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades",
+      "marios-billios"
+    ],
+    "year": 2024,
+    "venue": "Water",
+    "type": "journal",
+    "doi": "10.3390/w17010038",
+    "url": "https://doi.org/10.3390/w17010038",
+    "pdfUrl": "",
+    "openAccess": true,
+    "topics": [
+      "Floods & Extremes"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "17",
+    "issue": "1",
+    "pages": "38",
+    "source": "orcid",
+    "citations": 7
   },
   {
     "id": "2024-climate-change-impacts-on-nitrate-leaching-35",
@@ -1172,6 +1261,35 @@
     "issue": "",
     "pages": "",
     "source": "orcid"
+  },
+  {
+    "id": "2024-elgar-encyclopedia-hydrological-hazards-4ms",
+    "title": "Hydrological Hazards (The 4Ms: Modelling, Monitoring, Management and Mitigation)",
+    "authors": [
+      "Lampros Vasiliades"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2024,
+    "venue": "Elgar Encyclopedia of Water Policy, Economics and Management, Edward Elgar Publishing",
+    "type": "book",
+    "doi": "10.4337/9781802202946.00033",
+    "url": "https://doi.org/10.4337/9781802202946.00033",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Floods & Extremes",
+      "Drought & Water Scarcity"
+    ],
+    "projectIds": [
+      "drm-frame"
+    ],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "112-117",
+    "source": "cv"
   },
   {
     "id": "2024-integrated-water-resources-simulation-and--37",
@@ -2671,8 +2789,8 @@
     "source": "orcid"
   },
   {
-    "id": "2017-implementation-of-dpsir-framework-in-the-m-86",
-    "title": "IMPLEMENTATION OF DPSIR FRAMEWORK IN THE MANAGEMENT OF THE ALMYROS BASIN, MAGNESIA PREFECTURE",
+    "id": "2017-implementation-of-csda-framework-in-the-ma-87",
+    "title": "Implementation of CSDA framework in the management of Almyros basin, Magnesia Prefecture, Greece",
     "authors": [
       "Aikaterini Lyra"
     ],
@@ -2680,10 +2798,10 @@
       "aikaterini-lyra"
     ],
     "year": 2017,
-    "venue": "Bulletin of the Geological Society of Greece",
-    "type": "journal",
-    "doi": "10.12681/bgsg.11789",
-    "url": "https://doi.org/10.12681/bgsg.11789",
+    "venue": "11th International Hydrogeological Congress of Greece",
+    "type": "conference",
+    "doi": "",
+    "url": "",
     "pdfUrl": "",
     "openAccess": false,
     "topics": [
@@ -2698,8 +2816,8 @@
     "source": "orcid"
   },
   {
-    "id": "2017-implementation-of-csda-framework-in-the-ma-87",
-    "title": "Implementation of CSDA framework in the management of Almyros basin, Magnesia Prefecture, Greece",
+    "id": "2017-implementation-of-dpsir-framework-in-the-m-86",
+    "title": "IMPLEMENTATION OF DPSIR FRAMEWORK IN THE MANAGEMENT OF THE ALMYROS BASIN, MAGNESIA PREFECTURE",
     "authors": [
       "Aikaterini Lyra"
     ],
@@ -2707,10 +2825,10 @@
       "aikaterini-lyra"
     ],
     "year": 2017,
-    "venue": "11th International Hydrogeological Congress of Greece",
-    "type": "conference",
-    "doi": "",
-    "url": "",
+    "venue": "Bulletin of the Geological Society of Greece",
+    "type": "journal",
+    "doi": "10.12681/bgsg.11789",
+    "url": "https://doi.org/10.12681/bgsg.11789",
     "pdfUrl": "",
     "openAccess": false,
     "topics": [

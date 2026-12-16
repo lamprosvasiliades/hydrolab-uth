@@ -3,13 +3,13 @@ slug: "hydrological-geodatabase-2024"
 acronym: "HydroGeoDB"
 titleEl: "Δημιουργία Γεωγραφικής Βάσης Δεδομένων για Υδρολογικές Εφαρμογές"
 titleEn: "Development of a Geographic Database for Hydrological Applications"
-status: "active"
-featured: true
+status: "completed"
+featured: false
 startYear: 2024
 endYear: 2025
 durationLabel: "04/2024 – 12/2025"
-funderEl: "Αυτοχρηματοδοτούμενο Ερευνητικό Έργο (ΕΛΚΕ Π.Θ.)"
-funderEn: "Self-Funded Research Project (UTH Special Account for Research)"
+funderEl: "Αυτοχρηματοδοτούμενο Ερευνητικό Έργο (ΕΛΚΕ Π.Θ., Κωδ. 8006)"
+funderEn: "Self-Funded Research Project (UTH Special Account for Research, Code 8006)"
 funderCategory: "self"
 budget: "5.115 €"
 roleEl: "Επιστημονικά Υπεύθυνος: Επίκ. Καθ. Λάμπρος Βασιλειάδης"
