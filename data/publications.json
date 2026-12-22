@@ -17,8 +17,8 @@
     "type": "journal",
     "doi": "10.1016/j.jtrangeo.2026.104911",
     "url": "https://doi.org/10.1016/j.jtrangeo.2026.104911",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://doi.org/10.1016/j.jtrangeo.2026.104911",
+    "openAccess": true,
     "topics": [
       "Floods & Extremes",
       "GIS & Remote Sensing"
@@ -47,7 +47,7 @@
     "type": "journal",
     "doi": "10.3390/w18192408",
     "url": "https://doi.org/10.3390/w18192408",
-    "pdfUrl": "",
+    "pdfUrl": "https://doi.org/10.3390/w18192408",
     "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
@@ -60,7 +60,7 @@
     "issue": "19",
     "pages": "2408",
     "source": "orcid",
-    "citations": 0
+    "citations": 1
   },
   {
     "id": "2026-a-review-of-empirical-dam-breach-models-3",
@@ -78,8 +78,8 @@
     "type": "journal",
     "doi": "10.1002/rvr2.70065",
     "url": "https://doi.org/10.1002/rvr2.70065",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rvr2.70065",
+    "openAccess": true,
     "topics": [
       "Hydrological Modelling"
     ],
@@ -90,6 +90,41 @@
     "pages": "328-350",
     "source": "orcid",
     "citations": 0
+  },
+  {
+    "id": "2026-combined-hydrologic-and-hydrodynamic-simulat-236951",
+    "title": "Combined hydrologic and hydrodynamic simulation of extreme flood events Ianos and Daniel in the Kalentzis river basin, Western Thessaly (Greece)",
+    "authors": [
+      "Panagiotis Dimas",
+      "Panagiotis Kossieris",
+      "Ioannis Tsoukalas",
+      "Georgios Koutsos",
+      "Lampros Vasiliades",
+      "Andreas Efstratiadis",
+      "Christos Makropoulos",
+      "Spyridon Michas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "type": "conference",
+    "doi": "10.5281/zenodo.21236951",
+    "url": "https://doi.org/10.5281/zenodo.21236951",
+    "pdfUrl": "https://doi.org/10.5281/zenodo.21236951",
+    "openAccess": true,
+    "topics": [
+      "Floods & Extremes",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "openalex",
+    "citations": 1
   },
   {
     "id": "2026-cordex-netcdf-time-series-analysis-4",
@@ -105,8 +140,8 @@
     "type": "journal",
     "doi": "10.5281/zenodo.18684889",
     "url": "https://doi.org/10.5281/zenodo.18684889",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://waterhy-shiny.shinyapps.io/cordex_shiny/",
+    "openAccess": true,
     "topics": [
       "Climate Change"
     ],
@@ -115,7 +150,8 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "source": "orcid"
+    "source": "orcid",
+    "citations": 0
   },
   {
     "id": "2026-cordex-netcdf-time-series-analysis-zenodo",
@@ -145,6 +181,35 @@
     "source": "cv"
   },
   {
+    "id": "2026-datasets-and-code-for-optimising-urban-flood-097831",
+    "title": "Datasets and Code for: Optimising Urban Flood Resilience",
+    "authors": [
+      "JamesMck1",
+      "Christos Iliadis",
+      "Vassilis Glenis"
+    ],
+    "memberSlugs": [
+      "christos-iliadis"
+    ],
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "type": "journal",
+    "doi": "10.5281/zenodo.21097831",
+    "url": "https://doi.org/10.5281/zenodo.21097831",
+    "pdfUrl": "https://doi.org/10.5281/zenodo.21097831",
+    "openAccess": true,
+    "topics": [
+      "Floods & Extremes"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
     "id": "2026-development-of-synthetic-storm-drain-netwo-5",
     "title": "Development of Synthetic Storm Drain Networks for Urban Flood Risk Modelling in Data‐Limited Areas",
     "authors": [
@@ -164,8 +229,8 @@
     "type": "journal",
     "doi": "10.1111/jfr3.70301",
     "url": "https://doi.org/10.1111/jfr3.70301",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://doi.org/10.1111/jfr3.70301",
+    "openAccess": true,
     "topics": [
       "Floods & Extremes",
       "Integrated Water Management",
@@ -175,8 +240,41 @@
     "featured": false,
     "volume": "19",
     "issue": "4",
-    "pages": "",
+    "pages": "e70301",
     "source": "orcid",
+    "citations": 0
+  },
+  {
+    "id": "2026-exploring-the-extent-to-which-climate-change-614738",
+    "title": "Exploring the extent to which climate change and urban growth both influence future urban flood events",
+    "authors": [
+      "Craig Robson",
+      "Olivia Butters",
+      "Glenis V",
+      "Christos Iliadis",
+      "Alistair Ford",
+      "Richard Dawson"
+    ],
+    "memberSlugs": [
+      "christos-iliadis"
+    ],
+    "year": 2026,
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "10.5194/egusphere-egu26-14738",
+    "url": "https://doi.org/10.5194/egusphere-egu26-14738",
+    "pdfUrl": "https://doi.org/10.5194/egusphere-egu26-14738",
+    "openAccess": true,
+    "topics": [
+      "Floods & Extremes",
+      "Climate Change"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "openalex",
     "citations": 0
   },
   {
@@ -204,7 +302,7 @@
     "type": "journal",
     "doi": "10.3390/rs18213672",
     "url": "https://doi.org/10.3390/rs18213672",
-    "pdfUrl": "",
+    "pdfUrl": "https://doi.org/10.3390/rs18213672",
     "openAccess": true,
     "topics": [
       "GIS & Remote Sensing"
@@ -237,7 +335,7 @@
     "type": "conference",
     "doi": "10.3390/eesp2026040007",
     "url": "https://doi.org/10.3390/eesp2026040007",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/3042-5743/40/1/7/pdf",
     "openAccess": true,
     "topics": [
       "Integrated Water Management",
@@ -247,8 +345,9 @@
     "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "7",
+    "source": "orcid",
+    "citations": 0
   },
   {
     "id": "2026-irrigation-detection-in-mediterranean-oliv-8",
@@ -278,7 +377,7 @@
     "type": "journal",
     "doi": "10.1016/j.rsase.2026.102162",
     "url": "https://doi.org/10.1016/j.rsase.2026.102162",
-    "pdfUrl": "",
+    "pdfUrl": "https://hdl.handle.net/10662/43780",
     "openAccess": true,
     "topics": [
       "GIS & Remote Sensing",
@@ -309,8 +408,8 @@
     "type": "conference",
     "doi": "10.3390/eesp2026040003",
     "url": "https://doi.org/10.3390/eesp2026040003",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://doi.org/10.3390/eesp2026040003",
+    "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
       "Climate Change",
@@ -325,10 +424,43 @@
     "citations": 1
   },
   {
+    "id": "2026-optimising-urban-flood-resilience-418620",
+    "title": "Optimising Urban Flood Resilience",
+    "authors": [
+      "James Mckenna",
+      "Christos Iliadis",
+      "Vassilis Glenis"
+    ],
+    "memberSlugs": [
+      "christos-iliadis"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "type": "report",
+    "doi": "10.48550/arxiv.2604.18620",
+    "url": "https://doi.org/10.48550/arxiv.2604.18620",
+    "pdfUrl": "https://arxiv.org/pdf/2604.18620",
+    "openAccess": true,
+    "topics": [
+      "Floods & Extremes"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "openalex",
+    "citations": 1
+  },
+  {
     "id": "2026-pluvial-flood-impacts-on-ambulance-travel--10",
     "title": "Pluvial flood impacts on ambulance travel and spatial disparities in emergency healthcare accessibility in Thessaloniki, Greece",
     "authors": [
-      "Christos Iliadis"
+      "Dimos Touloumidis",
+      "Michael A. Madas",
+      "Christos Iliadis",
+      "Sofoklis Dais",
+      "Vassilis Glenis"
     ],
     "memberSlugs": [
       "christos-iliadis"
@@ -338,18 +470,19 @@
     "type": "journal",
     "doi": "10.1007/s44327-026-00399-6",
     "url": "https://doi.org/10.1007/s44327-026-00399-6",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s44327-026-00399-6.pdf",
+    "openAccess": true,
     "topics": [
       "Floods & Extremes",
       "GIS & Remote Sensing"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "3",
+    "issue": "1",
+    "pages": "221",
+    "source": "orcid",
+    "citations": 0
   },
   {
     "id": "2026-satellite-based-assessment-of-potential-mi-11",
@@ -371,8 +504,8 @@
     "type": "journal",
     "doi": "10.3390/atmos17060562",
     "url": "https://doi.org/10.3390/atmos17060562",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://doi.org/10.3390/atmos17060562",
+    "openAccess": true,
     "topics": [
       "GIS & Remote Sensing"
     ],
@@ -408,12 +541,12 @@
       "marios-spiliotopoulos"
     ],
     "year": 2026,
-    "venue": "",
+    "venue": "Preprints.org",
     "type": "journal",
     "doi": "10.20944/preprints202601.1371.v1",
     "url": "https://doi.org/10.20944/preprints202601.1371.v1",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.preprints.org/frontend/manuscript/a0fcdc1c4801c6d142279f8741c9735b/download_pub",
+    "openAccess": true,
     "topics": [
       "GIS & Remote Sensing"
     ],
@@ -456,7 +589,7 @@
     "type": "journal",
     "doi": "10.3390/hydrology13020073",
     "url": "https://doi.org/10.3390/hydrology13020073",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2306-5338/13/2/73/pdf?version=1771156371",
     "openAccess": true,
     "topics": [
       "Drought & Water Scarcity",
@@ -495,7 +628,7 @@
     "type": "journal",
     "doi": "10.3390/w18060655",
     "url": "https://doi.org/10.3390/w18060655",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2073-4441/18/6/655/pdf?version=1773151980",
     "openAccess": true,
     "topics": [
       "Integrated Water Management"
@@ -506,13 +639,19 @@
     "issue": "6",
     "pages": "655",
     "source": "orcid",
-    "citations": 1
+    "citations": 4
   },
   {
     "id": "2026-the-impacts-of-extreme-weather-events-on-s-15",
     "title": "The Impacts of Extreme Weather Events on Soil Contamination by Heavy Metals and Polycyclic Aromatic Hydrocarbons: An Integrative Review",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Traianos Minos",
+      "Alkiviadis Stamatakis",
+      "Evangelia E. Golia",
+      "Chrysovalantou Adamantidou",
+      "Pavlos Tziourrou",
+      "Marios G. Spiliotopoulos",
+      "Edoardo Barbieri"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -522,17 +661,18 @@
     "type": "journal",
     "doi": "10.3390/land15010165",
     "url": "https://doi.org/10.3390/land15010165",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2073-445X/15/1/165/pdf",
+    "openAccess": true,
     "topics": [
       "Hydrological Modelling"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "15",
+    "issue": "1",
+    "pages": "165",
+    "source": "orcid",
+    "citations": 16
   },
   {
     "id": "2025-a-modelling-framework-for-the-hydraulic-si-16",
@@ -554,7 +694,7 @@
     "type": "journal",
     "doi": "10.3390/app15116124",
     "url": "https://doi.org/10.3390/app15116124",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2076-3417/15/11/6124/pdf?version=1748518339",
     "openAccess": true,
     "topics": [
       "Integrated Water Management",
@@ -562,10 +702,11 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "15",
+    "issue": "11",
+    "pages": "6124",
+    "source": "orcid",
+    "citations": 11
   },
   {
     "id": "2025-agroclimatic-zoning-methodology-for-select-17",
@@ -586,12 +727,12 @@
       "george-tziatzios"
     ],
     "year": 2025,
-    "venue": "",
+    "venue": "EGU General Assembly Conference Abstracts",
     "type": "journal",
     "doi": "10.5194/egusphere-egu24-20715",
     "url": "https://doi.org/10.5194/egusphere-egu24-20715",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://doi.org/10.5194/egusphere-egu24-20715",
+    "openAccess": true,
     "topics": [
       "Hydrological Modelling"
     ],
@@ -624,8 +765,8 @@
     "type": "journal",
     "doi": "10.1016/j.envsoft.2024.106302",
     "url": "https://doi.org/10.1016/j.envsoft.2024.106302",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://doi.org/10.1016/j.envsoft.2024.106302",
+    "openAccess": true,
     "topics": [
       "Floods & Extremes",
       "Hydrological Modelling"
@@ -636,24 +777,27 @@
     "issue": "",
     "pages": "106302",
     "source": "orcid",
-    "citations": 12
+    "citations": 18
   },
   {
     "id": "2025-assessing-the-vulnerability-of-water-resou-19",
     "title": "Assessing the Vulnerability of Water Resources to Drought by Applying the Standardized Drought Vulnerability Index to the Lake Karla Basin",
     "authors": [
+      "Stylianos Voudouris",
+      "Athanasios G. Loukas",
+      "Pantelis Sidiropoulos",
       "Lampros Vasiliades"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
     ],
     "year": 2025,
-    "venue": "",
+    "venue": "International Electronic Conference on Water Sciences (ECWS)",
     "type": "conference",
     "doi": "10.3390/eesp2025032015",
     "url": "https://doi.org/10.3390/eesp2025032015",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/3042-5743/32/1/15/pdf?version=1744956226",
+    "openAccess": true,
     "topics": [
       "Drought & Water Scarcity",
       "Groundwater & Water Quality"
@@ -662,14 +806,18 @@
     "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "15",
+    "source": "orcid",
+    "citations": 2
   },
   {
     "id": "2025-enhanced-vulnerability-assessment-of-the-a-20",
     "title": "Enhanced Vulnerability Assessment of the Almyros Aquifer: Integrating DRASTIC-LU, Canter-LU, and AHP for Nitrate Pollution Risk",
     "authors": [
-      "Aikaterini Lyra"
+      "Sibianka Lepuri",
+      "Athanasios G. Loukas",
+      "Aikaterini Lyra",
+      "Pantelis Sidiropoulos"
     ],
     "memberSlugs": [
       "aikaterini-lyra"
@@ -686,16 +834,24 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "12",
+    "issue": "3",
+    "pages": "44",
+    "source": "orcid",
+    "citations": 4
   },
   {
     "id": "2025-evaluating-the-effectiveness-of-soil-profi-21",
     "title": "Evaluating the Effectiveness of Soil Profile Rehabilitation for Pluvial Flood Mitigation Through Two-Dimensional Hydrodynamic Modeling",
     "authors": [
-      "Christos Iliadis"
+      "Julia Atayi",
+      "Xin Zhou",
+      "Christos Iliadis",
+      "Vassilis Glenis",
+      "Dong Hee Kang",
+      "Zhuping Sheng",
+      "Joseph E. Quansah",
+      "James G. Hunter"
     ],
     "memberSlugs": [
       "christos-iliadis"
@@ -705,7 +861,7 @@
     "type": "journal",
     "doi": "10.3390/hydrology12030044",
     "url": "https://doi.org/10.3390/hydrology12030044",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2306-5338/12/3/44/pdf?version=1740559863",
     "openAccess": true,
     "topics": [
       "Floods & Extremes",
@@ -713,10 +869,11 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "12",
+    "issue": "3",
+    "pages": "44",
+    "source": "orcid",
+    "citations": 6
   },
   {
     "id": "2025-evaluation-of-uls-bathymetry-for-hydrodyna-22",
@@ -737,7 +894,7 @@
     "type": "conference",
     "doi": "10.5194/isprs-archives-xlviii-2-w10-2025-115-2025",
     "url": "https://doi.org/10.5194/isprs-archives-xlviii-2-w10-2025-115-2025",
-    "pdfUrl": "",
+    "pdfUrl": "https://isprs-archives.copernicus.org/articles/XLVIII-2-W10-2025/115/2025/isprs-archives-XLVIII-2-W10-2025-115-2025.pdf",
     "openAccess": true,
     "topics": [
       "GIS & Remote Sensing",
@@ -749,7 +906,7 @@
     "issue": "",
     "pages": "115-122",
     "source": "orcid",
-    "citations": 0
+    "citations": 2
   },
   {
     "id": "2025-floods-in-thessaly-causes-impacts-protection",
@@ -804,12 +961,12 @@
       "george-tziatzios"
     ],
     "year": 2025,
-    "venue": "",
+    "venue": "EGU General Assembly Conference Abstracts",
     "type": "journal",
     "doi": "10.5194/egusphere-egu24-20601",
     "url": "https://doi.org/10.5194/egusphere-egu24-20601",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://doi.org/10.5194/egusphere-egu24-20601",
+    "openAccess": true,
     "topics": [
       "GIS & Remote Sensing",
       "Hydrological Modelling"
@@ -820,7 +977,7 @@
     "issue": "",
     "pages": "",
     "source": "orcid",
-    "citations": 0
+    "citations": 1
   },
   {
     "id": "2025-monitoring-crop-phenology-applying-biophys-24",
@@ -841,12 +998,12 @@
       "george-tziatzios"
     ],
     "year": 2025,
-    "venue": "",
+    "venue": "EGU General Assembly Conference Abstracts",
     "type": "journal",
     "doi": "10.5194/egusphere-egu24-20652",
     "url": "https://doi.org/10.5194/egusphere-egu24-20652",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://doi.org/10.5194/egusphere-egu24-20652",
+    "openAccess": true,
     "topics": [
       "GIS & Remote Sensing"
     ],
@@ -862,7 +1019,18 @@
     "id": "2025-monitoring-satellite-based-crop-irrigation-25",
     "title": "Monitoring satellite-based crop irrigation water requirements for maize, cotton and hay in distinct Mediterranean regions",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Nicholas Dercas",
+      "Georgios A. Tziatzios",
+      "Pantelis Sidiropoulos",
+      "Sofia Sarchani",
+      "Ioannis N. Faraslis",
+      "Gilles Belaud",
+      "Kévin Daudin",
+      "Marios G. Spiliotopoulos",
+      "Stavros Sakellariou",
+      "Nikolaos Alpanakis",
+      "George Bourazanis",
+      "Nicolas Dalezios"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos",
@@ -873,7 +1041,7 @@
     "type": "journal",
     "doi": "10.1016/j.agwat.2025.109719",
     "url": "https://doi.org/10.1016/j.agwat.2025.109719",
-    "pdfUrl": "",
+    "pdfUrl": "https://doi.org/10.1016/j.agwat.2025.109719",
     "openAccess": true,
     "topics": [
       "GIS & Remote Sensing",
@@ -881,15 +1049,19 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
+    "volume": "319",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "109719",
+    "source": "orcid",
+    "citations": 8
   },
   {
     "id": "2025-optimal-and-sustainable-siting-of-offshore-26",
     "title": "Optimal and sustainable siting of offshore wind farms in Greece: Environmental considerations, cost analysis, and comparative evaluation of state-proposed development areas",
     "authors": [
+      "Christina Tsiara",
+      "Vanessa Katsardi",
+      "George Spiliotopoulos",
       "Lampros Vasiliades"
     ],
     "memberSlugs": [
@@ -900,17 +1072,18 @@
     "type": "journal",
     "doi": "10.1016/j.seta.2025.104586",
     "url": "https://doi.org/10.1016/j.seta.2025.104586",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://doi.org/10.1016/j.seta.2025.104586",
+    "openAccess": true,
     "topics": [
       "Hydrological Modelling"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
+    "volume": "83",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "104586",
+    "source": "orcid",
+    "citations": 8
   },
   {
     "id": "2025-predicting-heavy-metal-and-nutrient-availa-27",
@@ -930,8 +1103,8 @@
     "type": "journal",
     "doi": "10.3390/land14091743",
     "url": "https://doi.org/10.3390/land14091743",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2073-445X/14/9/1743/pdf?version=1756302253",
+    "openAccess": true,
     "topics": [
       "Integrated Water Management",
       "Hydrological Modelling"
@@ -942,7 +1115,7 @@
     "issue": "9",
     "pages": "1743",
     "source": "orcid",
-    "citations": 6
+    "citations": 7
   },
   {
     "id": "2025-propagation-of-climate-model-variability-t-28",
@@ -962,8 +1135,8 @@
     "type": "conference",
     "doi": "10.3390/eesp2025032024",
     "url": "https://doi.org/10.3390/eesp2025032024",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/3042-5743/31/1/24/pdf",
+    "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
       "Climate Change",
@@ -973,13 +1146,15 @@
     "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "24",
+    "source": "orcid",
+    "citations": 2
   },
   {
     "id": "2025-regional-frequency-analysis-of-annual-maxi-29",
     "title": "Regional Frequency Analysis of Annual Maximum Rainfall and Sampling Uncertainty Quantification",
     "authors": [
+      "Marios Billios",
       "Lampros Vasiliades"
     ],
     "memberSlugs": [
@@ -987,12 +1162,12 @@
       "marios-billios"
     ],
     "year": 2025,
-    "venue": "",
+    "venue": "International Electronic Conference on Water Sciences (ECWS)",
     "type": "conference",
     "doi": "10.3390/eesp2025032003",
     "url": "https://doi.org/10.3390/eesp2025032003",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/3042-5743/32/1/3/pdf?version=1737721550",
+    "openAccess": true,
     "topics": [
       "Floods & Extremes"
     ],
@@ -1000,8 +1175,9 @@
     "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "3",
+    "source": "orcid",
+    "citations": 2
   },
   {
     "id": "2025-satellite-based-innovative-agroclimatic-cl-30",
@@ -1029,8 +1205,8 @@
     "type": "journal",
     "doi": "10.3390/land14112147",
     "url": "https://doi.org/10.3390/land14112147",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2073-445X/14/11/2147/pdf?version=1761664103",
+    "openAccess": true,
     "topics": [
       "GIS & Remote Sensing"
     ],
@@ -1061,12 +1237,12 @@
       "george-tziatzios"
     ],
     "year": 2025,
-    "venue": "",
+    "venue": "EGU General Assembly Conference Abstracts",
     "type": "journal",
     "doi": "10.5194/egusphere-egu24-17122",
     "url": "https://doi.org/10.5194/egusphere-egu24-17122",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://doi.org/10.5194/egusphere-egu24-17122",
+    "openAccess": true,
     "topics": [
       "Drought & Water Scarcity",
       "GIS & Remote Sensing"
@@ -1095,7 +1271,7 @@
     "type": "journal",
     "doi": "10.1007/s11269-025-04197-4",
     "url": "https://doi.org/10.1007/s11269-025-04197-4",
-    "pdfUrl": "",
+    "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s11269-025-04197-4.pdf",
     "openAccess": true,
     "topics": [
       "Climate Change",
@@ -1107,7 +1283,7 @@
     "issue": "10",
     "pages": "5119-5134",
     "source": "orcid",
-    "citations": 10
+    "citations": 13
   },
   {
     "id": "2025-modern-engineering-hydrology-ch20-tsakiris",
@@ -1153,7 +1329,7 @@
     "type": "journal",
     "doi": "10.1016/j.jhydrol.2024.131113",
     "url": "https://doi.org/10.1016/j.jhydrol.2024.131113",
-    "pdfUrl": "",
+    "pdfUrl": "https://doi.org/10.1016/j.jhydrol.2024.131113",
     "openAccess": true,
     "topics": [
       "Floods & Extremes",
@@ -1165,7 +1341,7 @@
     "issue": "",
     "pages": "131113",
     "source": "orcid",
-    "citations": 27
+    "citations": 36
   },
   {
     "id": "2024-a-network-based-clustering-method-to-ensur-33",
@@ -1183,7 +1359,7 @@
     "type": "journal",
     "doi": "10.3390/w17010038",
     "url": "https://doi.org/10.3390/w17010038",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2073-4441/17/1/38/pdf?version=1735228488",
     "openAccess": true,
     "topics": [
       "Floods & Extremes"
@@ -1194,7 +1370,7 @@
     "issue": "1",
     "pages": "38",
     "source": "orcid",
-    "citations": 7
+    "citations": 11
   },
   {
     "id": "2024-climate-change-impacts-on-nitrate-leaching-35",
@@ -1214,7 +1390,7 @@
     "type": "journal",
     "doi": "10.3390/w16030465",
     "url": "https://doi.org/10.3390/w16030465",
-    "pdfUrl": "",
+    "pdfUrl": "https://doi.org/10.3390/w16030465",
     "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
@@ -1227,7 +1403,7 @@
     "issue": "3",
     "pages": "465",
     "source": "orcid",
-    "citations": 9
+    "citations": 10
   },
   {
     "id": "2024-climatic-modeling-of-seawater-intrusion-in-36",
@@ -1247,7 +1423,7 @@
     "type": "journal",
     "doi": "10.3390/hydrology11040049",
     "url": "https://doi.org/10.3390/hydrology11040049",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2306-5338/11/4/49/pdf?version=1712395103",
     "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
@@ -1257,10 +1433,11 @@
       "snf-nitrate-groundwater"
     ],
     "featured": true,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "11",
+    "issue": "4",
+    "pages": "49",
+    "source": "orcid",
+    "citations": 30
   },
   {
     "id": "2024-elgar-encyclopedia-hydrological-hazards-4ms",
@@ -1289,7 +1466,36 @@
     "volume": "",
     "issue": "",
     "pages": "112-117",
-    "source": "cv"
+    "source": "cv",
+    "citations": 1
+  },
+  {
+    "id": "2024-improved-flood-modelling-for-the-built-envir",
+    "title": "Improved flood modelling for the built environment and infrastructure - Achieving urban flood resilience through hydrodynamic models",
+    "authors": [
+      "Christos Iliadis"
+    ],
+    "memberSlugs": [
+      "christos-iliadis"
+    ],
+    "year": 2024,
+    "venue": "Newcastle University research repository",
+    "type": "thesis",
+    "doi": "",
+    "url": "https://figshare.com/articles/thesis/Improved_flood_modelling_for_the_built_environment_and_infrastructure_-_Achieving_urban_flood_resilience_through_hydrodynamic_models/34686936",
+    "pdfUrl": "https://figshare.com/articles/thesis/Improved_flood_modelling_for_the_built_environment_and_infrastructure_-_Achieving_urban_flood_resilience_through_hydrodynamic_models/34686936",
+    "openAccess": true,
+    "topics": [
+      "Floods & Extremes",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "openalex",
+    "citations": 0
   },
   {
     "id": "2024-integrated-water-resources-simulation-and--37",
@@ -1322,8 +1528,9 @@
     "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "142-146",
+    "source": "orcid",
+    "citations": 0
   },
   {
     "id": "2024-phenology-analysis-of-cotton-and-maize-in--38",
@@ -1387,7 +1594,7 @@
     "type": "journal",
     "doi": "10.3390/rs16193652",
     "url": "https://doi.org/10.3390/rs16193652",
-    "pdfUrl": "",
+    "pdfUrl": "https://doi.org/10.3390/rs16193652",
     "openAccess": true,
     "topics": [
       "Drought & Water Scarcity",
@@ -1399,7 +1606,7 @@
     "issue": "19",
     "pages": "3652",
     "source": "orcid",
-    "citations": 8
+    "citations": 9
   },
   {
     "id": "2024-representing-buildings-and-urban-features--40",
@@ -1417,8 +1624,8 @@
     "type": "journal",
     "doi": "10.1111/jfr3.12950",
     "url": "https://doi.org/10.1111/jfr3.12950",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jfr3.12950",
+    "openAccess": true,
     "topics": [
       "Floods & Extremes",
       "Integrated Water Management",
@@ -1428,9 +1635,9 @@
     "featured": false,
     "volume": "17",
     "issue": "1",
-    "pages": "",
+    "pages": "e12950",
     "source": "orcid",
-    "citations": 33
+    "citations": 42
   },
   {
     "id": "2024-shoreline-dynamics-and-sediment-transport--41",
@@ -1457,8 +1664,8 @@
     "type": "journal",
     "doi": "10.12681/ta.39651",
     "url": "https://doi.org/10.12681/ta.39651",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://ejournals.epublishing.ekt.gr/index.php/ta/article/download/39651/30351",
+    "openAccess": true,
     "topics": [
       "Integrated Water Management"
     ],
@@ -1468,7 +1675,7 @@
     "issue": "7",
     "pages": "",
     "source": "orcid",
-    "citations": 1
+    "citations": 2
   },
   {
     "id": "2024-spatiotemporal-drought-assessment-based-on-42",
@@ -1493,7 +1700,7 @@
     "type": "journal",
     "doi": "10.3390/su16031240",
     "url": "https://doi.org/10.3390/su16031240",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2071-1050/16/3/1240/pdf?version=1706779702",
     "openAccess": true,
     "topics": [
       "Drought & Water Scarcity"
@@ -1504,7 +1711,7 @@
     "issue": "3",
     "pages": "1240",
     "source": "orcid",
-    "citations": 25
+    "citations": 31
   },
   {
     "id": "2023-a-monthly-water-balance-model-for-assessin-43",
@@ -1521,8 +1728,8 @@
     "type": "conference",
     "doi": "10.3390/ecws-7-14192",
     "url": "https://doi.org/10.3390/ecws-7-14192",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2673-4931/25/1/39/pdf?version=1680760725",
+    "openAccess": true,
     "topics": [
       "Hydrological Modelling"
     ],
@@ -1550,8 +1757,8 @@
     "type": "conference",
     "doi": "10.3390/ecws-7-14194",
     "url": "https://doi.org/10.3390/ecws-7-14194",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2673-4931/25/1/40/pdf?version=1680771229",
+    "openAccess": true,
     "topics": [
       "Floods & Extremes"
     ],
@@ -1561,7 +1768,7 @@
     "issue": "",
     "pages": "40",
     "source": "orcid",
-    "citations": 1
+    "citations": 3
   },
   {
     "id": "2023-cloud-modelling-of-property-level-flood-ex-45",
@@ -1579,7 +1786,7 @@
     "type": "journal",
     "doi": "10.3390/w15193395",
     "url": "https://doi.org/10.3390/w15193395",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2073-4441/15/19/3395/pdf?version=1695874381",
     "openAccess": true,
     "topics": [
       "Floods & Extremes",
@@ -1591,7 +1798,7 @@
     "issue": "19",
     "pages": "3395",
     "source": "orcid",
-    "citations": 9
+    "citations": 11
   },
   {
     "id": "2023-detecting-irrigation-events-over-several-s-46",
@@ -1632,19 +1839,27 @@
     "id": "2023-estimation-of-remotely-sensed-actual-evapo-47",
     "title": "Estimation of Remotely Sensed Actual Evapotranspiration in Water-Limited Mediterranean Agroecosystems for Monitoring Crop (cotton) Water Requirements",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Marios G. Spiliotopoulos",
+      "Nicolas Alpanakis",
+      "Georgios A. Tziatzios",
+      "Ioannis N. Faraslis",
+      "Pantelis Sidiropoulos",
+      "Stavros Sakellariou",
+      "George Karoutsos",
+      "Nicolas R. Dalezios",
+      "Nicholas Dercas"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos",
       "george-tziatzios"
     ],
     "year": 2023,
-    "venue": "",
+    "venue": "International Electronic Conference on Water Sciences (ECWS)",
     "type": "conference",
     "doi": "10.3390/ecws-7-14200",
     "url": "https://doi.org/10.3390/ecws-7-14200",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2673-4931/25/1/9/pdf?version=1680611532",
+    "openAccess": true,
     "topics": [
       "Hydrological Modelling"
     ],
@@ -1652,14 +1867,21 @@
     "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "9",
+    "source": "orcid",
+    "citations": 3
   },
   {
     "id": "2023-irrigation-and-agrometeorology-innovative--48",
     "title": "Irrigation and Agrometeorology: Innovative Remote Sensing Applications in Crop Monitoring",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Nicolas R. Dalezios",
+      "Nicholas Dercas",
+      "Ioannis N. Faraslis",
+      "Marios G. Spiliotopoulos",
+      "Pantelis Sidiropoulos",
+      "Stavros Sakellariou",
+      "Saeid Eslamian"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -1667,8 +1889,8 @@
     "year": 2023,
     "venue": "Handbook of Irrigation Hydrology and Management Irrigation Fundamentals",
     "type": "book",
-    "doi": "",
-    "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85163486107&partnerID=MN8TOARS",
+    "doi": "10.1201/9780429290114-15",
+    "url": "https://doi.org/10.1201/9780429290114-15",
     "pdfUrl": "",
     "openAccess": true,
     "topics": [
@@ -1679,14 +1901,28 @@
     "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "243-259",
+    "source": "orcid",
+    "citations": 4
   },
   {
     "id": "2023-remotely-sensed-agroclimatic-classificatio-49",
     "title": "Remotely Sensed Agroclimatic Classification and Zoning in Water-Limited Mediterranean Areas towards Sustainable Agriculture",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Ioannis N. Faraslis",
+      "Nicolas R. Dalezios",
+      "Nicolas Alpanakis",
+      "Georgios A. Tziatzios",
+      "Marios G. Spiliotopoulos",
+      "Stavros Sakellariou",
+      "Pantelis Sidiropoulos",
+      "Nicholas Dercas",
+      "Alfonso Domínguez",
+      "José Antonio Martínez-López",
+      "R. López-Urrea",
+      "Fadi Sami Karam",
+      "Hacib El Amami",
+      "Radhouan Nsiri"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos",
@@ -1697,17 +1933,18 @@
     "type": "journal",
     "doi": "10.3390/rs15245720",
     "url": "https://doi.org/10.3390/rs15245720",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2072-4292/15/24/5720/pdf?version=1702483497",
     "openAccess": true,
     "topics": [
       "GIS & Remote Sensing"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "15",
+    "issue": "24",
+    "pages": "5720",
+    "source": "orcid",
+    "citations": 29
   },
   {
     "id": "2023-risk-analysis-framework-for-the-optimum-re-50",
@@ -1729,23 +1966,26 @@
     "type": "journal",
     "doi": "10.1007/s00477-022-02341-9",
     "url": "https://doi.org/10.1007/s00477-022-02341-9",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s00477-022-02341-9.pdf",
+    "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
       "Hydrological Modelling"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "37",
+    "issue": "4",
+    "pages": "1281-1302",
+    "source": "orcid",
+    "citations": 11
   },
   {
     "id": "2023-seawater-intrusion-vulnerability-assessmen-51",
     "title": "Seawater Intrusion Vulnerability Assessment Using the GALDIT and the Modified GALDIT–AHP Methods: Application in the Coastal Almyros Aquifer, Thessaly, Greece",
     "authors": [
+      "Sibianka Lepuri",
+      "Athanasios G. Loukas",
       "Aikaterini Lyra"
     ],
     "memberSlugs": [
@@ -1756,8 +1996,8 @@
     "type": "conference",
     "doi": "10.3390/ecws-7-14174",
     "url": "https://doi.org/10.3390/ecws-7-14174",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2673-4931/25/1/15/pdf?version=1680500512",
+    "openAccess": true,
     "topics": [
       "Groundwater & Water Quality"
     ],
@@ -1765,8 +2005,9 @@
     "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "15",
+    "source": "orcid",
+    "citations": 6
   },
   {
     "id": "2023-simulation-and-evaluation-of-water-resourc-52",
@@ -1783,7 +2024,7 @@
     "type": "journal",
     "doi": "10.1007/s11269-022-03392-x",
     "url": "https://doi.org/10.1007/s11269-022-03392-x",
-    "pdfUrl": "",
+    "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s11269-022-03392-x.pdf",
     "openAccess": true,
     "topics": [
       "Climate Change",
@@ -1796,7 +2037,7 @@
     "issue": "6-7",
     "pages": "2625-2642",
     "source": "orcid",
-    "citations": 38
+    "citations": 49
   },
   {
     "id": "2023-synergistic-use-of-earth-observation-drive-53",
@@ -1815,7 +2056,7 @@
     "type": "journal",
     "doi": "10.3390/rs15081983",
     "url": "https://doi.org/10.3390/rs15081983",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2072-4292/15/8/1983/pdf?version=1681175348",
     "openAccess": true,
     "topics": [
       "GIS & Remote Sensing"
@@ -1826,7 +2067,7 @@
     "issue": "8",
     "pages": "1983",
     "source": "orcid",
-    "citations": 21
+    "citations": 25
   },
   {
     "id": "2023-the-karla-aquifer-central-greece-an-agricu-54",
@@ -1848,8 +2089,8 @@
     "type": "conference",
     "doi": "10.3390/ecws-7-14189",
     "url": "https://doi.org/10.3390/ecws-7-14189",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2673-4931/25/1/35/pdf?version=1680748514",
+    "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
       "Integrated Water Management"
@@ -1858,8 +2099,9 @@
     "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "35",
+    "source": "orcid",
+    "citations": 2
   },
   {
     "id": "2023-urban-flood-modelling-under-extreme-rainfa-55",
@@ -1879,7 +2121,7 @@
     "type": "journal",
     "doi": "10.3390/hydrology10080172",
     "url": "https://doi.org/10.3390/hydrology10080172",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2306-5338/10/8/172/pdf?version=1692261656",
     "openAccess": true,
     "topics": [
       "Floods & Extremes",
@@ -1893,7 +2135,7 @@
     "issue": "8",
     "pages": "172",
     "source": "orcid",
-    "citations": 45
+    "citations": 51
   },
   {
     "id": "2023-water-and-nitrogen-use-and-agricultural-pr-56",
@@ -1910,8 +2152,8 @@
     "type": "conference",
     "doi": "10.3390/ecws-7-14180",
     "url": "https://doi.org/10.3390/ecws-7-14180",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2673-4931/25/1/23/pdf?version=1681091045",
+    "openAccess": true,
     "topics": [
       "Climate Change",
       "Integrated Water Management"
@@ -1922,6 +2164,62 @@
     "issue": "",
     "pages": "23",
     "source": "orcid",
+    "citations": 4
+  },
+  {
+    "id": "2023-publication-d54462",
+    "title": "Προσομοίωση και διαχείριση υποβαθμισμένων υδατικών πόρων παράκτιων λεκανών απορροής",
+    "authors": [
+      "Αικατερίνη Λύρα"
+    ],
+    "memberSlugs": [
+      "aikaterini-lyra"
+    ],
+    "year": 2023,
+    "venue": "",
+    "type": "thesis",
+    "doi": "10.12681/eadd/54462",
+    "url": "https://doi.org/10.12681/eadd/54462",
+    "pdfUrl": "http://ir.lib.uth.gr/xmlui/bitstream/11615/83023/4/28401.pdf",
+    "openAccess": true,
+    "topics": [
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2022-a-spatiotemporal-deep-learning-forecasting-m-211509",
+    "title": "A spatiotemporal deep learning forecasting model for long-term drought prediction",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2022,
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "10.5194/egusphere-egu22-11509",
+    "url": "https://doi.org/10.5194/egusphere-egu22-11509",
+    "pdfUrl": "https://doi.org/10.5194/egusphere-egu22-11509",
+    "openAccess": true,
+    "topics": [
+      "Drought & Water Scarcity",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "openalex",
     "citations": 3
   },
   {
@@ -1943,7 +2241,7 @@
     "type": "journal",
     "doi": "10.3390/cli10100143",
     "url": "https://doi.org/10.3390/cli10100143",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2225-1154/10/10/143/pdf?version=1666316075",
     "openAccess": true,
     "topics": [
       "Drought & Water Scarcity",
@@ -1951,10 +2249,11 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "10",
+    "issue": "10",
+    "pages": "143",
+    "source": "orcid",
+    "citations": 34
   },
   {
     "id": "2022-detecting-irrigation-events-over-semi-arid-58",
@@ -1977,8 +2276,8 @@
     "type": "journal",
     "doi": "10.3390/agronomy12112725",
     "url": "https://doi.org/10.3390/agronomy12112725",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2073-4395/12/11/2725/pdf?version=1667897163",
+    "openAccess": true,
     "topics": [
       "Drought & Water Scarcity",
       "GIS & Remote Sensing",
@@ -1990,7 +2289,39 @@
     "issue": "11",
     "pages": "2725",
     "source": "orcid",
-    "citations": 20
+    "citations": 24
+  },
+  {
+    "id": "2022-flexible-goal-programming-for-supporting-lak-074311",
+    "title": "Flexible Goal Programming for Supporting Lake Karla’s (Greece) Sustainable Operation",
+    "authors": [
+      "Mike Spiliotis",
+      "Dionissis Latinopoulos",
+      "Lampros Vasiliades",
+      "Kyriakos Rafailidis",
+      "Eleni Koutsokera",
+      "Ifigenia Kagalou"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2022,
+    "venue": "Sustainability",
+    "type": "journal",
+    "doi": "10.3390/su14074311",
+    "url": "https://doi.org/10.3390/su14074311",
+    "pdfUrl": "https://www.mdpi.com/2071-1050/14/7/4311/pdf?version=1649662528",
+    "openAccess": true,
+    "topics": [
+      "Groundwater & Water Quality"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "14",
+    "issue": "7",
+    "pages": "4311",
+    "source": "openalex",
+    "citations": 2
   },
   {
     "id": "2022-integrated-modeling-of-agronomic-and-water-59",
@@ -2011,7 +2342,7 @@
     "type": "journal",
     "doi": "10.3390/w14071086",
     "url": "https://doi.org/10.3390/w14071086",
-    "pdfUrl": "",
+    "pdfUrl": "https://doi.org/10.3390/w14071086",
     "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
@@ -2020,10 +2351,40 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "14",
+    "issue": "7",
+    "pages": "1086",
+    "source": "orcid",
+    "citations": 17
+  },
+  {
+    "id": "2022-intensity-duration-frequency-curves-at-ungau-031229",
+    "title": "Intensity-Duration-Frequency Curves at Ungauged Sites in a Changing Climate for Sustainable Stormwater Networks",
+    "authors": [
+      "Παναγιώτα Γαλιατσάτου",
+      "Christos Iliadis"
+    ],
+    "memberSlugs": [
+      "christos-iliadis"
+    ],
+    "year": 2022,
+    "venue": "Sustainability",
+    "type": "journal",
+    "doi": "10.3390/su14031229",
+    "url": "https://doi.org/10.3390/su14031229",
+    "pdfUrl": "https://www.mdpi.com/2071-1050/14/3/1229/pdf?version=1642776806",
+    "openAccess": true,
+    "topics": [
+      "Floods & Extremes",
+      "Climate Change"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "14",
+    "issue": "3",
+    "pages": "1229",
+    "source": "openalex",
+    "citations": 23
   },
   {
     "id": "2022-neurobiological-theories-of-consciousness-60",
@@ -2073,7 +2434,7 @@
     "type": "journal",
     "doi": "10.3390/w13091264",
     "url": "https://doi.org/10.3390/w13091264",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2073-4441/13/9/1264/pdf?version=1620285715",
     "openAccess": true,
     "topics": [
       "Floods & Extremes",
@@ -2085,7 +2446,7 @@
     "issue": "9",
     "pages": "1264",
     "source": "orcid",
-    "citations": 24
+    "citations": 40
   },
   {
     "id": "2021-an-integrated-modeling-system-for-the-eval-62",
@@ -2107,7 +2468,7 @@
     "type": "journal",
     "doi": "10.3390/w13030268",
     "url": "https://doi.org/10.3390/w13030268",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2073-4441/13/3/268/pdf?version=1612183854",
     "openAccess": true,
     "topics": [
       "Integrated Water Management",
@@ -2115,10 +2476,11 @@
     ],
     "projectIds": [],
     "featured": true,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "13",
+    "issue": "3",
+    "pages": "268",
+    "source": "orcid",
+    "citations": 38
   },
   {
     "id": "2021-corrigendum-i-water-supply-i-21-6-2748-275-63",
@@ -2136,7 +2498,7 @@
     "type": "journal",
     "doi": "10.2166/ws.2021.382",
     "url": "https://doi.org/10.2166/ws.2021.382",
-    "pdfUrl": "",
+    "pdfUrl": "https://iwaponline.com/ws/article-pdf/21/8/4658/970597/ws021084658.pdf",
     "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
@@ -2164,12 +2526,12 @@
       "nikitas-mylopoulos"
     ],
     "year": 2021,
-    "venue": "",
+    "venue": "EGU General Assembly Conference Abstracts",
     "type": "report",
     "doi": "10.5194/egusphere-egu21-13137",
     "url": "https://doi.org/10.5194/egusphere-egu21-13137",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://doi.org/10.5194/egusphere-egu21-13137",
+    "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
       "Integrated Water Management",
@@ -2180,7 +2542,8 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "source": "orcid"
+    "source": "orcid",
+    "citations": 2
   },
   {
     "id": "2021-hydrological-and-hydro-meteorological-extr-65",
@@ -2198,7 +2561,7 @@
     "type": "journal",
     "doi": "10.3390/w13030377",
     "url": "https://doi.org/10.3390/w13030377",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2073-4441/13/3/377/pdf?version=1612492662",
     "openAccess": true,
     "topics": [
       "Hydrological Modelling"
@@ -2209,13 +2572,15 @@
     "issue": "3",
     "pages": "377",
     "source": "orcid",
-    "citations": 14
+    "citations": 22
   },
   {
     "id": "2021-impacts-of-irrigation-and-nitrate-fertiliz-66",
     "title": "Impacts of irrigation and nitrate fertilization scenarios on groundwater resources quantity and quality of Almyros Basin, Greece",
     "authors": [
-      "Aikaterini Lyra"
+      "Aikaterini Lyra",
+      "Athanasios G. Loukas",
+      "Pantelis Sidiropoulos"
     ],
     "memberSlugs": [
       "aikaterini-lyra"
@@ -2225,7 +2590,7 @@
     "type": "journal",
     "doi": "10.2166/ws.2021.097",
     "url": "https://doi.org/10.2166/ws.2021.097",
-    "pdfUrl": "",
+    "pdfUrl": "http://iwaponline.com/ws/article-pdf/21/6/2748/932610/ws021062748.pdf",
     "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
@@ -2233,26 +2598,35 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "21",
+    "issue": "6",
+    "pages": "2748-2759",
+    "source": "orcid",
+    "citations": 13
   },
   {
     "id": "2021-quantitative-classification-of-desertifica-67",
     "title": "Quantitative classification of desertification severity for degraded aquifer based on remotely sensed drought assessment",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Pantelis Sidiropoulos",
+      "Nicolas R. Dalezios",
+      "Athanasios G. Loukas",
+      "Nikitas Mylopoulos",
+      "Marios G. Spiliotopoulos",
+      "Ioannis N. Faraslis",
+      "Nikos Alpanakis",
+      "Stavros Sakellariou"
     ],
     "memberSlugs": [
-      "marios-spiliotopoulos"
+      "marios-spiliotopoulos",
+      "nikitas-mylopoulos"
     ],
     "year": 2021,
     "venue": "Hydrology",
     "type": "journal",
     "doi": "10.3390/hydrology8010047",
     "url": "https://doi.org/10.3390/hydrology8010047",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2306-5338/8/1/47/pdf?version=1616567873",
     "openAccess": true,
     "topics": [
       "Drought & Water Scarcity",
@@ -2260,16 +2634,25 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "8",
+    "issue": "1",
+    "pages": "47",
+    "source": "orcid",
+    "citations": 44
   },
   {
     "id": "2021-risk-management-framework-of-environmental-68",
     "title": "Risk management framework of environmental hazards and extremes in Mediterranean ecosystems",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Panagiotis T. Nastos",
+      "Nicolas R. Dalezios",
+      "Ioannis N. Faraslis",
+      "Kostas Mitrakopoulos",
+      "Anna Blanta",
+      "Marios G. Spiliotopoulos",
+      "Stavros Sakellariou",
+      "Pantelis Sidiropoulos",
+      "Ana Maria Tarquis"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -2279,7 +2662,7 @@
     "type": "journal",
     "doi": "10.5194/nhess-21-1935-2021",
     "url": "https://doi.org/10.5194/nhess-21-1935-2021",
-    "pdfUrl": "",
+    "pdfUrl": "https://nhess.copernicus.org/articles/21/1935/2021/nhess-21-1935-2021.pdf",
     "openAccess": true,
     "topics": [
       "Floods & Extremes",
@@ -2287,10 +2670,11 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "21",
+    "issue": "6",
+    "pages": "1935-1954",
+    "source": "orcid",
+    "citations": 50
   },
   {
     "id": "2021-stochastic-nitrate-simulation-under-hydrau-69",
@@ -2322,24 +2706,32 @@
     "volume": "28",
     "issue": "46",
     "pages": "65700-65715",
-    "source": "crossref"
+    "source": "crossref",
+    "citations": 11
   },
   {
     "id": "2021-the-use-of-pilot-points-method-on-groundwa-70",
     "title": "The use of pilot points method on groundwater modelling for a degraded aquifer with limited field data: the case of Lake Karla aquifer",
     "authors": [
-      "Aikaterini Lyra"
+      "Georgios A. Tziatzios",
+      "Pantelis Sidiropoulos",
+      "Lampros Vasiliades",
+      "Aikaterini Lyra",
+      "Nikitas Mylopoulos",
+      "Athanasios G. Loukas"
     ],
     "memberSlugs": [
       "aikaterini-lyra",
-      "george-tziatzios"
+      "george-tziatzios",
+      "lampros-vasiliades",
+      "nikitas-mylopoulos"
     ],
     "year": 2021,
     "venue": "Water Supply",
     "type": "journal",
     "doi": "10.2166/ws.2021.133",
     "url": "https://doi.org/10.2166/ws.2021.133",
-    "pdfUrl": "",
+    "pdfUrl": "https://iwaponline.com/ws/article-pdf/21/6/2633/932468/ws021062633.pdf",
     "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
@@ -2348,10 +2740,11 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "21",
+    "issue": "6",
+    "pages": "2633-2645",
+    "source": "orcid",
+    "citations": 11
   },
   {
     "id": "2020-a-methodological-framework-for-an-easy-and-71",
@@ -2412,6 +2805,36 @@
     "source": "crossref"
   },
   {
+    "id": "2020-observation-methods-and-model-approaches-for-742115",
+    "title": "Observation Methods and Model Approaches for Estimating Regional Crop Evapotranspiration and Yield in Agro-Landscapes: A Literature Review",
+    "authors": [
+      "Leonidas Toulios",
+      "Marios G. Spiliotopoulos",
+      "Giorgos Papadavid",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "marios-spiliotopoulos"
+    ],
+    "year": 2020,
+    "venue": "Innovations in landscape research",
+    "type": "book",
+    "doi": "10.1007/978-3-030-37421-1_5",
+    "url": "https://doi.org/10.1007/978-3-030-37421-1_5",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "79-100",
+    "source": "openalex",
+    "citations": 4
+  },
+  {
     "id": "2020-pump-and-treat-optimization-schemes-for-ni-73",
     "title": "Pump and treat optimization schemes for nitrate removal from a rural basin aquifer",
     "authors": [
@@ -2429,8 +2852,8 @@
     "type": "journal",
     "doi": "10.5194/egusphere-egu2020-3081",
     "url": "https://doi.org/10.5194/egusphere-egu2020-3081",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://doi.org/10.5194/egusphere-egu2020-3081",
+    "openAccess": true,
     "topics": [
       "Groundwater & Water Quality"
     ],
@@ -2439,7 +2862,8 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "source": "crossref"
+    "source": "crossref",
+    "citations": 1
   },
   {
     "id": "2020-risk-management-framework-of-environmental-74",
@@ -2499,6 +2923,39 @@
     "source": "crossref"
   },
   {
+    "id": "2019-climate-change-effects-on-agriculture-in-sou",
+    "title": "Climate change effects on agriculture in southeast Mediterranean: the case of Karla Watershed in Central Greece",
+    "authors": [
+      "Angelos Alamanos",
+      "Athanasios G. Loukas",
+      "Nikitas Mylopulos",
+      "Stefanos Xenarios",
+      "Lampros Vasiliades",
+      "Dionysis Latinopoulos"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2019,
+    "venue": "EGUGA",
+    "type": "conference",
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2019EGUGA..21.6544A/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Groundwater & Water Quality",
+      "Climate Change"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "6544",
+    "source": "openalex",
+    "citations": 2
+  },
+  {
     "id": "2019-combining-hydro-economic-and-water-quality-76",
     "title": "Combining hydro-economic and water quality modeling for optimal management of a degraded watershed",
     "authors": [
@@ -2526,10 +2983,11 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "21",
+    "issue": "6",
+    "pages": "1118-1129",
+    "source": "orcid",
+    "citations": 23
   },
   {
     "id": "2019-groundwater-nitrate-contamination-integrat-77",
@@ -2551,7 +3009,7 @@
     "type": "journal",
     "doi": "10.3390/w11061201",
     "url": "https://doi.org/10.3390/w11061201",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2073-4441/11/6/1201/pdf?version=1561515907",
     "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
@@ -2562,16 +3020,18 @@
       "hydromentor"
     ],
     "featured": true,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "11",
+    "issue": "6",
+    "pages": "1201",
+    "source": "orcid",
+    "citations": 44
   },
   {
     "id": "2019-hybrid-methodology-for-the-estimation-of-c-78",
     "title": "Hybrid methodology for the estimation of crop coefficients based on satellite imagery and ground-based measurements",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Marios G. Spiliotopoulos",
+      "Athanasios G. Loukas"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -2581,23 +3041,29 @@
     "type": "journal",
     "doi": "10.3390/w11071364",
     "url": "https://doi.org/10.3390/w11071364",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2073-4441/11/7/1364/pdf?version=1562661262",
     "openAccess": true,
     "topics": [
       "GIS & Remote Sensing"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "11",
+    "issue": "7",
+    "pages": "1364",
+    "source": "orcid",
+    "citations": 13
   },
   {
     "id": "2019-satellite-methodologies-for-rationalising--79",
     "title": "Satellite methodologies for rationalising crop water requirements in vulnerable agroecosystems",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Nicholas Dercas",
+      "Ioannis N. Faraslis",
+      "Marios G. Spiliotopoulos",
+      "Athanasios G. Loukas",
+      "Nicolas R. Dalezios",
+      "Anna Blanta"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -2615,10 +3081,11 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "5",
+    "issue": "1",
+    "pages": "37",
+    "source": "orcid",
+    "citations": 1
   },
   {
     "id": "2018-an-integrated-multicriteria-analysis-tool--80",
@@ -2653,7 +3120,14 @@
     "id": "2018-an-operational-method-for-flood-directive--81",
     "title": "An Operational Method for Flood Directive Implementation in Ungauged Urban Areas",
     "authors": [
-      "Lampros Vasiliades"
+      "George Papaioannou",
+      "Andreas Efstratiadis",
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas",
+      "Simon Michael Papalexiou",
+      "Antonios Koukouvinos",
+      "Ioannis Tsoukalas",
+      "Panagiotis Kossieris"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -2663,23 +3137,55 @@
     "type": "journal",
     "doi": "10.3390/hydrology5020024",
     "url": "https://doi.org/10.3390/hydrology5020024",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2306-5338/5/2/24/pdf?version=1525349358",
     "openAccess": true,
     "topics": [
       "Floods & Extremes"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "5",
+    "issue": "2",
+    "pages": "24",
+    "source": "orcid",
+    "citations": 208
+  },
+  {
+    "id": "2018-analysis-of-streamflow-droughts-using-fixed--p13336",
+    "title": "Analysis of streamflow droughts using fixed and variable thresholds",
+    "authors": [
+      "Georgios Sarailidis",
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2018,
+    "venue": "Hydrological Processes",
+    "type": "journal",
+    "doi": "10.1002/hyp.13336",
+    "url": "https://doi.org/10.1002/hyp.13336",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "33",
+    "issue": "3",
+    "pages": "414-431",
+    "source": "openalex",
+    "citations": 58
   },
   {
     "id": "2018-bivariate-flood-frequency-analysis-using-c-82",
     "title": "Bivariate Flood Frequency Analysis Using Copulas",
     "authors": [
-      "Lampros Vasiliades"
+      "Nikoletta Stamatatou",
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -2689,44 +3195,77 @@
     "type": "journal",
     "doi": "10.3390/proceedings2110635",
     "url": "https://doi.org/10.3390/proceedings2110635",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2504-3900/2/11/635/pdf?version=1533288452",
+    "openAccess": true,
     "topics": [
       "Floods & Extremes"
     ],
     "projectIds": [],
     "featured": false,
+    "volume": "2",
+    "issue": "11",
+    "pages": "635",
+    "source": "orcid",
+    "citations": 22
+  },
+  {
+    "id": "2018-bivariate-hydrological-frequency-analysis-fo",
+    "title": "Bivariate hydrological frequency analysis for the design of hydraulic structures in small Mediterranean watersheds",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Nikoletta Stamatatou"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2018,
+    "venue": "EGUGA",
+    "type": "conference",
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2018EGUGA..2019062L/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "19062",
+    "source": "openalex",
+    "citations": 1
   },
   {
     "id": "2018-flood-risk-management-methodology-for-lake-83",
     "title": "Flood Risk Management Methodology for Lakes and Adjacent Areas: The Lake Pamvotida Paradigm",
     "authors": [
+      "George Papaioannou",
+      "Athanasios G. Loukas",
       "Lampros Vasiliades"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
     ],
     "year": 2018,
-    "venue": "",
+    "venue": "International Electronic Conference on Water Sciences (ECWS)",
     "type": "conference",
     "doi": "10.3390/ecws-3-05825",
     "url": "https://doi.org/10.3390/ecws-3-05825",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2504-3900/7/1/21/pdf?version=1560303912",
+    "openAccess": true,
     "topics": [
       "Floods & Extremes",
       "Integrated Water Management"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "7",
+    "issue": "1",
+    "pages": "21",
+    "source": "orcid",
+    "citations": 7
   },
   {
     "id": "2018-modeling-flow-and-nitrate-transport-in-an--84",
@@ -2749,35 +3288,68 @@
     "type": "journal",
     "doi": "10.3390/proceedings2110667",
     "url": "https://doi.org/10.3390/proceedings2110667",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2504-3900/2/11/667/pdf?version=1533103436",
+    "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
       "Hydrological Modelling"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "2",
+    "issue": "11",
+    "pages": "667",
+    "source": "orcid",
+    "citations": 6
   },
   {
-    "id": "2018-the-effect-of-sample-size-on-bivariate-rai-85",
-    "title": "The Effect of Sample Size on Bivariate Rainfall Frequency Analysis of Extreme Precipitation",
+    "id": "2018-spatial-and-temporal-analysis-of-meteorologi",
+    "title": "Spatial and temporal analysis of meteorological droughts in Thessaly Water Department, Greece",
     "authors": [
-      "Lampros Vasiliades"
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Theodore Karampatakis"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
     ],
     "year": 2018,
-    "venue": "",
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2018EGUGA..2019080L/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity",
+      "GIS & Remote Sensing"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "19080",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2018-the-effect-of-sample-size-on-bivariate-rai-85",
+    "title": "The Effect of Sample Size on Bivariate Rainfall Frequency Analysis of Extreme Precipitation",
+    "authors": [
+      "Nikoletta Stamatatou",
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2018,
+    "venue": "International Electronic Conference on Water Sciences (ECWS)",
     "type": "conference",
     "doi": "10.3390/ecws-3-05815",
     "url": "https://doi.org/10.3390/ecws-3-05815",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.mdpi.com/2504-3900/7/1/19/pdf?version=1559735431",
+    "openAccess": true,
     "topics": [
       "Floods & Extremes"
     ],
@@ -2785,8 +3357,9 @@
     "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "19",
+    "source": "orcid",
+    "citations": 5
   },
   {
     "id": "2017-implementation-of-csda-framework-in-the-ma-87",
@@ -2819,7 +3392,10 @@
     "id": "2017-implementation-of-dpsir-framework-in-the-m-86",
     "title": "IMPLEMENTATION OF DPSIR FRAMEWORK IN THE MANAGEMENT OF THE ALMYROS BASIN, MAGNESIA PREFECTURE",
     "authors": [
-      "Aikaterini Lyra"
+      "Aikaterini Lyra",
+      "F. Pliakas",
+      "Stylianos G. Skias",
+      "Ioannis Gkiougkis"
     ],
     "memberSlugs": [
       "aikaterini-lyra"
@@ -2829,24 +3405,27 @@
     "type": "journal",
     "doi": "10.12681/bgsg.11789",
     "url": "https://doi.org/10.12681/bgsg.11789",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://ejournals.epublishing.ekt.gr/index.php/geosociety/article/download/11789/11825",
+    "openAccess": true,
     "topics": [
       "Groundwater & Water Quality",
       "Integrated Water Management"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "50",
+    "issue": "2",
+    "pages": "825-834",
+    "source": "orcid",
+    "citations": 4
   },
   {
     "id": "2017-mapping-evapotranspiration-coefficients-in-88",
     "title": "Mapping evapotranspiration coefficients in a temperate maritime climate using the metric model and landsat TM",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Marios G. Spiliotopoulos",
+      "Nicholas M. Holden",
+      "Athanasios G. Loukas"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -2856,7 +3435,7 @@
     "type": "journal",
     "doi": "10.3390/w9010023",
     "url": "https://doi.org/10.3390/w9010023",
-    "pdfUrl": "",
+    "pdfUrl": "https://www.mdpi.com/2073-4441/9/1/23/pdf?version=1483695425",
     "openAccess": true,
     "topics": [
       "Climate Change",
@@ -2864,16 +3443,378 @@
     ],
     "projectIds": [],
     "featured": false,
+    "volume": "9",
+    "issue": "1",
+    "pages": "23",
+    "source": "orcid",
+    "citations": 23
+  },
+  {
+    "id": "2017-pesfor-w-improving-the-design-and-environmen-e13828",
+    "title": "PESFOR-W: Improving the design and environmental effectiveness of woodlands for water Payments for Ecosystem Services",
+    "authors": [
+      "Gregory Valatin",
+      "Jens Abildtrup",
+      "Cristian Accastello",
+      "Abdel Rahman Al-Tawaha",
+      "Maria Beatrice Andreucci",
+      "Silvia Atanasova",
+      "Mersudin Avdibegović",
+      "Nikolina Bakšić",
+      "Kazimierz Banasik",
+      "José Barquín",
+      "Johan Barstad",
+      "Viera Baštáková",
+      "Dženan Bećirović",
+      "Santiago Beguería",
+      "Uldis Bethers",
+      "Mária Bihuňová",
+      "Bosko Blagojevic",
+      "Matthias Bösch",
+      "Thomas Bournaris",
+      "Yiying Cao",
+      "Cláudia Carvalho‐Santos",
+      "Alexander Chikalanov",
+      "Maria Antonieta da Cunha e Sá",
+      "Krzysztof Czyżyk",
+      "Hamed Daly-Hassen",
+      "Helen Davies",
+      "Antonio D. del Campo",
+      "R.S. de Groot",
+      "Rik De Vreese",
+      "Tomáš Dostál",
+      "Abdelmohssin El Mokaddem",
+      "Leena Finér",
+      "Rhys Evans",
+      "Julien Fiquepron",
+      "Magdalena Frac",
+      "Martyn Norman Futter",
+      "Serge Garcia",
+      "Paola Gatto",
+      "Davide Geneletti",
+      "Veronika Gežík",
+      "Carlo Giupponi",
+      "María González-Sanchis",
+      "Fernando Gordillo",
+      "Elena Górriz‐Mifsud",
+      "Yulia Grigorova",
+      "Katrin Heinsoo",
+      "Eduard Hochbichler",
+      "Lars Högbom",
+      "Mike Image",
+      "Jette Bredahl Jacobsen",
+      "Anže Japelj",
+      "Sreten Jelic",
+      "Jürgen Junk",
+      "Csaba Juhász",
+      "Ifigenia Kagalou",
+      "Mary Kelly‐Quinn",
+      "Anna Klamerus‐Iwan",
+      "Tatiana Kluvánková",
+      "Roland Koeck",
+      "Iskra Konovska",
+      "Silvija Ostoic",
+      "Janez Krč",
+      "Vasyl Lavnyy",
+      "Alessandro Leonardi",
+      "Zane Lībieté",
+      "D. Little",
+      "Antonio Lo Porto",
+      "Athanasios Loukas",
+      "Mariyana Lyubenova",
+      "Bruno Marić",
+      "Javier Martínez‐López",
+      "Inazio Martinez",
+      "Alexandru Maxim",
+      "Marek Metslaid",
+      "Alison Melvin",
+      "Costică Mihai",
+      "Ivan Mincev",
+      "Žymantas Morkvėnas",
+      "Radovan V. Nevenic",
+      "Tom Nisbet",
+      "D. ÓhUallacháin",
+      "Roland Olschewski",
+      "Johan Östberg",
+      "Karolina Oszust",
+      "Paola Ovando",
+      "Alessandro Paletto",
+      "Taras Parpan",
+      "Davide Matteo Pettenella",
+      "Špela Pezdevšek Malovrh",
+      "Špela Planinšek",
+      "Radka Podlipná",
+      "Stjepan Posavec",
+      "Kristina Potočki",
+      "Irina Prokofieva",
+      "Paula S. G. N. Quinteiro",
+      "László Radócz",
+      "Ratko Ristić",
+      "Nicolas Robert",
+      "Benedetto Rugani",
+      "Jelena Sabanovic"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2017,
+    "venue": "Research Ideas and Outcomes",
+    "type": "journal",
+    "doi": "10.3897/rio.3.e13828",
+    "url": "https://doi.org/10.3897/rio.3.e13828",
+    "pdfUrl": "https://doi.org/10.3897/rio.3.e13828",
+    "openAccess": true,
+    "topics": [
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "3",
+    "issue": "",
+    "pages": "e13828",
+    "source": "openalex",
+    "citations": 9
+  },
+  {
+    "id": "2017-probabilistic-flood-inundation-mapping-at-un-232017",
+    "title": "Probabilistic flood inundation mapping at ungauged streams due to roughness coefficient uncertainty in hydraulic modelling",
+    "authors": [
+      "George Papaioannou",
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas",
+      "Giuseppe Tito Aronica"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2017,
+    "venue": "Advances in geosciences",
+    "type": "journal",
+    "doi": "10.5194/adgeo-44-23-2017",
+    "url": "https://doi.org/10.5194/adgeo-44-23-2017",
+    "pdfUrl": "https://www.adv-geosci.net/44/23/2017/adgeo-44-23-2017.pdf",
+    "openAccess": true,
+    "topics": [
+      "Floods & Extremes",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "44",
+    "issue": "",
+    "pages": "23-34",
+    "source": "openalex",
+    "citations": 119
+  },
+  {
+    "id": "2016-a-hybrid-downscaling-approach-for-the-estima-160069",
+    "title": "A hybrid downscaling approach for the estimation of climate change effects on droughts using a geo-information tool. Case study: Thessaly, Central Greece",
+    "authors": [
+      "John Tzabiras",
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2016,
+    "venue": "Open Geosciences",
+    "type": "journal",
+    "doi": "10.1515/geo-2016-0069",
+    "url": "https://doi.org/10.1515/geo-2016-0069",
+    "pdfUrl": "https://doi.org/10.1515/geo-2016-0069",
+    "openAccess": true,
+    "topics": [
+      "Drought & Water Scarcity",
+      "Climate Change"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "8",
+    "issue": "1",
+    "pages": "728-746",
+    "source": "openalex",
+    "citations": 8
+  },
+  {
+    "id": "2016-evaluation-of-various-modelling-approaches-i",
+    "title": "Evaluation of various modelling approaches in flood routing simulation and flood area mapping",
+    "authors": [
+      "George Papaioannou",
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Giuseppe Tito Aronica"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2016,
+    "venue": "EGUGA",
+    "type": "conference",
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2016EGUGA..1816208P/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Floods & Extremes",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
     "volume": "",
     "issue": "",
     "pages": "",
-    "source": "orcid"
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2016-evaluation-of-water-resources-management-str-61536y",
+    "title": "Evaluation of Water Resources Management Strategies to Overturn Climate Change Impacts on Lake Karla Watershed",
+    "authors": [
+      "John Tzabiras",
+      "Lampros Vasiliades",
+      "Pantelis Sidiropoulos",
+      "Athanasios G. Loukas",
+      "Nikitas Mylopoulos"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades",
+      "nikitas-mylopoulos"
+    ],
+    "year": 2016,
+    "venue": "Water Resources Management",
+    "type": "journal",
+    "doi": "10.1007/s11269-016-1536-y",
+    "url": "https://doi.org/10.1007/s11269-016-1536-y",
+    "pdfUrl": "",
+    "openAccess": true,
+    "topics": [
+      "Groundwater & Water Quality",
+      "Climate Change",
+      "Integrated Water Management"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "30",
+    "issue": "15",
+    "pages": "5819-5844",
+    "source": "openalex",
+    "citations": 42
+  },
+  {
+    "id": "2016-flood-inundation-mapping-sensitivity-to-rive-623821",
+    "title": "Flood inundation mapping sensitivity to riverine spatial resolution and modelling approach",
+    "authors": [
+      "George Papaioannou",
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Giuseppe Tito Aronica"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2016,
+    "venue": "Natural Hazards",
+    "type": "journal",
+    "doi": "10.1007/s11069-016-2382-1",
+    "url": "https://doi.org/10.1007/s11069-016-2382-1",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Floods & Extremes",
+      "GIS & Remote Sensing",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "83",
+    "issue": "S1",
+    "pages": "117-132",
+    "source": "openalex",
+    "citations": 193
+  },
+  {
+    "id": "2016-flood-risk-assessment-at-the-regional-scale-",
+    "title": "Flood risk assessment at the regional scale: Computational challenges and the monster of uncertainty",
+    "authors": [
+      "Andreas Efstratiadis",
+      "Simon Michael Papalexiou",
+      "Yiannis Markonis",
+      "Antonis Koukouvinos",
+      "Lampros Vasiliades",
+      "George Papaioannou",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2016,
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2016EGUGA..1812218E/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Floods & Extremes"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2016-inter-comparison-of-statistical-downscaling--608033",
+    "title": "Inter-comparison of statistical downscaling methods for projection of extreme flow indices across Europe",
+    "authors": [
+      "Yeshewatesfa Hundecha",
+      "Maria Antonia Sunyer Pinya",
+      "Deborah Lawrence",
+      "Henrik Madsen",
+      "Patrick A. Willems",
+      "Gerd Bürger",
+      "Jūratė Kriaučiūnienė",
+      "Athanasios G. Loukas",
+      "Marta Martínková",
+      "Marzena Osuch",
+      "Lampros Vasiliades",
+      "Birgitte V. Christierson",
+      "Klaus Vormoor",
+      "İsmail Yücel"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2016,
+    "venue": "Journal of Hydrology",
+    "type": "journal",
+    "doi": "10.1016/j.jhydrol.2016.08.033",
+    "url": "https://doi.org/10.1016/j.jhydrol.2016.08.033",
+    "pdfUrl": "https://hdl.handle.net/11511/39636",
+    "openAccess": true,
+    "topics": [
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "541",
+    "issue": "",
+    "pages": "1273-1286",
+    "source": "openalex",
+    "citations": 61
   },
   {
     "id": "2016-numerical-investigation-of-wind-driven-cir-89",
     "title": "Numerical Investigation of Wind Driven Circulation and Horizontal Dispersion in the Surface Layer of a Re-flooded Shallow Lake",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Kyriakos I. Kopasakis",
+      "Chrysi Laspidou",
+      "Marios G. Spiliotopoulos",
+      "Dimitris Kofinas",
+      "Nikolaos K. Mellios"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -2890,19 +3831,120 @@
     ],
     "projectIds": [],
     "featured": false,
+    "volume": "3",
+    "issue": "3",
+    "pages": "693-710",
+    "source": "orcid",
+    "citations": 2
+  },
+  {
+    "id": "2016-sensitivity-analysis-of-the-threshold-level-",
+    "title": "Sensitivity analysis of the threshold level approach on streamflow drought evaluation",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "George Sarailidis"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2016,
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2016EGUGA..1814705L/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity"
+    ],
+    "projectIds": [],
+    "featured": false,
     "volume": "",
     "issue": "",
     "pages": "",
-    "source": "orcid"
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2015-a-generic-framework-for-the-identification-o",
+    "title": "A generic framework for the identification of hydrological droughts through the propagation of runoff generation mechanisms in semi-arid catchments",
+    "authors": [
+      "Ioannis Paraskeuas",
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2015,
+    "venue": "EGUGA",
+    "type": "conference",
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2015EGUGA..1714075P/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "14075",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2015-a-gis-based-watershed-information-system-for",
+    "title": "A GIS based watershed information system for water resources management and planning in semi-arid areas",
+    "authors": [
+      "John Tzabiras",
+      "Marios G. Spiliotopoulos",
+      "Kostantinos Kokkinos",
+      "Chrysostomos Fafoutis",
+      "Pantelis Sidiropoulos",
+      "Lampros Vasiliades",
+      "Γεώργιος Παπαϊωάννου",
+      "Athanasios G. Loukas",
+      "Nikitas Mylopoulos"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades",
+      "nikitas-mylopoulos",
+      "marios-spiliotopoulos"
+    ],
+    "year": 2015,
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2015EGUGA..1714150T/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity",
+      "GIS & Remote Sensing",
+      "Integrated Water Management"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "14150",
+    "source": "openalex",
+    "citations": 0
   },
   {
     "id": "2015-a-new-remote-sensing-procedure-for-the-est-90",
     "title": "A new remote sensing procedure for the estimation of crop water requirements",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Marios G. Spiliotopoulos",
+      "Athanasios G. Loukas",
+      "Nikitas Mylopoulos"
     ],
     "memberSlugs": [
-      "marios-spiliotopoulos"
+      "marios-spiliotopoulos",
+      "nikitas-mylopoulos"
     ],
     "year": 2015,
     "venue": "Proceedings of SPIE the International Society for Optical Engineering",
@@ -2916,10 +3958,43 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
+    "volume": "9535",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "95351C",
+    "source": "orcid",
+    "citations": 8
+  },
+  {
+    "id": "2015-climate-change-impacts-on-hydrometeorologica",
+    "title": "Climate change impacts on hydrometeorological variables using a bias correction method: The lake Karla watershed case",
+    "authors": [
+      "John Tzabiras",
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas",
+      "Nikitas Mylopoulos"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades",
+      "nikitas-mylopoulos"
+    ],
+    "year": 2015,
+    "venue": "Journal | MESA",
+    "type": "journal",
+    "doi": "",
+    "url": "http://nonlinearstudies.com/index.php/mesa/article/download/1243/794",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Groundwater & Water Quality",
+      "Climate Change"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "6",
+    "issue": "4",
+    "pages": "683-700",
+    "source": "openalex",
+    "citations": 6
   },
   {
     "id": "2015-consciousness-action-and-pathologies-of-ag-91",
@@ -2951,10 +4026,16 @@
     "id": "2015-development-of-a-district-information-syst-92",
     "title": "Development of a district information system for water management planning and strategic decision making",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Athanasios G. Loukas",
+      "John Tzabiras",
+      "Marios G. Spiliotopoulos",
+      "Konstantinos Kokkinos",
+      "Chrysostomos Fafoutis",
+      "Nikitas Mylopoulos"
     ],
     "memberSlugs": [
-      "marios-spiliotopoulos"
+      "marios-spiliotopoulos",
+      "nikitas-mylopoulos"
     ],
     "year": 2015,
     "venue": "Proceedings of SPIE the International Society for Optical Engineering",
@@ -2968,10 +4049,11 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
+    "volume": "9535",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "95351L",
+    "source": "orcid",
+    "citations": 2
   },
   {
     "id": "2015-estimation-of-crop-water-requirements-usin-93",
@@ -3001,10 +4083,52 @@
     ],
     "projectIds": [],
     "featured": false,
+    "volume": "9535",
+    "issue": "",
+    "pages": "95351B",
+    "source": "orcid",
+    "citations": 13
+  },
+  {
+    "id": "2015-hydromentor-an-integrated-water-resources-mo",
+    "title": "Hydromentor: An integrated water resources monitoring and management system at modified semi-arid watersheds",
+    "authors": [
+      "Lampros Vasiliades",
+      "Pantelis Sidiropoulos",
+      "John Tzabiras",
+      "Konstantinos Kokkinos",
+      "Marios G. Spiliotopoulos",
+      "Γεώργιος Παπαϊωάννου",
+      "Chrysostomos Fafoutis",
+      "Kalliopi Michailidou",
+      "George Tziatzios",
+      "Athanasios G. Loukas",
+      "Nikitas Mylopoulos"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades",
+      "nikitas-mylopoulos",
+      "marios-spiliotopoulos",
+      "george-tziatzios"
+    ],
+    "year": 2015,
+    "venue": "EGUGA",
+    "type": "conference",
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2015EGUGA..1714138V/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity",
+      "Integrated Water Management"
+    ],
+    "projectIds": [],
+    "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "14138",
+    "source": "openalex",
+    "citations": 2
   },
   {
     "id": "2014-a-collaborative-approach-to-enviromental-m-94",
@@ -3036,10 +4160,125 @@
     "source": "crossref"
   },
   {
+    "id": "2014-a-gis-based-district-information-system-for-",
+    "title": "A GIS based district information system for water resources management and planning",
+    "authors": [
+      "John Tzabiras",
+      "Marios G. Spiliotopoulos",
+      "Kostantinos Kokkinos",
+      "Chrysostomos Fafoutis",
+      "Pantelis Sidiropoulos",
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas",
+      "Nikitas Mylopoulos"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades",
+      "nikitas-mylopoulos",
+      "marios-spiliotopoulos"
+    ],
+    "year": 2014,
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2014EGUGA..1615446T/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "GIS & Remote Sensing",
+      "Integrated Water Management"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "15446",
+    "source": "openalex",
+    "citations": 2
+  },
+  {
+    "id": "2014-a-sensitivity-analysis-using-different-spati",
+    "title": "A sensitivity analysis using different spatial resolution terrain models and flood inundation models",
+    "authors": [
+      "George Papaioannou",
+      "Giuseppe Tito Aronica",
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2014,
+    "venue": "IRIS - University of Messina",
+    "type": "conference",
+    "doi": "",
+    "url": "http://hdl.handle.net/11570/3001181",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Floods & Extremes",
+      "GIS & Remote Sensing",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "16",
+    "issue": "",
+    "pages": "14009-1",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2014-effects-of-different-statistical-downscaling",
+    "title": "Effects of different statistical downscaling methods of precipitation on projected extreme flow indices across Europe",
+    "authors": [
+      "Yeshewatesfa Hundecha",
+      "Sunyer",
+      "Deborah Lawrence",
+      "Patrick A. Willems",
+      "Gerd Bürger",
+      "Jūratė Kriaučiūnienė",
+      "Athanasios G. Loukas",
+      "Marta Martínková",
+      "Marzena Osuch",
+      "Lampros Vasiliades",
+      "Klaus Vormoor",
+      "İsmail Yücel",
+      "Henrik Madsen"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2014,
+    "venue": "",
+    "type": "journal",
+    "doi": "",
+    "url": "https://lirias.kuleuven.be/handle/123456789/453321",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
     "id": "2014-identification-of-the-key-variables-that-c-95",
     "title": "Identification of the key variables that can be estimated using remote sensing data and needed for Water Footprint (WF) assessment",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Mireia Romaguera",
+      "Leonidas Toulios",
+      "Gheorghe Stăncălie",
+      "Argentina Nerţan",
+      "Marios G. Spiliotopoulos",
+      "Piotr Struzik",
+      "Eman J. Calleja",
+      "Giorgos Papadavid"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -3056,19 +4295,25 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
+    "volume": "9229",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "922912",
+    "source": "orcid",
+    "citations": 3
   },
   {
     "id": "2014-investigation-of-spatial-relationships-bet-96",
     "title": "Investigation of spatial relationships between crop coefficients and specific ground based vegetation indices for Karla watershed, Greece",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Marios G. Spiliotopoulos",
+      "Athanasios G. Loukas",
+      "Nikitas Mylopoulos",
+      "Leonidas Toulios",
+      "Gheorghe Stăncălie"
     ],
     "memberSlugs": [
-      "marios-spiliotopoulos"
+      "marios-spiliotopoulos",
+      "nikitas-mylopoulos"
     ],
     "year": 2014,
     "venue": "Proceedings of SPIE the International Society for Optical Engineering",
@@ -3083,16 +4328,81 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
+    "volume": "9229",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "92290J",
+    "source": "orcid",
+    "citations": 2
+  },
+  {
+    "id": "2014-multi-criteria-analysis-framework-for-potent-408176",
+    "title": "Multi-Criteria Analysis Framework for Potential Flood Prone Areas Mapping",
+    "authors": [
+      "George Papaioannou",
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2014,
+    "venue": "Water Resources Management",
+    "type": "journal",
+    "doi": "10.1007/s11269-014-0817-6",
+    "url": "https://doi.org/10.1007/s11269-014-0817-6",
+    "pdfUrl": "",
+    "openAccess": true,
+    "topics": [
+      "Floods & Extremes",
+      "Integrated Water Management"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "29",
+    "issue": "2",
+    "pages": "399-418",
+    "source": "openalex",
+    "citations": 360
+  },
+  {
+    "id": "2014-nonstationary-frequency-analysis-of-annual-m-407615",
+    "title": "Nonstationary Frequency Analysis of Annual Maximum Rainfall Using Climate Covariates",
+    "authors": [
+      "Lampros Vasiliades",
+      "Παναγιώτα Γαλιατσάτου",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2014,
+    "venue": "Water Resources Management",
+    "type": "journal",
+    "doi": "10.1007/s11269-014-0761-5",
+    "url": "https://doi.org/10.1007/s11269-014-0761-5",
+    "pdfUrl": "",
+    "openAccess": true,
+    "topics": [
+      "Floods & Extremes",
+      "Climate Change",
+      "Integrated Water Management"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "29",
+    "issue": "2",
+    "pages": "339-358",
+    "source": "openalex",
+    "citations": 114
   },
   {
     "id": "2014-potential-of-using-satellite-based-vegetat-97",
     "title": "Potential of using satellite based vegetation indices and biophysical variables for the assessment of the water footprint of crops",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Gheorghe Stăncălie",
+      "Argentina Nerţan",
+      "Leonidas Toulios",
+      "Marios G. Spiliotopoulos"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -3109,19 +4419,115 @@
     ],
     "projectIds": [],
     "featured": false,
+    "volume": "9229",
+    "issue": "",
+    "pages": "92290K",
+    "source": "orcid",
+    "citations": 5
+  },
+  {
+    "id": "2014-regionalization-procedures-for-hydrological-",
+    "title": "Regionalization procedures for hydrological drought assessment in Cevennes region, France",
+    "authors": [
+      "Hélène Dewaele",
+      "Lampros Vasiliades",
+      "Michel Estèves",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2014,
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2014EGUGA..1614165D/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity"
+    ],
+    "projectIds": [],
+    "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "14165",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2014-response-of-extreme-flood-characteristics-ba",
+    "title": "Response of extreme flood characteristics based on future climate change scenarios at Yermasoyia watershed, Cyprus",
+    "authors": [
+      "Lampros Vasiliades",
+      "Eleftherios Gkilimanakis",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2014,
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2014EGUGA..1614595V/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Floods & Extremes",
+      "Climate Change"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "14595",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2014-streamflow-simulation-methods-for-ungauged-a-412014",
+    "title": "Streamflow simulation methods for ungauged and poorly gauged watersheds",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2014,
+    "venue": "Natural hazards and earth system sciences",
+    "type": "journal",
+    "doi": "10.5194/nhess-14-1641-2014",
+    "url": "https://doi.org/10.5194/nhess-14-1641-2014",
+    "pdfUrl": "https://nhess.copernicus.org/articles/14/1641/2014/nhess-14-1641-2014.pdf",
+    "openAccess": true,
+    "topics": [
+      "Floods & Extremes",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "14",
+    "issue": "7",
+    "pages": "1641-1661",
+    "source": "openalex",
+    "citations": 81
   },
   {
     "id": "2013-a-spatial-downscaling-procedure-of-modis-d-98",
     "title": "A spatial downscaling procedure of MODIS derived actual evapotranspiration using Landsat images at central Greece",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Marios G. Spiliotopoulos",
+      "Nektaria Adaktylou",
+      "Athanasios G. Loukas",
+      "H. Michalopoulou",
+      "Nikitas Mylopoulos",
+      "Leonidas Toulios"
     ],
     "memberSlugs": [
-      "marios-spiliotopoulos"
+      "marios-spiliotopoulos",
+      "nikitas-mylopoulos"
     ],
     "year": 2013,
     "venue": "Proceedings of SPIE the International Society for Optical Engineering",
@@ -3135,16 +4541,113 @@
     ],
     "projectIds": [],
     "featured": false,
+    "volume": "8795",
+    "issue": "",
+    "pages": "879508",
+    "source": "orcid",
+    "citations": 18
+  },
+  {
+    "id": "2013-climate-variability-and-change-and-human-int",
+    "title": "Climate variability and change and human intervention effects on an over-exploited aquifer",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Katerina Zagoriti",
+      "Nikitas Mylopoulos",
+      "Pantelis Sidiropoulos",
+      "Lampros Vasiliades"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades",
+      "nikitas-mylopoulos"
+    ],
+    "year": 2013,
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2013EGUGA..1512075L/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Groundwater & Water Quality",
+      "Climate Change"
+    ],
+    "projectIds": [],
+    "featured": false,
     "volume": "",
     "issue": "",
     "pages": "",
-    "source": "orcid"
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2013-modelling-hydrological-extremes-under-non-st",
+    "title": "Modelling hydrological extremes under non-stationary conditions using climate covariates",
+    "authors": [
+      "Lampros Vasiliades",
+      "Παναγιώτα Γαλιατσάτου",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2013,
+    "venue": "EGUGA",
+    "type": "conference",
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2013EGUGA..1512034V/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Climate Change",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2013-sources-of-remote-sensing-data-used-for-esti",
+    "title": "Sources of remote sensing data used for estimating variables in environmental change studies in agriculture",
+    "authors": [
+      "Leonidas Toulios",
+      "Gheorghe Stăncălie",
+      "Piotr Struzik",
+      "Pavol Nejedlík",
+      "Marios G. Spiliotopoulos"
+    ],
+    "memberSlugs": [
+      "marios-spiliotopoulos"
+    ],
+    "year": 2013,
+    "venue": "",
+    "type": "journal",
+    "doi": "",
+    "url": "http://www.cbks.cz/SbornikSkalice2013/pdf/Toulios.pdf",
+    "pdfUrl": "http://www.cbks.cz/SbornikSkalice2013/pdf/Toulios.pdf",
+    "openAccess": true,
+    "topics": [
+      "GIS & Remote Sensing"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "source": "openalex",
+    "citations": 0
   },
   {
     "id": "2012-a-2d-cellular-automaton-biofilm-detachment-99",
     "title": "A 2D Cellular Automaton Biofilm Detachment Algorithm",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Chrysi Laspidou",
+      "Antonis Liakopoulos",
+      "Marios G. Spiliotopoulos"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -3163,8 +4666,69 @@
     "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "415-424",
+    "source": "orcid",
+    "citations": 6
+  },
+  {
+    "id": "2012-a-stochastic-bias-corrected-downscaling-meth",
+    "title": "A stochastic bias-corrected downscaling method for climate change impacts assessment on droughts",
+    "authors": [
+      "G. Lysitsa",
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2012,
+    "venue": "EGUGA",
+    "type": "conference",
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2012EGUGA..1413802L/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity",
+      "Climate Change",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "13802",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2012-contribution-to-the-study-of-regional-actual-172244",
+    "title": "Contribution to the Study of Regional Actual Evapotranspiration with the Use of Surface Energy Balance and Remote Sensing for Central Greece",
+    "authors": [
+      "Marios G. Spiliotopoulos",
+      "Athanasios G. Loukas",
+      "H. Michalopoulou"
+    ],
+    "memberSlugs": [
+      "marios-spiliotopoulos"
+    ],
+    "year": 2012,
+    "venue": "Springer atmospheric sciences",
+    "type": "book",
+    "doi": "10.1007/978-3-642-29172-2_44",
+    "url": "https://doi.org/10.1007/978-3-642-29172-2_44",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "GIS & Remote Sensing"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "309-315",
+    "source": "openalex",
+    "citations": 3
   },
   {
     "id": "2012-full-cost-recovery-in-the-urban-residentia-100",
@@ -3223,7 +4787,9 @@
     "id": "2011-a-water-balance-derived-drought-index-for--102",
     "title": "A Water Balance Derived Drought Index for Pinios River Basin, Greece",
     "authors": [
-      "Lampros Vasiliades"
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas",
+      "Nikos Liberis"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -3241,16 +4807,105 @@
     ],
     "projectIds": [],
     "featured": false,
+    "volume": "25",
+    "issue": "4",
+    "pages": "1087-1101",
+    "source": "orcid",
+    "citations": 171
+  },
+  {
+    "id": "2011-an-early-warning-drought-system-for-operatio",
+    "title": "An early warning drought system for operational drought management",
+    "authors": [
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2011,
+    "venue": "",
+    "type": "conference",
+    "doi": "",
+    "url": "http://meetingorganizer.copernicus.org/EGU2011/EGU2011-11922.pdf",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity",
+      "Integrated Water Management"
+    ],
+    "projectIds": [],
+    "featured": false,
     "volume": "",
     "issue": "",
     "pages": "",
-    "source": "orcid"
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2010-a-hybrid-spatiotemporal-drought-forecasting-",
+    "title": "A hybrid spatiotemporal drought forecasting model for operational use",
+    "authors": [
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2010,
+    "venue": "",
+    "type": "conference",
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2010pcms.confE..50V/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "50",
+    "source": "openalex",
+    "citations": 1
+  },
+  {
+    "id": "2010-climate-change-implications-on-maximum-month",
+    "title": "Climate change implications on maximum monthly stream flow in Cyprus using fuzzy regression models",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Marios G. Spiliotopoulos"
+    ],
+    "memberSlugs": [
+      "marios-spiliotopoulos"
+    ],
+    "year": 2010,
+    "venue": "",
+    "type": "conference",
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2010pcms.confE..31L/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Climate Change",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "31",
+    "source": "openalex",
+    "citations": 0
   },
   {
     "id": "2010-proteins-103",
     "title": "Proteins",
     "authors": [
-      "Georgios Tziatzios"
+      "Ioannis Sotirios Arvanitoyannis",
+      "Georgios A. Tziatzios"
     ],
     "memberSlugs": [
       "george-tziatzios"
@@ -3269,14 +4924,105 @@
     "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "367-447",
+    "source": "orcid",
+    "citations": 2
+  },
+  {
+    "id": "2010-spatiotemporal-drought-forecasting-using-non",
+    "title": "Spatiotemporal drought forecasting using nonlinear models",
+    "authors": [
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2010,
+    "venue": "EGUGA",
+    "type": "conference",
+    "doi": "",
+    "url": "http://meetingorganizer.copernicus.org/EGU2010/EGU2010-14321-2.pdf",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity",
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "14321",
+    "source": "openalex",
+    "citations": 4
+  },
+  {
+    "id": "2010-spatiotemporal-statistical-downscaling-metho",
+    "title": "Spatiotemporal statistical downscaling method with uncertainty for climate change impact assessment on droughts",
+    "authors": [
+      "John Tzabiras",
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2010,
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "",
+    "url": "https://meetingorganizer.copernicus.org/EGU2010/EGU2010-14100.pdf",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity",
+      "Climate Change"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "14100",
+    "source": "openalex",
+    "citations": 1
+  },
+  {
+    "id": "2009-comparison-of-ground-based-and-satellite-der",
+    "title": "Comparison of ground based and satellite derived regional actual evapotranspiration estimation for continental Greece",
+    "authors": [
+      "Marios G. Spiliotopoulos",
+      "Helena Michalopoulou",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "marios-spiliotopoulos"
+    ],
+    "year": 2009,
+    "venue": "EGUGA",
+    "type": "conference",
+    "doi": "",
+    "url": "https://meetingorganizer.copernicus.org/EGU2009/EGU2009-12585.pdf",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "GIS & Remote Sensing"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "12585",
+    "source": "openalex",
+    "citations": 1
   },
   {
     "id": "2009-evaluation-of-a-statistical-downscaling-pr-104",
     "title": "Evaluation of a statistical downscaling procedure for the estimation of climate change impacts on droughts",
     "authors": [
-      "Lampros Vasiliades"
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas",
+      "G. Patsonas"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -3286,7 +5032,7 @@
     "type": "journal",
     "doi": "10.5194/nhess-9-879-2009",
     "url": "https://doi.org/10.5194/nhess-9-879-2009",
-    "pdfUrl": "",
+    "pdfUrl": "https://nhess.copernicus.org/articles/9/879/2009/nhess-9-879-2009.pdf",
     "openAccess": true,
     "topics": [
       "Floods & Extremes",
@@ -3295,16 +5041,18 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "9",
+    "issue": "3",
+    "pages": "879-894",
+    "source": "orcid",
+    "citations": 98
   },
   {
     "id": "2009-hydrological-response-to-meteorological-dr-105",
     "title": "Hydrological response to meteorological drought using the Palmer drought indices in Thessaly, Greece",
     "authors": [
-      "Lampros Vasiliades"
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -3322,25 +5070,88 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "237",
+    "issue": "1-3",
+    "pages": "3-21",
+    "source": "orcid",
+    "citations": 117
   },
   {
-    "id": "2008-climate-change-effects-on-drought-severity-107",
-    "title": "Climate change effects on drought severity",
+    "id": "2009-integrated-openmi-modelling-and-management-o",
+    "title": "Integrated OpenMI modelling and management of Lake Karla aquifer under climate change",
     "authors": [
+      "Pantelis Sidiropoulos",
+      "Athanasios G. Loukas",
+      "Nikitas Mylopoulos",
+      "Lampros Vasiliades"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades",
+      "nikitas-mylopoulos"
+    ],
+    "year": 2009,
+    "venue": "EGUGA",
+    "type": "conference",
+    "doi": "",
+    "url": "http://meetingorganizer.copernicus.org/EGU2009/EGU2009-12817.pdf",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Groundwater & Water Quality",
+      "Climate Change",
+      "Integrated Water Management"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "12817",
+    "source": "openalex",
+    "citations": 2
+  },
+  {
+    "id": "2009-spatiotemporal-drought-monitoring-for-pinios",
+    "title": "Spatiotemporal drought monitoring for Pinios river basin, Greece",
+    "authors": [
+      "Athanasios G. Loukas",
       "Lampros Vasiliades"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
     ],
-    "year": 2008,
-    "venue": "Advances in Geosciences",
-    "type": "journal",
+    "year": 2009,
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
     "doi": "",
-    "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-47249090811&partnerID=MN8TOARS",
+    "url": "https://meetingorganizer.copernicus.org/EGU2009/EGU2009-13835.pdf",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "13835",
+    "source": "openalex",
+    "citations": 1
+  },
+  {
+    "id": "2009-uncertainty-in-climate-change-impacts-on-dro",
+    "title": "Uncertainty in climate change impacts on droughts using a statistical downscaling method",
+    "authors": [
+      "Lampros Vasiliades",
+      "Athanasios G. Loukas"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2009,
+    "venue": "EGU General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2009EGUGA..1112828V/abstract",
     "pdfUrl": "",
     "openAccess": false,
     "topics": [
@@ -3351,17 +5162,81 @@
     "featured": false,
     "volume": "",
     "issue": "",
+    "pages": "12828",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2008-climate-change-effects-on-drought-severity-107",
+    "title": "Climate change effects on drought severity",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "John Tzabiras"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2008,
+    "venue": "Advances in Geosciences",
+    "type": "journal",
+    "doi": "10.5194/adgeo-17-23-2008",
+    "url": "https://doi.org/10.5194/adgeo-17-23-2008",
+    "pdfUrl": "https://adgeo.copernicus.org/articles/17/23/2008/adgeo-17-23-2008.pdf",
+    "openAccess": true,
+    "topics": [
+      "Drought & Water Scarcity",
+      "Climate Change"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "17",
+    "issue": "",
+    "pages": "23-29",
+    "source": "orcid",
+    "citations": 160
+  },
+  {
+    "id": "2008-the-migration-of-the-uthbal-hydrologic-model",
+    "title": "The Migration of the UTHBAL Hydrologic Model into OpenMI",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Konstantinos Kokkinos",
+      "Lampros Vasiliades",
+      "Alexandros Liakopoulos"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2008,
+    "venue": "ScholarsArchive  (Brigham Young University)",
+    "type": "journal",
+    "doi": "",
+    "url": "https://scholarsarchive.byu.edu/iemssconference/2008/all/234",
+    "pdfUrl": "https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=2891&context=iemssconference",
+    "openAccess": true,
+    "topics": [
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
     "pages": "",
-    "source": "orcid"
+    "source": "openalex",
+    "citations": 5
   },
   {
     "id": "2007-a-modeling-system-for-the-evaluation-of-wa-108",
     "title": "A modeling system for the evaluation of water resources management strategies in thessaly, greece",
     "authors": [
+      "Athanasios G. Loukas",
+      "Nikitas Mylopoulos",
       "Lampros Vasiliades"
     ],
     "memberSlugs": [
-      "lampros-vasiliades"
+      "lampros-vasiliades",
+      "nikitas-mylopoulos"
     ],
     "year": 2007,
     "venue": "Water Resources Management",
@@ -3376,10 +5251,11 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "21",
+    "issue": "10",
+    "pages": "1673-1702",
+    "source": "orcid",
+    "citations": 231
   },
   {
     "id": "2007-groundwater-modeling-and-management-in-a-c-109",
@@ -3416,7 +5292,9 @@
     "id": "2006-evaluation-of-atmospheric-instability-indi-110",
     "title": "Evaluation of atmospheric instability indices in Greece",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Alexi M. Marinaki",
+      "Marios G. Spiliotopoulos",
+      "H. Michalopoulou"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -3426,17 +5304,18 @@
     "type": "journal",
     "doi": "10.5194/adgeo-7-131-2006",
     "url": "https://doi.org/10.5194/adgeo-7-131-2006",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://adgeo.copernicus.org/articles/7/131/2006/adgeo-7-131-2006.pdf",
+    "openAccess": true,
     "topics": [
       "Hydrological Modelling"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
+    "volume": "7",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "131-135",
+    "source": "orcid",
+    "citations": 41
   },
   {
     "id": "2006-goal-oriented-requirements-engineering-par-111",
@@ -3468,7 +5347,10 @@
     "id": "2005-basin-wide-actual-evapotranspiration-estim-112",
     "title": "Basin-wide actual evapotranspiration estimation using NOAA/AVHRR satellite data",
     "authors": [
-      "Lampros Vasiliades"
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Christos Domenikiotis",
+      "Nicolas R. Dalezios"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -3479,16 +5361,17 @@
     "doi": "10.1016/j.pce.2004.08.023",
     "url": "https://doi.org/10.1016/j.pce.2004.08.023",
     "pdfUrl": "",
-    "openAccess": false,
+    "openAccess": true,
     "topics": [
       "GIS & Remote Sensing"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "30",
+    "issue": "1-3",
+    "pages": "69-79",
+    "source": "orcid",
+    "citations": 64
   },
   {
     "id": "2005-goal-oriented-requirements-engineering-113",
@@ -3520,7 +5403,10 @@
     "id": "2005-remotely-sensed-estimation-of-annual-cotto-114",
     "title": "Remotely sensed estimation of annual cotton production under different environmental conditions in Central Greece",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Christos Domenikiotis",
+      "Marios G. Spiliotopoulos",
+      "Emmanouel Tsiros",
+      "Nicolas Dalezios"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -3531,22 +5417,25 @@
     "doi": "10.1016/j.pce.2004.08.019",
     "url": "https://doi.org/10.1016/j.pce.2004.08.019",
     "pdfUrl": "",
-    "openAccess": false,
+    "openAccess": true,
     "topics": [
       "Hydrological Modelling"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "30",
+    "issue": "1-3",
+    "pages": "45-52",
+    "source": "orcid",
+    "citations": 16
   },
   {
     "id": "2004-climate-change-implications-on-flood-respo-115",
     "title": "Climate change implications on flood response of a mountainous watershed",
     "authors": [
-      "Lampros Vasiliades"
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Nicolas R. Dalezios"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -3564,16 +5453,20 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "4",
+    "issue": "4-5",
+    "pages": "331-347",
+    "source": "orcid",
+    "citations": 23
   },
   {
     "id": "2004-early-cotton-production-assessment-in-gree-116",
     "title": "Early cotton production assessment in Greece based on a combination of the drought Vegetation Condition Index (VCI) and the Bhalme and Mooley Drought Index (BMDI)",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Christos Domenikiotis",
+      "Marios G. Spiliotopoulos",
+      "Emmanouel Tsiros",
+      "Nicolas Dalezios"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -3591,16 +5484,20 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "25",
+    "issue": "23",
+    "pages": "5373-5388",
+    "source": "orcid",
+    "citations": 28
   },
   {
     "id": "2004-early-cotton-yield-assessment-by-the-use-o-117",
     "title": "Early cotton yield assessment by the use of the NOAA/AVHRR derived Vegetation Condition Index (VCI) in Greece",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Christos Domenikiotis",
+      "Marios G. Spiliotopoulos",
+      "Emmanouel Tsiros",
+      "Nicolas R. Dalezios"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -3617,15 +5514,48 @@
     ],
     "projectIds": [],
     "featured": false,
+    "volume": "25",
+    "issue": "14",
+    "pages": "2807-2819",
+    "source": "orcid",
+    "citations": 87
+  },
+  {
+    "id": "2004-estimation-of-atmospheric-static-stability-w",
+    "title": "ESTIMATION OF ATMOSPHERIC STATIC STABILITY WITH THE USE OF SATELLITE REMOTE SENSING",
+    "authors": [
+      "Nektarios Chrysoulakis",
+      "Marios G. Spiliotopoulos",
+      "Haralambos Feidas",
+      "Christos Domenikiotis",
+      "Nicolas R. Dalezios"
+    ],
+    "memberSlugs": [
+      "marios-spiliotopoulos"
+    ],
+    "year": 2004,
+    "venue": "",
+    "type": "journal",
+    "doi": "",
+    "url": "http://www.iacm.forth.gr/_docs/pubs/4/Chrysoulakis_etal_2004f.pdf",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "GIS & Remote Sensing"
+    ],
+    "projectIds": [],
+    "featured": false,
     "volume": "",
     "issue": "",
     "pages": "",
-    "source": "orcid"
+    "source": "openalex",
+    "citations": 3
   },
   {
     "id": "2004-probabilistic-analysis-of-drought-spatiote-118",
     "title": "Probabilistic analysis of drought spatiotemporal characteristics in Thessaly region, Greece",
     "authors": [
+      "Athanasios G. Loukas",
       "Lampros Vasiliades"
     ],
     "memberSlugs": [
@@ -3636,7 +5566,7 @@
     "type": "journal",
     "doi": "10.5194/nhess-4-719-2004",
     "url": "https://doi.org/10.5194/nhess-4-719-2004",
-    "pdfUrl": "",
+    "pdfUrl": "https://nhess.copernicus.org/articles/4/719/2004/nhess-4-719-2004.pdf",
     "openAccess": true,
     "topics": [
       "Floods & Extremes",
@@ -3644,16 +5574,20 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "4",
+    "issue": "5/6",
+    "pages": "719-731",
+    "source": "orcid",
+    "citations": 226
   },
   {
     "id": "2004-remotely-sensed-innovative-approach-for-th-119",
     "title": "Remotely-Sensed innovative approach for the cumulative meteorological effects on cotton production",
     "authors": [
-      "Marios-Efstathios Spiliotopoulos"
+      "Christos Domenikiotis",
+      "Marios G. Spiliotopoulos",
+      "Emmanouel Tsiros",
+      "Nicolaos R. Dalezios"
     ],
     "memberSlugs": [
       "marios-spiliotopoulos"
@@ -3670,16 +5604,20 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
+    "volume": "5232",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "151-161",
+    "source": "orcid",
+    "citations": 3
   },
   {
     "id": "2004-water-balance-of-forested-mountainous-wate-120",
     "title": "Water Balance of Forested Mountainous Watersheds using Satellite Derived Actual Evapotranspiration",
     "authors": [
-      "Lampros Vasiliades"
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Christos Domenikiotis",
+      "Nicolas R. Dalezios"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -3696,16 +5634,137 @@
     ],
     "projectIds": [],
     "featured": false,
+    "volume": "5232",
+    "issue": "",
+    "pages": "456-466",
+    "source": "orcid",
+    "citations": 3
+  },
+  {
+    "id": "2003-basin-wide-actual-evapotranspiration-estimat",
+    "title": "Basin-wide actual evapotranspiration estimation using NOAA/AVHRR satellite data",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Christos Domenikiotis",
+      "Lampros Vasiliades",
+      "Nicolas R. Dalezios"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2003,
+    "venue": "EAEJA",
+    "type": "conference",
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2003EAEJA.....9641L/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "GIS & Remote Sensing"
+    ],
+    "projectIds": [],
+    "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "9641",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2003-cotton-production-estimation-based-on-the-co",
+    "title": "Cotton production estimation based on the combination of NOAA/AVHRR data and Bhalme and Mooley Drought index methodology in Thessaly Greece",
+    "authors": [
+      "Christos Domenikiotis",
+      "Marios G. Spiliotopoulos",
+      "Emmanouel Tsiros",
+      "Nicolas R. Dalezios"
+    ],
+    "memberSlugs": [
+      "marios-spiliotopoulos"
+    ],
+    "year": 2003,
+    "venue": "EAEJA",
+    "type": "conference",
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2003EAEJA....10653D/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Drought & Water Scarcity"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "10653",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2003-hydrologic-modeling-procedures-for-watershed",
+    "title": "Hydrologic modeling procedures for watersheds with limited and without streamflow data",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Nicolas Dalezios"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2003,
+    "venue": "EAEJA",
+    "type": "conference",
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2003EAEJA.....7183L/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "7183",
+    "source": "openalex",
+    "citations": 0
+  },
+  {
+    "id": "2003-towards-monitoring-of-regional-atmospheric-i",
+    "title": "TOWARDS MONITORING OF REGIONAL ATMOSPHERIC INSTABILITY THROUGH MODIS/AQUA IMAGES",
+    "authors": [
+      "Nektarios Chrysoulakis",
+      "Marios G. Spiliotopoulos",
+      "Christos Domenikiotis"
+    ],
+    "memberSlugs": [
+      "marios-spiliotopoulos"
+    ],
+    "year": 2003,
+    "venue": "",
+    "type": "journal",
+    "doi": "",
+    "url": "http://www.iacm.forth.gr/papers/MODIS_GIS2003.pdf",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "GIS & Remote Sensing"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "",
+    "issue": "",
+    "pages": "0",
+    "source": "openalex",
+    "citations": 17
   },
   {
     "id": "2002-climatic-impacts-on-the-runoff-generation--123",
     "title": "Climatic impacts on the runoff generation processes in British Columbia, Canada",
     "authors": [
-      "Lampros Vasiliades"
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Nicolas R. Dalezios"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -3715,23 +5774,56 @@
     "type": "journal",
     "doi": "10.5194/hess-6-211-2002",
     "url": "https://doi.org/10.5194/hess-6-211-2002",
-    "pdfUrl": "",
+    "pdfUrl": "https://hess.copernicus.org/articles/6/211/2002/hess-6-211-2002.pdf",
     "openAccess": true,
     "topics": [
       "Hydrological Modelling"
     ],
     "projectIds": [],
     "featured": false,
+    "volume": "6",
+    "issue": "2",
+    "pages": "211-228",
+    "source": "orcid",
+    "citations": 59
+  },
+  {
+    "id": "2002-flood-response-modification-of-a-mountainous",
+    "title": "Flood Response Modification of A Mountainous Watershed Due To Climate and Vegetation Changes",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Nicolas Dalezios"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2002,
+    "venue": "EGSGA",
+    "type": "conference",
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2002EGSGA..27.1453L/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Floods & Extremes",
+      "Climate Change"
+    ],
+    "projectIds": [],
+    "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "1453",
+    "source": "openalex",
+    "citations": 0
   },
   {
     "id": "2002-hydroclimatic-variability-of-regional-drou-124",
     "title": "Hydroclimatic variability of regional droughts in Greece using the palmer moisture anomaly index",
     "authors": [
-      "Lampros Vasiliades"
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Nicolas R. Dalezios"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -3739,8 +5831,8 @@
     "year": 2002,
     "venue": "Nordic Hydrology",
     "type": "journal",
-    "doi": "",
-    "url": "",
+    "doi": "10.2166/nh.2002.0017",
+    "url": "https://doi.org/10.2166/nh.2002.0017",
     "pdfUrl": "",
     "openAccess": true,
     "topics": [
@@ -3748,16 +5840,19 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "33",
+    "issue": "5",
+    "pages": "425-442",
+    "source": "orcid",
+    "citations": 27
   },
   {
     "id": "2002-potential-climate-change-impacts-on-flood--125",
     "title": "Potential climate change impacts on flood producing mechanisms in southern British Columbia, Canada using the CGCMA1 simulation results",
     "authors": [
-      "Lampros Vasiliades"
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Nicolas R. Dalezios"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -3776,16 +5871,49 @@
     ],
     "projectIds": [],
     "featured": false,
+    "volume": "259",
+    "issue": "1-4",
+    "pages": "163-188",
+    "source": "orcid",
+    "citations": 139
+  },
+  {
+    "id": "2002-runoff-estimation-for-ungauged-watersheds-us",
+    "title": "Runoff Estimation For Ungauged Watersheds Using A Conceptual Model and Neural Networks",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Nicolas Dalezios"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2002,
+    "venue": "EGS General Assembly Conference Abstracts",
+    "type": "conference",
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2002EGSGA..27.1449L/abstract",
+    "pdfUrl": "",
+    "openAccess": false,
+    "topics": [
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
     "volume": "",
     "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "pages": "1449",
+    "source": "openalex",
+    "citations": 1
   },
   {
     "id": "2001-rainfall-frequency-mapping-for-greece-126",
     "title": "Rainfall-frequency mapping for Greece",
     "authors": [
-      "Lampros Vasiliades"
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Nicolas Dalezios",
+      "Christos Domenikiotis"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -3802,16 +5930,48 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "26",
+    "issue": "9",
+    "pages": "669-674",
+    "source": "orcid",
+    "citations": 29
+  },
+  {
+    "id": "2000-corrigendum-to-food-producing-mechanisms-ide-002894",
+    "title": "Corrigendum to “Food producing mechanisms identification in southern British Columbia, Canada” [Journal of Hydrology 227 (2000) 218–235]",
+    "authors": [
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Nicolas Dalezios"
+    ],
+    "memberSlugs": [
+      "lampros-vasiliades"
+    ],
+    "year": 2000,
+    "venue": "Journal of Hydrology",
+    "type": "journal",
+    "doi": "10.1016/s0022-1694(00)00289-4",
+    "url": "https://doi.org/10.1016/s0022-1694(00)00289-4",
+    "pdfUrl": "",
+    "openAccess": true,
+    "topics": [
+      "Hydrological Modelling"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "volume": "235",
+    "issue": "3-4",
+    "pages": "299-301",
+    "source": "openalex",
+    "citations": 0
   },
   {
     "id": "2000-flood-producing-mechanisms-identification--127",
     "title": "Flood producing mechanisms identification in southern British Columbia, Canada",
     "authors": [
-      "Lampros Vasiliades"
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "Nicolas R. Dalezios"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -3828,16 +5988,20 @@
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "227",
+    "issue": "1-4",
+    "pages": "218-235",
+    "source": "orcid",
+    "citations": 63
   },
   {
     "id": "2000-severity-duration-frequency-analysis-of-dr-128",
     "title": "Severity-duration-frequency analysis of droughts and wet periods in Greece",
     "authors": [
-      "Lampros Vasiliades"
+      "Nicolas R. Dalezios",
+      "Athanasios G. Loukas",
+      "Lampros Vasiliades",
+      "ELIAS LIAKOPOULOS"
     ],
     "memberSlugs": [
       "lampros-vasiliades"
@@ -3847,17 +6011,18 @@
     "type": "journal",
     "doi": "10.1080/02626660009492375",
     "url": "https://doi.org/10.1080/02626660009492375",
-    "pdfUrl": "",
-    "openAccess": false,
+    "pdfUrl": "https://www.tandfonline.com/doi/pdf/10.1080/02626660009492375?needAccess=true&role=button",
+    "openAccess": true,
     "topics": [
       "Drought & Water Scarcity"
     ],
     "projectIds": [],
     "featured": false,
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "source": "orcid"
+    "volume": "45",
+    "issue": "5",
+    "pages": "751-769",
+    "source": "orcid",
+    "citations": 151
   },
   {
     "id": "1999-a-joint-risk-based-decision-analysis-and-s-129",
