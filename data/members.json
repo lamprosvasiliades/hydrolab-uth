@@ -12,9 +12,12 @@
         "Mylopoulos, N.",
         "N. A. Mylopoulos"
       ],
+      "category": "faculty",
       "active": true,
       "orcid_id": "0009-0006-1164-9915",
+      "scopus_author_id": "",
       "google_scholar_id": "Sd0fl7UAAAAJ",
+      "openalex_author_id": "",
       "personal_website_url": "https://civ.uth.gr/person/nikitas/"
     },
     {
@@ -27,10 +30,12 @@
         "Vasiliades, L.",
         "Lampros Vassiliades"
       ],
+      "category": "faculty",
       "active": true,
       "orcid_id": "0000-0002-1427-0007",
       "scopus_author_id": "6603646841",
       "google_scholar_id": "4LdoQZAAAAAJ",
+      "openalex_author_id": "",
       "personal_website_url": "https://civ.uth.gr/person/lvassil/"
     },
     {
@@ -43,8 +48,12 @@
         "Spiliotopoulos, M.",
         "Marios-Efstathios Spiliotopoulos"
       ],
+      "category": "faculty",
       "active": true,
       "orcid_id": "0000-0001-6992-8657",
+      "scopus_author_id": "",
+      "google_scholar_id": "",
+      "openalex_author_id": "",
       "personal_website_url": "https://civ.uth.gr/person/spilioto/"
     },
     {
@@ -56,9 +65,13 @@
         "Christos Iliadis",
         "Iliadis, C."
       ],
+      "category": "postdoc",
       "active": true,
       "orcid_id": "0000-0002-1181-3686",
-      "google_scholar_id": "gMPzrEYAAAAJ"
+      "scopus_author_id": "",
+      "google_scholar_id": "gMPzrEYAAAAJ",
+      "openalex_author_id": "",
+      "personal_website_url": ""
     },
     {
       "slug": "aikaterini-lyra",
@@ -70,9 +83,12 @@
         "Lyra, A.",
         "K. Lyra"
       ],
+      "category": "postdoc",
       "active": true,
       "orcid_id": "0000-0002-1549-3069",
+      "scopus_author_id": "",
       "google_scholar_id": "OPBdb8YAAAAJ",
+      "openalex_author_id": "",
       "personal_website_url": "https://waterhy.org"
     },
     {
@@ -84,8 +100,12 @@
         "Marios Billios",
         "Billios, M."
       ],
+      "category": "phd",
       "active": true,
       "orcid_id": "0009-0007-1800-3823",
+      "scopus_author_id": "",
+      "google_scholar_id": "",
+      "openalex_author_id": "",
       "personal_website_url": "https://civ.uth.gr/en/person/marios-billios/"
     },
     {
@@ -97,7 +117,12 @@
         "Stamatela Troumpoutza",
         "Troumpoutza, S."
       ],
+      "category": "phd",
       "active": true,
+      "orcid_id": "",
+      "scopus_author_id": "",
+      "google_scholar_id": "",
+      "openalex_author_id": "",
       "personal_website_url": "https://civ.uth.gr/person/stamatela-troumpoutza/"
     },
     {
@@ -109,8 +134,13 @@
         "Alexandra Tzika",
         "Tzika, A."
       ],
+      "category": "phd",
       "active": true,
-      "google_scholar_id": "Pguw3wYAAAAJ"
+      "orcid_id": "",
+      "scopus_author_id": "",
+      "google_scholar_id": "Pguw3wYAAAAJ",
+      "openalex_author_id": "",
+      "personal_website_url": ""
     },
     {
       "slug": "ermioni-tzini",
@@ -121,8 +151,12 @@
         "Ermioni Tzini",
         "Tzini, E."
       ],
+      "category": "phd",
       "active": true,
       "orcid_id": "0009-0005-8239-0683",
+      "scopus_author_id": "",
+      "google_scholar_id": "",
+      "openalex_author_id": "",
       "personal_website_url": "https://civ.uth.gr/person/ermioni-tzini/"
     },
     {
@@ -136,8 +170,12 @@
         "George Tziatzios",
         "Tziatzios, G."
       ],
+      "category": "phd",
       "active": true,
       "orcid_id": "0000-0002-6660-1285",
+      "scopus_author_id": "",
+      "google_scholar_id": "",
+      "openalex_author_id": "",
       "personal_website_url": "https://civ.uth.gr/person/georgios-tziatzios/"
     },
     {
@@ -150,7 +188,13 @@
         "George Maragkos",
         "Maragkos, G."
       ],
-      "active": true
+      "category": "phd",
+      "active": true,
+      "orcid_id": "",
+      "scopus_author_id": "",
+      "google_scholar_id": "",
+      "openalex_author_id": "",
+      "personal_website_url": ""
     }
   ]
 }

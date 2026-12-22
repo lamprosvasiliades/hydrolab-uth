@@ -322,6 +322,16 @@ content:
           - { name: name, label: Name (EN), type: string, required: true }
           - { name: name_el, label: Όνομα (EL), type: string }
           - { name: name_variants, label: Παραλλαγές Ονόματος Συγγραφέα, type: string, list: true }
+          - name: category
+            label: Κατηγορία
+            type: select
+            options:
+              values:
+                - { value: faculty, label: Μέλη ΔΕΠ & ΕΔΙΠ / Faculty & Staff }
+                - { value: postdoc, label: Μεταδιδακτορικοί Ερευνητές / Postdocs }
+                - { value: phd, label: Υποψήφιοι Διδάκτορες / PhD Candidates }
+                - { value: collaborator, label: Συνεργάτες / Collaborators }
+                - { value: alumni, label: Απόφοιτοι / Alumni }
           - { name: active, label: Ενεργό στο Sync, type: boolean, default: true }
           - { name: orcid_id, label: ORCID ID, type: string }
           - { name: scopus_author_id, label: Scopus Author ID, type: string }

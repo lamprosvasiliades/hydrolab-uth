@@ -7,7 +7,7 @@ multi-author lab linking, and manual-override protection.
 Sources supported:
   1. OpenAlex API (primary, optional OPENALEX_API_KEY env var + polite mailto)
   2. ORCID Public API (primary, zero-auth JSON)
-  3. Crossref API (enrichment + polite fallback for members without ORCID works)
+  3. Crossref API (DOI-based metadata enrichment only; name-only fallback disabled)
   4. Scopus API (optional, activated when ELSEVIER_API_KEY env var is set)
   5. Google Scholar (optional safe fallback with CAPTCHA/rate-limit guard)
   6. Personal Websites / RSS / JSON endpoints (optional research program checker)
@@ -425,79 +425,15 @@ def harvest_crossref_fallback(
     covered_slugs: set[str],
     stats: SourceStats,
 ) -> list[dict[str, Any]]:
-    """Queries Crossref polite pool for senior members with 0 works returned by ORCID/OpenAlex."""
-    results: list[dict[str, Any]] = []
-    for m in members:
-        if m["slug"] in covered_slugs or m.get("category") == "phd":
-            continue
-        query_name = urllib.parse.quote(m["name"])
-        url = f"https://api.crossref.org/works?query.author={query_name}&rows=45&mailto={urllib.parse.quote(CONTACT_EMAIL)}"
-        try:
-            data = http_get_json(url, timeout=15)
-            last_norm = normalize_text(m["name"].split()[-1])
-            first_initial = normalize_text(m["name"].split()[0])[:1]
-            count = 0
-            for item in (data.get("message") or {}).get("items") or []:
-                authors_raw = item.get("author") or []
-                authors = [
-                    f"{a.get('given', '')} {a.get('family', '')}".strip()
-                    for a in authors_raw
-                    if a.get("family")
-                ]
-                def _is_same_author(a: dict[str, Any]) -> bool:
-                    fam = normalize_text(a.get("family"))
-                    giv = normalize_text(a.get("given"))
-                    return fam == last_norm and (not giv or giv.startswith(first_initial))
+    """Disabled: name-only Crossref author queries caused homonym false positives.
 
-                if not any(_is_same_author(a) for a in authors_raw):
-                    continue
-                title = ((item.get("title") or [""])[0] or "").strip()
-                if not title:
-                    continue
-                dp = (
-                    item.get("published-print")
-                    or item.get("published-online")
-                    or item.get("issued")
-                    or {}
-                ).get("date-parts", [[None]])[0]
-                year = dp[0] if dp and dp[0] else None
-                if not isinstance(year, int) or year < 1990 or year > 2035:
-                    continue
-                venue = ((item.get("container-title") or [""])[0] or "").strip()
-                doi = normalize_doi(item.get("DOI"))
-                results.append(
-                    {
-                        "title": re.sub(r"\s+", " ", title).rstrip("."),
-                        "authors": authors or [m["name"]],
-                        "memberSlugs": [m["slug"]],
-                        "year": year,
-                        "venue": venue,
-                        "type": map_publication_type(item.get("type")),
-                        "doi": doi,
-                        "url": f"https://doi.org/{doi}" if doi else (item.get("URL") or ""),
-                        "pdfUrl": "",
-                        "openAccess": detect_open_access(venue),
-                        "topics": classify_topics(title, venue),
-                        "projectIds": [],
-                        "featured": False,
-                        "citations": int(item["is-referenced-by-count"])
-                        if isinstance(item.get("is-referenced-by-count"), int)
-                        else None,
-                        "volume": str(item.get("volume") or ""),
-                        "issue": str(item.get("issue") or ""),
-                        "pages": str(item.get("page") or ""),
-                        "source": "crossref",
-                    }
-                )
-                count += 1
-            stats.fetched += count
-            logger.info("Crossref fallback %-14s -> %d works", m["slug"], count)
-        except Exception as exc:
-            msg = f"Crossref fallback error for {m['slug']}: {exc}"
-            logger.warning(msg)
-            stats.warnings.append(msg)
-            stats.status = "partial"
-    return results
+    Publication harvesting relies strictly on explicit author identifiers
+    (ORCID, OpenAlex, Scopus, Google Scholar). Crossref is still used by
+    enrich_missing_authors_via_crossref() for exact DOI metadata lookups.
+    """
+    _ = (members, covered_slugs)
+    stats.status = "disabled (explicit author IDs only)"
+    return []
 
 
 def harvest_scopus(members: list[dict[str, Any]], stats: SourceStats) -> list[dict[str, Any]]:
@@ -974,7 +910,7 @@ def main() -> int:
 
     st_openalex = SourceStats("OpenAlex API")
     st_orcid = SourceStats("ORCID Public API")
-    st_crossref = SourceStats("Crossref Polite Pool")
+    st_crossref = SourceStats("Crossref Name Fallback")
     st_scopus = SourceStats("Scopus API")
     st_scholar = SourceStats("Google Scholar Fallback")
     st_sites = SourceStats("Personal Websites / Feeds")

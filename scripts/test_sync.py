@@ -4,6 +4,8 @@
 import unittest
 
 from sync_publications import (
+    SourceStats,
+    harvest_crossref_fallback,
     merge_and_deduplicate,
     normalize_doi,
     titles_fuzzy_match,
@@ -147,6 +149,12 @@ class SyncPublicationsTests(unittest.TestCase):
         self.assertEqual(len(diff["added"]), 1)
         self.assertTrue(merged[0]["featured"])
         self.assertEqual(merged[0]["projectIds"], ["urban-flood-resilience-2024"])
+
+    def test_crossref_name_fallback_disabled(self) -> None:
+        stats = SourceStats("Crossref Name Fallback")
+        results = harvest_crossref_fallback(SAMPLE_MEMBERS, set(), stats)
+        self.assertEqual(results, [])
+        self.assertIn("disabled", stats.status)
 
 
 if __name__ == "__main__":
